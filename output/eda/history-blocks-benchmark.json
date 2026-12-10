@@ -1,0 +1,573 @@
+{
+  "households": {
+    "dynamic": 817,
+    "control": 3071
+  },
+  "folds": 5,
+  "variants": {
+    "daily_profile": {
+      "columns": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.5212982666050752,
+          "brier": 0.16700021012093147
+        },
+        "xgboost": {
+          "roc_auc": 0.5144138697102081,
+          "brier": 0.16706945383643645
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.3176563046239502,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.012043657257117868
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.580419037884058,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": -0.016491189601027356
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.1767183708674673,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": -0.00717317688936514
+          },
+          "cm_share_pp": {
+            "rmse": 4.811038676262248,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.019233306444289555
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22512156286986437,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.026939057487701312
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.28873901383580264,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": -0.025660915203024826
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9623860021491581,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": -0.02646371556802196
+          },
+          "cm_share_pp": {
+            "rmse": 2.4631794491912378,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.006993503136755841
+          }
+        }
+      }
+    },
+    "weekly_variability": {
+      "columns": [
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.5557939854292953,
+          "brier": 0.16562017098427032
+        },
+        "xgboost": {
+          "roc_auc": 0.5259395450072479,
+          "brier": 0.16636904199631855
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.31680369930610697,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.00932728175470654
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.5944000763154879,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": 0.007199409049847061
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.2133986419509772,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": 0.023774888435587282
+          },
+          "cm_share_pp": {
+            "rmse": 4.754409787197776,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.007236302527811045
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22186459317524898,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.012081709547256292
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.2998793894259933,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": 0.011931868718491057
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9944460273475596,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": 0.005967759682809826
+          },
+          "cm_share_pp": {
+            "rmse": 2.494255694448968,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.019698049322659505
+          }
+        }
+      }
+    },
+    "daily_volume": {
+      "columns": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.5116083773381261,
+          "brier": 0.16606287909590975
+        },
+        "xgboost": {
+          "roc_auc": 0.518476233824776,
+          "brier": 0.1663342207182905
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.3367032937297998,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.07272680515572594
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.5928944629861075,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": 0.004648176444007612
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.2113061109602725,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": 0.02200936751979632
+          },
+          "cm_share_pp": {
+            "rmse": 4.891437863920832,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.03626612105810967
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22092279481097393,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.0077854994809145595
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.2845380916439934,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": -0.03983677120978657
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9625225289851557,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": -0.026325606921028477
+          },
+          "cm_share_pp": {
+            "rmse": 2.4639090378205695,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.007291772517795447
+          }
+        }
+      }
+    },
+    "daily_mean_shape": {
+      "columns": [
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.4942967476774676,
+          "brier": 0.16661299536662685
+        },
+        "xgboost": {
+          "roc_auc": 0.4945486401592343,
+          "brier": 0.1676108184481295
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.3273995551233812,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.043085367197959634
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.5969015885630083,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": 0.01143817307062478
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.2135884161945953,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": 0.0239350057279355
+          },
+          "cm_share_pp": {
+            "rmse": 4.835755627485994,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.024469668406063017
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22109873851833026,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.008588103472731534
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.2983382117055156,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": 0.006731221706052226
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9978049267224487,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": 0.009365575538306414
+          },
+          "cm_share_pp": {
+            "rmse": 2.471208365855938,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.010275873376258238
+          }
+        }
+      }
+    },
+    "daily_shape_variability": {
+      "columns": [
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.5180583394147565,
+          "brier": 0.16650099023554604
+        },
+        "xgboost": {
+          "roc_auc": 0.504529481185186,
+          "brier": 0.16731227985830968
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.3162485719403336,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.007558662270935157
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.6053427290277222,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": 0.025741521987515004
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.195166060781957,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": 0.00839160209681733
+          },
+          "cm_share_pp": {
+            "rmse": 4.768306499903222,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.010180363757117616
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22222835119446943,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.013741067774205806
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.3039922351805438,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": 0.025810514056937572
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9982741612191118,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": 0.009840246623908921
+          },
+          "cm_share_pp": {
+            "rmse": 2.452305007862983,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.0025478295698584397
+          }
+        }
+      }
+    },
+    "all_shape_variability": {
+      "columns": [
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.533591576269018,
+          "brier": 0.1668959847580329
+        },
+        "xgboost": {
+          "roc_auc": 0.5258080188696165,
+          "brier": 0.16639677264843922
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.3176407464621163,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": 0.011994089410443998
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.5960463963445459,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": 0.009989066431206561
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.211617509166558,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": 0.022272102001999583
+          },
+          "cm_share_pp": {
+            "rmse": 4.748968397824702,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.006083527491989038
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22130121687750565,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.00951175082433342
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.3000581210030384,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": 0.012534991791085304
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9979350664065357,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": 0.009497223031329272
+          },
+          "cm_share_pp": {
+            "rmse": 2.485206034375904,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.01599838022134259
+          }
+        }
+      }
+    },
+    "full_history": {
+      "columns": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap"
+      ],
+      "tariff_choice": {
+        "logistic": {
+          "roc_auc": 0.5284967319740439,
+          "brier": 0.16760971917800055
+        },
+        "xgboost": {
+          "roc_auc": 0.5301334352594472,
+          "brier": 0.16629178647624154
+        }
+      },
+      "outcome_prediction": {
+        "dynamic": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.312814180164264,
+            "baseline_rmse": 0.3138760885917465,
+            "relative_rmse_change": -0.0033832090626810807
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.5744376779780168,
+            "baseline_rmse": 0.5901513354502679,
+            "relative_rmse_change": -0.026626488035076612
+          },
+          "cm_signal_kwh": {
+            "rmse": 1.1837131234883398,
+            "baseline_rmse": 1.1852201647621488,
+            "relative_rmse_change": -0.001271528546859857
+          },
+          "cm_share_pp": {
+            "rmse": 4.813388764388064,
+            "baseline_rmse": 4.720252611294757,
+            "relative_rmse_change": 0.01973117982508965
+          }
+        },
+        "control": {
+          "sb_high_signal_kwh": {
+            "rmse": 0.22390761864775177,
+            "baseline_rmse": 0.21921608807108833,
+            "relative_rmse_change": 0.021401397214706464
+          },
+          "sb_low_signal_kwh": {
+            "rmse": 0.29118448051758106,
+            "baseline_rmse": 0.29634345818731855,
+            "relative_rmse_change": -0.017408778656002988
+          },
+          "cm_signal_kwh": {
+            "rmse": 0.9540458747613062,
+            "baseline_rmse": 0.9885466186919518,
+            "relative_rmse_change": -0.03490047234828153
+          },
+          "cm_share_pp": {
+            "rmse": 2.474771134592539,
+            "baseline_rmse": 2.4460728311736912,
+            "relative_rmse_change": 0.011732399400829596
+          }
+        }
+      }
+    }
+  }
+}

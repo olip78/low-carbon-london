@@ -1,0 +1,203 @@
+{
+  "households": {
+    "dynamic": 705,
+    "flat": 2600
+  },
+  "household_folds": 5,
+  "method": "Cross-fitted AIPW with XGBoost outcome and propensity models.",
+  "comparisons": "The two outcomes use the same events, households, covariates, propensity estimates, and bootstrap draws.",
+  "reference_effect": "Event-only ATE minus event-to-reference ATE. Reference-window outcome predictions are implied by the two outcome fits.",
+  "interval_method": "Paired tariff-stratified household bootstrap conditional on fixed events and nuisance fits.",
+  "bootstrap_draws": 4000,
+  "seed": 42,
+  "results": {
+    "handcrafted": {
+      "sb_high_signal_kwh": {
+        "event_only": {
+          "estimate": -0.24624141533258756,
+          "ci95": [
+            -0.3007877629785132,
+            -0.18810183048083004
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -0.15023213395632115,
+          "ci95": [
+            -0.17613046315172726,
+            -0.12638235717704432
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.09600928137626695,
+          "ci95": [
+            -0.1462136447622595,
+            -0.04102329648697868
+          ]
+        }
+      },
+      "sb_low_signal_kwh": {
+        "event_only": {
+          "estimate": 0.1537316069615806,
+          "ci95": [
+            0.09079888881948676,
+            0.2178243989632726
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": 0.25121193710407463,
+          "ci95": [
+            0.20746954398474277,
+            0.29573520710482726
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.09748033014249394,
+          "ci95": [
+            -0.15356867012470815,
+            -0.03895487849601424
+          ]
+        }
+      },
+      "cm_signal_kwh": {
+        "event_only": {
+          "estimate": -0.5891802611822419,
+          "ci95": [
+            -0.7476637731258913,
+            -0.4292356852289385
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -0.3359946511094117,
+          "ci95": [
+            -0.43159673021983047,
+            -0.2378072993496287
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.25318561007283086,
+          "ci95": [
+            -0.3772185180517814,
+            -0.12427042623871344
+          ]
+        }
+      },
+      "cm_share_pp": {
+        "event_only": {
+          "estimate": -2.5088694963892797,
+          "ci95": [
+            -2.934964315199242,
+            -2.0937128631848623
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -2.1678171513799875,
+          "ci95": [
+            -2.556871389456043,
+            -1.7876115444920306
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.3410523450092888,
+          "ci95": [
+            -0.5927483766618483,
+            -0.09536507082549849
+          ]
+        }
+      }
+    },
+    "cnn16": {
+      "sb_high_signal_kwh": {
+        "event_only": {
+          "estimate": -0.22230725415205266,
+          "ci95": [
+            -0.30411287753949867,
+            -0.14175612855624206
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -0.15785835465349007,
+          "ci95": [
+            -0.18775046186447658,
+            -0.12878937699392273
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.0644488994985631,
+          "ci95": [
+            -0.14116943783992475,
+            0.011643300335682574
+          ]
+        }
+      },
+      "sb_low_signal_kwh": {
+        "event_only": {
+          "estimate": 0.18375737949808382,
+          "ci95": [
+            0.08660220820617487,
+            0.27650547013428733
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": 0.2696757473987679,
+          "ci95": [
+            0.22174546031737097,
+            0.3165328248438619
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.08591836790068391,
+          "ci95": [
+            -0.16916640215413725,
+            -0.00246222122473993
+          ]
+        }
+      },
+      "cm_signal_kwh": {
+        "event_only": {
+          "estimate": -0.530286056182752,
+          "ci95": [
+            -0.7752836316330856,
+            -0.2839509550931903
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -0.32741967428136415,
+          "ci95": [
+            -0.43842778499008084,
+            -0.21655013016175875
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.20286638190138725,
+          "ci95": [
+            -0.40655520661245453,
+            0.003127857886178714
+          ]
+        }
+      },
+      "cm_share_pp": {
+        "event_only": {
+          "estimate": -2.339132313624505,
+          "ci95": [
+            -2.843448521967439,
+            -1.8609561511807085
+          ]
+        },
+        "event_minus_reference": {
+          "estimate": -2.218083038009556,
+          "ci95": [
+            -2.5911718124339056,
+            -1.8508634284787313
+          ]
+        },
+        "reference_effect": {
+          "estimate": -0.12104927561494892,
+          "ci95": [
+            -0.5103058490972129,
+            0.23595896540904784
+          ]
+        }
+      }
+    }
+  }
+}

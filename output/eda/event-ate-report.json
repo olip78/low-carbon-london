@@ -1,0 +1,1418 @@
+{
+  "events": {
+    "sb_low": 46,
+    "sb_high": 42,
+    "cm": 13
+  },
+  "folds": 5,
+  "bootstrap_draws": 4000,
+  "seed": 42,
+  "interval_method": "Stratified household percentile bootstrap with fixed event calendar and fixed out-of-fold nuisance predictions. TMLE targeting is repeated in each draw.",
+  "propensity_floor": 0.03,
+  "propensity_options": {
+    "n_estimators": 180,
+    "max_depth": 2,
+    "learning_rate": 0.04,
+    "min_child_weight": 10,
+    "reg_lambda": 8,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "outcome_options": {
+    "n_estimators": 180,
+    "max_depth": 3,
+    "learning_rate": 0.04,
+    "reg_lambda": 8,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "full_sample": {
+    "households": {
+      "dynamic": 817,
+      "flat": 3071
+    },
+    "features": {
+      "history": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap",
+        "profile_weekday_hour_00_mean_share",
+        "profile_weekday_hour_00_sd_share",
+        "profile_weekday_hour_01_mean_share",
+        "profile_weekday_hour_01_sd_share",
+        "profile_weekday_hour_02_mean_share",
+        "profile_weekday_hour_02_sd_share",
+        "profile_weekday_hour_03_mean_share",
+        "profile_weekday_hour_03_sd_share",
+        "profile_weekday_hour_04_mean_share",
+        "profile_weekday_hour_04_sd_share",
+        "profile_weekday_hour_05_mean_share",
+        "profile_weekday_hour_05_sd_share",
+        "profile_weekday_hour_06_mean_share",
+        "profile_weekday_hour_06_sd_share",
+        "profile_weekday_hour_07_mean_share",
+        "profile_weekday_hour_07_sd_share",
+        "profile_weekday_hour_08_mean_share",
+        "profile_weekday_hour_08_sd_share",
+        "profile_weekday_hour_09_mean_share",
+        "profile_weekday_hour_09_sd_share",
+        "profile_weekday_hour_10_mean_share",
+        "profile_weekday_hour_10_sd_share",
+        "profile_weekday_hour_11_mean_share",
+        "profile_weekday_hour_11_sd_share",
+        "profile_weekday_hour_12_mean_share",
+        "profile_weekday_hour_12_sd_share",
+        "profile_weekday_hour_13_mean_share",
+        "profile_weekday_hour_13_sd_share",
+        "profile_weekday_hour_14_mean_share",
+        "profile_weekday_hour_14_sd_share",
+        "profile_weekday_hour_15_mean_share",
+        "profile_weekday_hour_15_sd_share",
+        "profile_weekday_hour_16_mean_share",
+        "profile_weekday_hour_16_sd_share",
+        "profile_weekday_hour_17_mean_share",
+        "profile_weekday_hour_17_sd_share",
+        "profile_weekday_hour_18_mean_share",
+        "profile_weekday_hour_18_sd_share",
+        "profile_weekday_hour_19_mean_share",
+        "profile_weekday_hour_19_sd_share",
+        "profile_weekday_hour_20_mean_share",
+        "profile_weekday_hour_20_sd_share",
+        "profile_weekday_hour_21_mean_share",
+        "profile_weekday_hour_21_sd_share",
+        "profile_weekday_hour_22_mean_share",
+        "profile_weekday_hour_22_sd_share",
+        "profile_weekday_hour_23_mean_share",
+        "profile_weekday_hour_23_sd_share",
+        "profile_weekend_holiday_hour_00_mean_share",
+        "profile_weekend_holiday_hour_00_sd_share",
+        "profile_weekend_holiday_hour_01_mean_share",
+        "profile_weekend_holiday_hour_01_sd_share",
+        "profile_weekend_holiday_hour_02_mean_share",
+        "profile_weekend_holiday_hour_02_sd_share",
+        "profile_weekend_holiday_hour_03_mean_share",
+        "profile_weekend_holiday_hour_03_sd_share",
+        "profile_weekend_holiday_hour_04_mean_share",
+        "profile_weekend_holiday_hour_04_sd_share",
+        "profile_weekend_holiday_hour_05_mean_share",
+        "profile_weekend_holiday_hour_05_sd_share",
+        "profile_weekend_holiday_hour_06_mean_share",
+        "profile_weekend_holiday_hour_06_sd_share",
+        "profile_weekend_holiday_hour_07_mean_share",
+        "profile_weekend_holiday_hour_07_sd_share",
+        "profile_weekend_holiday_hour_08_mean_share",
+        "profile_weekend_holiday_hour_08_sd_share",
+        "profile_weekend_holiday_hour_09_mean_share",
+        "profile_weekend_holiday_hour_09_sd_share",
+        "profile_weekend_holiday_hour_10_mean_share",
+        "profile_weekend_holiday_hour_10_sd_share",
+        "profile_weekend_holiday_hour_11_mean_share",
+        "profile_weekend_holiday_hour_11_sd_share",
+        "profile_weekend_holiday_hour_12_mean_share",
+        "profile_weekend_holiday_hour_12_sd_share",
+        "profile_weekend_holiday_hour_13_mean_share",
+        "profile_weekend_holiday_hour_13_sd_share",
+        "profile_weekend_holiday_hour_14_mean_share",
+        "profile_weekend_holiday_hour_14_sd_share",
+        "profile_weekend_holiday_hour_15_mean_share",
+        "profile_weekend_holiday_hour_15_sd_share",
+        "profile_weekend_holiday_hour_16_mean_share",
+        "profile_weekend_holiday_hour_16_sd_share",
+        "profile_weekend_holiday_hour_17_mean_share",
+        "profile_weekend_holiday_hour_17_sd_share",
+        "profile_weekend_holiday_hour_18_mean_share",
+        "profile_weekend_holiday_hour_18_sd_share",
+        "profile_weekend_holiday_hour_19_mean_share",
+        "profile_weekend_holiday_hour_19_sd_share",
+        "profile_weekend_holiday_hour_20_mean_share",
+        "profile_weekend_holiday_hour_20_sd_share",
+        "profile_weekend_holiday_hour_21_mean_share",
+        "profile_weekend_holiday_hour_21_sd_share",
+        "profile_weekend_holiday_hour_22_mean_share",
+        "profile_weekend_holiday_hour_22_sd_share",
+        "profile_weekend_holiday_hour_23_mean_share",
+        "profile_weekend_holiday_hour_23_sd_share",
+        "weekend_weekday_all_hours_ratio_of_means",
+        "weekend_weekday_all_hours_ratio_variance",
+        "weekend_weekday_all_hours_ratio_p10",
+        "weekend_weekday_all_hours_ratio_p90",
+        "weekend_weekday_daytime_ratio_of_means",
+        "weekend_weekday_daytime_ratio_variance",
+        "weekend_weekday_daytime_ratio_p10",
+        "weekend_weekday_daytime_ratio_p90",
+        "weekly_volume_relative_mad",
+        "weekly_shape_mean_distance",
+        "weekly_shape_p90_distance",
+        "weekly_weekday_evening_share_sd",
+        "weekly_weekend_evening_share_sd",
+        "weekly_weekend_share_sd",
+        "unfiltered_weekly_volume_relative_mad",
+        "unfiltered_weekly_shape_mean_distance",
+        "unfiltered_weekly_shape_p90_distance",
+        "unfiltered_weekly_weekday_evening_share_sd",
+        "unfiltered_weekly_weekend_evening_share_sd",
+        "unfiltered_weekly_weekend_share_sd",
+        "fixed_weekday_cos_1",
+        "fixed_weekday_sin_1",
+        "fixed_weekday_cos_2",
+        "fixed_weekday_sin_2",
+        "fixed_weekday_cos_3",
+        "fixed_weekday_sin_3",
+        "fixed_weekday_dispersion",
+        "fixed_weekend_holiday_cos_1",
+        "fixed_weekend_holiday_sin_1",
+        "fixed_weekend_holiday_cos_2",
+        "fixed_weekend_holiday_sin_2",
+        "fixed_weekend_holiday_cos_3",
+        "fixed_weekend_holiday_sin_3",
+        "fixed_weekend_holiday_dispersion",
+        "detrended_weekday_cos_1",
+        "detrended_weekday_sin_1",
+        "detrended_weekday_cos_2",
+        "detrended_weekday_sin_2",
+        "detrended_weekday_cos_3",
+        "detrended_weekday_sin_3",
+        "detrended_weekday_dispersion",
+        "detrended_weekend_holiday_cos_1",
+        "detrended_weekend_holiday_sin_1",
+        "detrended_weekend_holiday_cos_2",
+        "detrended_weekend_holiday_sin_2",
+        "detrended_weekend_holiday_cos_3",
+        "detrended_weekend_holiday_sin_3",
+        "detrended_weekend_holiday_dispersion",
+        "weekday_day_type_1_share",
+        "weekday_day_type_2_share",
+        "weekday_day_type_3_share",
+        "weekday_day_type_4_share",
+        "weekday_day_type_5_share",
+        "weekday_day_type_6_share",
+        "weekday_day_type_7_share",
+        "weekday_day_type_8_share",
+        "weekday_day_type_entropy",
+        "weekend_holiday_day_type_1_share",
+        "weekend_holiday_day_type_2_share",
+        "weekend_holiday_day_type_3_share",
+        "weekend_holiday_day_type_4_share",
+        "weekend_holiday_day_type_5_share",
+        "weekend_holiday_day_type_6_share",
+        "weekend_holiday_day_type_7_share",
+        "weekend_holiday_day_type_8_share",
+        "weekend_holiday_day_type_entropy"
+      ],
+      "all": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap",
+        "profile_weekday_hour_00_mean_share",
+        "profile_weekday_hour_00_sd_share",
+        "profile_weekday_hour_01_mean_share",
+        "profile_weekday_hour_01_sd_share",
+        "profile_weekday_hour_02_mean_share",
+        "profile_weekday_hour_02_sd_share",
+        "profile_weekday_hour_03_mean_share",
+        "profile_weekday_hour_03_sd_share",
+        "profile_weekday_hour_04_mean_share",
+        "profile_weekday_hour_04_sd_share",
+        "profile_weekday_hour_05_mean_share",
+        "profile_weekday_hour_05_sd_share",
+        "profile_weekday_hour_06_mean_share",
+        "profile_weekday_hour_06_sd_share",
+        "profile_weekday_hour_07_mean_share",
+        "profile_weekday_hour_07_sd_share",
+        "profile_weekday_hour_08_mean_share",
+        "profile_weekday_hour_08_sd_share",
+        "profile_weekday_hour_09_mean_share",
+        "profile_weekday_hour_09_sd_share",
+        "profile_weekday_hour_10_mean_share",
+        "profile_weekday_hour_10_sd_share",
+        "profile_weekday_hour_11_mean_share",
+        "profile_weekday_hour_11_sd_share",
+        "profile_weekday_hour_12_mean_share",
+        "profile_weekday_hour_12_sd_share",
+        "profile_weekday_hour_13_mean_share",
+        "profile_weekday_hour_13_sd_share",
+        "profile_weekday_hour_14_mean_share",
+        "profile_weekday_hour_14_sd_share",
+        "profile_weekday_hour_15_mean_share",
+        "profile_weekday_hour_15_sd_share",
+        "profile_weekday_hour_16_mean_share",
+        "profile_weekday_hour_16_sd_share",
+        "profile_weekday_hour_17_mean_share",
+        "profile_weekday_hour_17_sd_share",
+        "profile_weekday_hour_18_mean_share",
+        "profile_weekday_hour_18_sd_share",
+        "profile_weekday_hour_19_mean_share",
+        "profile_weekday_hour_19_sd_share",
+        "profile_weekday_hour_20_mean_share",
+        "profile_weekday_hour_20_sd_share",
+        "profile_weekday_hour_21_mean_share",
+        "profile_weekday_hour_21_sd_share",
+        "profile_weekday_hour_22_mean_share",
+        "profile_weekday_hour_22_sd_share",
+        "profile_weekday_hour_23_mean_share",
+        "profile_weekday_hour_23_sd_share",
+        "profile_weekend_holiday_hour_00_mean_share",
+        "profile_weekend_holiday_hour_00_sd_share",
+        "profile_weekend_holiday_hour_01_mean_share",
+        "profile_weekend_holiday_hour_01_sd_share",
+        "profile_weekend_holiday_hour_02_mean_share",
+        "profile_weekend_holiday_hour_02_sd_share",
+        "profile_weekend_holiday_hour_03_mean_share",
+        "profile_weekend_holiday_hour_03_sd_share",
+        "profile_weekend_holiday_hour_04_mean_share",
+        "profile_weekend_holiday_hour_04_sd_share",
+        "profile_weekend_holiday_hour_05_mean_share",
+        "profile_weekend_holiday_hour_05_sd_share",
+        "profile_weekend_holiday_hour_06_mean_share",
+        "profile_weekend_holiday_hour_06_sd_share",
+        "profile_weekend_holiday_hour_07_mean_share",
+        "profile_weekend_holiday_hour_07_sd_share",
+        "profile_weekend_holiday_hour_08_mean_share",
+        "profile_weekend_holiday_hour_08_sd_share",
+        "profile_weekend_holiday_hour_09_mean_share",
+        "profile_weekend_holiday_hour_09_sd_share",
+        "profile_weekend_holiday_hour_10_mean_share",
+        "profile_weekend_holiday_hour_10_sd_share",
+        "profile_weekend_holiday_hour_11_mean_share",
+        "profile_weekend_holiday_hour_11_sd_share",
+        "profile_weekend_holiday_hour_12_mean_share",
+        "profile_weekend_holiday_hour_12_sd_share",
+        "profile_weekend_holiday_hour_13_mean_share",
+        "profile_weekend_holiday_hour_13_sd_share",
+        "profile_weekend_holiday_hour_14_mean_share",
+        "profile_weekend_holiday_hour_14_sd_share",
+        "profile_weekend_holiday_hour_15_mean_share",
+        "profile_weekend_holiday_hour_15_sd_share",
+        "profile_weekend_holiday_hour_16_mean_share",
+        "profile_weekend_holiday_hour_16_sd_share",
+        "profile_weekend_holiday_hour_17_mean_share",
+        "profile_weekend_holiday_hour_17_sd_share",
+        "profile_weekend_holiday_hour_18_mean_share",
+        "profile_weekend_holiday_hour_18_sd_share",
+        "profile_weekend_holiday_hour_19_mean_share",
+        "profile_weekend_holiday_hour_19_sd_share",
+        "profile_weekend_holiday_hour_20_mean_share",
+        "profile_weekend_holiday_hour_20_sd_share",
+        "profile_weekend_holiday_hour_21_mean_share",
+        "profile_weekend_holiday_hour_21_sd_share",
+        "profile_weekend_holiday_hour_22_mean_share",
+        "profile_weekend_holiday_hour_22_sd_share",
+        "profile_weekend_holiday_hour_23_mean_share",
+        "profile_weekend_holiday_hour_23_sd_share",
+        "weekend_weekday_all_hours_ratio_of_means",
+        "weekend_weekday_all_hours_ratio_variance",
+        "weekend_weekday_all_hours_ratio_p10",
+        "weekend_weekday_all_hours_ratio_p90",
+        "weekend_weekday_daytime_ratio_of_means",
+        "weekend_weekday_daytime_ratio_variance",
+        "weekend_weekday_daytime_ratio_p10",
+        "weekend_weekday_daytime_ratio_p90",
+        "weekly_volume_relative_mad",
+        "weekly_shape_mean_distance",
+        "weekly_shape_p90_distance",
+        "weekly_weekday_evening_share_sd",
+        "weekly_weekend_evening_share_sd",
+        "weekly_weekend_share_sd",
+        "unfiltered_weekly_volume_relative_mad",
+        "unfiltered_weekly_shape_mean_distance",
+        "unfiltered_weekly_shape_p90_distance",
+        "unfiltered_weekly_weekday_evening_share_sd",
+        "unfiltered_weekly_weekend_evening_share_sd",
+        "unfiltered_weekly_weekend_share_sd",
+        "fixed_weekday_cos_1",
+        "fixed_weekday_sin_1",
+        "fixed_weekday_cos_2",
+        "fixed_weekday_sin_2",
+        "fixed_weekday_cos_3",
+        "fixed_weekday_sin_3",
+        "fixed_weekday_dispersion",
+        "fixed_weekend_holiday_cos_1",
+        "fixed_weekend_holiday_sin_1",
+        "fixed_weekend_holiday_cos_2",
+        "fixed_weekend_holiday_sin_2",
+        "fixed_weekend_holiday_cos_3",
+        "fixed_weekend_holiday_sin_3",
+        "fixed_weekend_holiday_dispersion",
+        "detrended_weekday_cos_1",
+        "detrended_weekday_sin_1",
+        "detrended_weekday_cos_2",
+        "detrended_weekday_sin_2",
+        "detrended_weekday_cos_3",
+        "detrended_weekday_sin_3",
+        "detrended_weekday_dispersion",
+        "detrended_weekend_holiday_cos_1",
+        "detrended_weekend_holiday_sin_1",
+        "detrended_weekend_holiday_cos_2",
+        "detrended_weekend_holiday_sin_2",
+        "detrended_weekend_holiday_cos_3",
+        "detrended_weekend_holiday_sin_3",
+        "detrended_weekend_holiday_dispersion",
+        "weekday_day_type_1_share",
+        "weekday_day_type_2_share",
+        "weekday_day_type_3_share",
+        "weekday_day_type_4_share",
+        "weekday_day_type_5_share",
+        "weekday_day_type_6_share",
+        "weekday_day_type_7_share",
+        "weekday_day_type_8_share",
+        "weekday_day_type_entropy",
+        "weekend_holiday_day_type_1_share",
+        "weekend_holiday_day_type_2_share",
+        "weekend_holiday_day_type_3_share",
+        "weekend_holiday_day_type_4_share",
+        "weekend_holiday_day_type_5_share",
+        "weekend_holiday_day_type_6_share",
+        "weekend_holiday_day_type_7_share",
+        "weekend_holiday_day_type_8_share",
+        "weekend_holiday_day_type_entropy",
+        "central_heat_single_option",
+        "water_heating_single_option",
+        "work_from_home_frequency",
+        "listed_known_ages",
+        "listed_under18",
+        "listed_age65plus",
+        "core_decision_maker",
+        "core_household_size",
+        "core_work_from_home",
+        "core_rooms",
+        "core_bedrooms",
+        "core_central_heating",
+        "core_water_heating",
+        "core_first_known_age_band",
+        "core_dwelling_type",
+        "has_selected_survey_response"
+      ]
+    },
+    "diagnostics": {
+      "history": {
+        "propensity_roc_auc_oof": 0.514906096316192,
+        "overlap": {
+          "control": {
+            "propensity_p05_p50_p95": [
+              0.13766903430223465,
+              0.20496632158756256,
+              0.2942902147769928
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 3058.7337241240575
+          },
+          "dynamic": {
+            "propensity_p05_p50_p95": [
+              0.13716477453708648,
+              0.20905789732933044,
+              0.29769712686538696
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 769.8930064768352
+          }
+        }
+      },
+      "all": {
+        "propensity_roc_auc_oof": 0.7158812231293097,
+        "overlap": {
+          "control": {
+            "propensity_p05_p50_p95": [
+              0.05232315883040428,
+              0.09989563375711441,
+              0.4180613160133362
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 2964.024239195409
+          },
+          "dynamic": {
+            "propensity_p05_p50_p95": [
+              0.0668623685836792,
+              0.3234073221683502,
+              0.4441801130771636
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 462.8354182353652
+          }
+        }
+      },
+      "answer_flag": {
+        "propensity_roc_auc_oof": 0.6937971874929005,
+        "overlap": {
+          "control": {
+            "propensity_p05_p50_p95": [
+              0.05656565656565657,
+              0.06947227788911156,
+              0.3507692307692308
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 2976.550790497515
+          },
+          "dynamic": {
+            "propensity_p05_p50_p95": [
+              0.06133333333333333,
+              0.34035957842529446,
+              0.3507692307692308
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 424.6254117745812
+          }
+        }
+      }
+    },
+    "outcomes": {
+      "sb_high_signal_kwh": {
+        "unadjusted": {
+          "estimate": -0.16576396943441368,
+          "ci95": [
+            -0.18850455330278146,
+            -0.1422901232543559
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -0.16843226705026282,
+            "ci95": [
+              -0.19322319554493908,
+              -0.14375242929251475
+            ]
+          },
+          "tmle": {
+            "estimate": -0.16820104953391202,
+            "ci95": [
+              -0.19115215077915979,
+              -0.1452738410229286
+            ]
+          }
+        },
+        "all": {
+          "aipw": {
+            "estimate": -0.15120951224591675,
+            "ci95": [
+              -0.18491722372719654,
+              -0.11904210989601523
+            ]
+          },
+          "tmle": {
+            "estimate": -0.15123366871701394,
+            "ci95": [
+              -0.1851662988024654,
+              -0.11901086410691075
+            ]
+          }
+        },
+        "answer_flag": {
+          "aipw": {
+            "estimate": -0.14866772061344238,
+            "ci95": [
+              -0.184291422549584,
+              -0.1157334638988148
+            ]
+          },
+          "tmle": {
+            "estimate": -0.14869408858530797,
+            "ci95": [
+              -0.1824582763050427,
+              -0.11746251688533833
+            ]
+          }
+        }
+      },
+      "sb_low_signal_kwh": {
+        "unadjusted": {
+          "estimate": 0.2822361936834262,
+          "ci95": [
+            0.2414443244628257,
+            0.3249762316453457
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": 0.27067418351466593,
+            "ci95": [
+              0.22974942078136465,
+              0.3144213089185622
+            ]
+          },
+          "tmle": {
+            "estimate": 0.27082708978111975,
+            "ci95": [
+              0.23295510301433833,
+              0.3109241597558807
+            ]
+          }
+        },
+        "all": {
+          "aipw": {
+            "estimate": 0.24969577947185706,
+            "ci95": [
+              0.19778999385942322,
+              0.30834962408929917
+            ]
+          },
+          "tmle": {
+            "estimate": 0.2497392655844539,
+            "ci95": [
+              0.19723223202869167,
+              0.3079233621597249
+            ]
+          }
+        },
+        "answer_flag": {
+          "aipw": {
+            "estimate": 0.2705392644900177,
+            "ci95": [
+              0.21615611971202225,
+              0.3313119803087677
+            ]
+          },
+          "tmle": {
+            "estimate": 0.27046213968294774,
+            "ci95": [
+              0.21920131936385603,
+              0.3279622919156839
+            ]
+          }
+        }
+      },
+      "cm_signal_kwh": {
+        "unadjusted": {
+          "estimate": -0.3740614392926704,
+          "ci95": [
+            -0.4584715561998232,
+            -0.2864448488292144
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -0.3566985194744852,
+            "ci95": [
+              -0.44911268716249975,
+              -0.26190087292988806
+            ]
+          },
+          "tmle": {
+            "estimate": -0.35797185612459614,
+            "ci95": [
+              -0.44376705778140474,
+              -0.2716761205138355
+            ]
+          }
+        },
+        "all": {
+          "aipw": {
+            "estimate": -0.30531449526124266,
+            "ci95": [
+              -0.42774283355469955,
+              -0.17765080389005727
+            ]
+          },
+          "tmle": {
+            "estimate": -0.305475633640851,
+            "ci95": [
+              -0.4283752262271414,
+              -0.17941056115847331
+            ]
+          }
+        },
+        "answer_flag": {
+          "aipw": {
+            "estimate": -0.3046290187791786,
+            "ci95": [
+              -0.4421815274911975,
+              -0.16531130616890014
+            ]
+          },
+          "tmle": {
+            "estimate": -0.3041484543569198,
+            "ci95": [
+              -0.43620039175085595,
+              -0.16815330346369653
+            ]
+          }
+        }
+      },
+      "cm_share_pp": {
+        "unadjusted": {
+          "estimate": -2.454859508566145,
+          "ci95": [
+            -2.798911784350689,
+            -2.126498201734352
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -2.2878544372511853,
+            "ci95": [
+              -2.653399439530792,
+              -1.9400112769669478
+            ]
+          },
+          "tmle": {
+            "estimate": -2.291667674604464,
+            "ci95": [
+              -2.630028506400412,
+              -1.9707818952275478
+            ]
+          }
+        },
+        "all": {
+          "aipw": {
+            "estimate": -2.0221994508545618,
+            "ci95": [
+              -2.4944649692962146,
+              -1.5863435295836725
+            ]
+          },
+          "tmle": {
+            "estimate": -2.0225905022547543,
+            "ci95": [
+              -2.48632733207665,
+              -1.5922614889192228
+            ]
+          }
+        },
+        "answer_flag": {
+          "aipw": {
+            "estimate": -2.1060796941311146,
+            "ci95": [
+              -2.607549503811575,
+              -1.6500127915057885
+            ]
+          },
+          "tmle": {
+            "estimate": -2.104616305806528,
+            "ci95": [
+              -2.579368313582289,
+              -1.6736042207913226
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nine_answers": {
+    "households": {
+      "dynamic": 575,
+      "flat": 1034
+    },
+    "features": {
+      "history": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap",
+        "profile_weekday_hour_00_mean_share",
+        "profile_weekday_hour_00_sd_share",
+        "profile_weekday_hour_01_mean_share",
+        "profile_weekday_hour_01_sd_share",
+        "profile_weekday_hour_02_mean_share",
+        "profile_weekday_hour_02_sd_share",
+        "profile_weekday_hour_03_mean_share",
+        "profile_weekday_hour_03_sd_share",
+        "profile_weekday_hour_04_mean_share",
+        "profile_weekday_hour_04_sd_share",
+        "profile_weekday_hour_05_mean_share",
+        "profile_weekday_hour_05_sd_share",
+        "profile_weekday_hour_06_mean_share",
+        "profile_weekday_hour_06_sd_share",
+        "profile_weekday_hour_07_mean_share",
+        "profile_weekday_hour_07_sd_share",
+        "profile_weekday_hour_08_mean_share",
+        "profile_weekday_hour_08_sd_share",
+        "profile_weekday_hour_09_mean_share",
+        "profile_weekday_hour_09_sd_share",
+        "profile_weekday_hour_10_mean_share",
+        "profile_weekday_hour_10_sd_share",
+        "profile_weekday_hour_11_mean_share",
+        "profile_weekday_hour_11_sd_share",
+        "profile_weekday_hour_12_mean_share",
+        "profile_weekday_hour_12_sd_share",
+        "profile_weekday_hour_13_mean_share",
+        "profile_weekday_hour_13_sd_share",
+        "profile_weekday_hour_14_mean_share",
+        "profile_weekday_hour_14_sd_share",
+        "profile_weekday_hour_15_mean_share",
+        "profile_weekday_hour_15_sd_share",
+        "profile_weekday_hour_16_mean_share",
+        "profile_weekday_hour_16_sd_share",
+        "profile_weekday_hour_17_mean_share",
+        "profile_weekday_hour_17_sd_share",
+        "profile_weekday_hour_18_mean_share",
+        "profile_weekday_hour_18_sd_share",
+        "profile_weekday_hour_19_mean_share",
+        "profile_weekday_hour_19_sd_share",
+        "profile_weekday_hour_20_mean_share",
+        "profile_weekday_hour_20_sd_share",
+        "profile_weekday_hour_21_mean_share",
+        "profile_weekday_hour_21_sd_share",
+        "profile_weekday_hour_22_mean_share",
+        "profile_weekday_hour_22_sd_share",
+        "profile_weekday_hour_23_mean_share",
+        "profile_weekday_hour_23_sd_share",
+        "profile_weekend_holiday_hour_00_mean_share",
+        "profile_weekend_holiday_hour_00_sd_share",
+        "profile_weekend_holiday_hour_01_mean_share",
+        "profile_weekend_holiday_hour_01_sd_share",
+        "profile_weekend_holiday_hour_02_mean_share",
+        "profile_weekend_holiday_hour_02_sd_share",
+        "profile_weekend_holiday_hour_03_mean_share",
+        "profile_weekend_holiday_hour_03_sd_share",
+        "profile_weekend_holiday_hour_04_mean_share",
+        "profile_weekend_holiday_hour_04_sd_share",
+        "profile_weekend_holiday_hour_05_mean_share",
+        "profile_weekend_holiday_hour_05_sd_share",
+        "profile_weekend_holiday_hour_06_mean_share",
+        "profile_weekend_holiday_hour_06_sd_share",
+        "profile_weekend_holiday_hour_07_mean_share",
+        "profile_weekend_holiday_hour_07_sd_share",
+        "profile_weekend_holiday_hour_08_mean_share",
+        "profile_weekend_holiday_hour_08_sd_share",
+        "profile_weekend_holiday_hour_09_mean_share",
+        "profile_weekend_holiday_hour_09_sd_share",
+        "profile_weekend_holiday_hour_10_mean_share",
+        "profile_weekend_holiday_hour_10_sd_share",
+        "profile_weekend_holiday_hour_11_mean_share",
+        "profile_weekend_holiday_hour_11_sd_share",
+        "profile_weekend_holiday_hour_12_mean_share",
+        "profile_weekend_holiday_hour_12_sd_share",
+        "profile_weekend_holiday_hour_13_mean_share",
+        "profile_weekend_holiday_hour_13_sd_share",
+        "profile_weekend_holiday_hour_14_mean_share",
+        "profile_weekend_holiday_hour_14_sd_share",
+        "profile_weekend_holiday_hour_15_mean_share",
+        "profile_weekend_holiday_hour_15_sd_share",
+        "profile_weekend_holiday_hour_16_mean_share",
+        "profile_weekend_holiday_hour_16_sd_share",
+        "profile_weekend_holiday_hour_17_mean_share",
+        "profile_weekend_holiday_hour_17_sd_share",
+        "profile_weekend_holiday_hour_18_mean_share",
+        "profile_weekend_holiday_hour_18_sd_share",
+        "profile_weekend_holiday_hour_19_mean_share",
+        "profile_weekend_holiday_hour_19_sd_share",
+        "profile_weekend_holiday_hour_20_mean_share",
+        "profile_weekend_holiday_hour_20_sd_share",
+        "profile_weekend_holiday_hour_21_mean_share",
+        "profile_weekend_holiday_hour_21_sd_share",
+        "profile_weekend_holiday_hour_22_mean_share",
+        "profile_weekend_holiday_hour_22_sd_share",
+        "profile_weekend_holiday_hour_23_mean_share",
+        "profile_weekend_holiday_hour_23_sd_share",
+        "weekend_weekday_all_hours_ratio_of_means",
+        "weekend_weekday_all_hours_ratio_variance",
+        "weekend_weekday_all_hours_ratio_p10",
+        "weekend_weekday_all_hours_ratio_p90",
+        "weekend_weekday_daytime_ratio_of_means",
+        "weekend_weekday_daytime_ratio_variance",
+        "weekend_weekday_daytime_ratio_p10",
+        "weekend_weekday_daytime_ratio_p90",
+        "weekly_volume_relative_mad",
+        "weekly_shape_mean_distance",
+        "weekly_shape_p90_distance",
+        "weekly_weekday_evening_share_sd",
+        "weekly_weekend_evening_share_sd",
+        "weekly_weekend_share_sd",
+        "unfiltered_weekly_volume_relative_mad",
+        "unfiltered_weekly_shape_mean_distance",
+        "unfiltered_weekly_shape_p90_distance",
+        "unfiltered_weekly_weekday_evening_share_sd",
+        "unfiltered_weekly_weekend_evening_share_sd",
+        "unfiltered_weekly_weekend_share_sd",
+        "fixed_weekday_cos_1",
+        "fixed_weekday_sin_1",
+        "fixed_weekday_cos_2",
+        "fixed_weekday_sin_2",
+        "fixed_weekday_cos_3",
+        "fixed_weekday_sin_3",
+        "fixed_weekday_dispersion",
+        "fixed_weekend_holiday_cos_1",
+        "fixed_weekend_holiday_sin_1",
+        "fixed_weekend_holiday_cos_2",
+        "fixed_weekend_holiday_sin_2",
+        "fixed_weekend_holiday_cos_3",
+        "fixed_weekend_holiday_sin_3",
+        "fixed_weekend_holiday_dispersion",
+        "detrended_weekday_cos_1",
+        "detrended_weekday_sin_1",
+        "detrended_weekday_cos_2",
+        "detrended_weekday_sin_2",
+        "detrended_weekday_cos_3",
+        "detrended_weekday_sin_3",
+        "detrended_weekday_dispersion",
+        "detrended_weekend_holiday_cos_1",
+        "detrended_weekend_holiday_sin_1",
+        "detrended_weekend_holiday_cos_2",
+        "detrended_weekend_holiday_sin_2",
+        "detrended_weekend_holiday_cos_3",
+        "detrended_weekend_holiday_sin_3",
+        "detrended_weekend_holiday_dispersion",
+        "weekday_day_type_1_share",
+        "weekday_day_type_2_share",
+        "weekday_day_type_3_share",
+        "weekday_day_type_4_share",
+        "weekday_day_type_5_share",
+        "weekday_day_type_6_share",
+        "weekday_day_type_7_share",
+        "weekday_day_type_8_share",
+        "weekday_day_type_entropy",
+        "weekend_holiday_day_type_1_share",
+        "weekend_holiday_day_type_2_share",
+        "weekend_holiday_day_type_3_share",
+        "weekend_holiday_day_type_4_share",
+        "weekend_holiday_day_type_5_share",
+        "weekend_holiday_day_type_6_share",
+        "weekend_holiday_day_type_7_share",
+        "weekend_holiday_day_type_8_share",
+        "weekend_holiday_day_type_entropy"
+      ],
+      "history_and_nine": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap",
+        "profile_weekday_hour_00_mean_share",
+        "profile_weekday_hour_00_sd_share",
+        "profile_weekday_hour_01_mean_share",
+        "profile_weekday_hour_01_sd_share",
+        "profile_weekday_hour_02_mean_share",
+        "profile_weekday_hour_02_sd_share",
+        "profile_weekday_hour_03_mean_share",
+        "profile_weekday_hour_03_sd_share",
+        "profile_weekday_hour_04_mean_share",
+        "profile_weekday_hour_04_sd_share",
+        "profile_weekday_hour_05_mean_share",
+        "profile_weekday_hour_05_sd_share",
+        "profile_weekday_hour_06_mean_share",
+        "profile_weekday_hour_06_sd_share",
+        "profile_weekday_hour_07_mean_share",
+        "profile_weekday_hour_07_sd_share",
+        "profile_weekday_hour_08_mean_share",
+        "profile_weekday_hour_08_sd_share",
+        "profile_weekday_hour_09_mean_share",
+        "profile_weekday_hour_09_sd_share",
+        "profile_weekday_hour_10_mean_share",
+        "profile_weekday_hour_10_sd_share",
+        "profile_weekday_hour_11_mean_share",
+        "profile_weekday_hour_11_sd_share",
+        "profile_weekday_hour_12_mean_share",
+        "profile_weekday_hour_12_sd_share",
+        "profile_weekday_hour_13_mean_share",
+        "profile_weekday_hour_13_sd_share",
+        "profile_weekday_hour_14_mean_share",
+        "profile_weekday_hour_14_sd_share",
+        "profile_weekday_hour_15_mean_share",
+        "profile_weekday_hour_15_sd_share",
+        "profile_weekday_hour_16_mean_share",
+        "profile_weekday_hour_16_sd_share",
+        "profile_weekday_hour_17_mean_share",
+        "profile_weekday_hour_17_sd_share",
+        "profile_weekday_hour_18_mean_share",
+        "profile_weekday_hour_18_sd_share",
+        "profile_weekday_hour_19_mean_share",
+        "profile_weekday_hour_19_sd_share",
+        "profile_weekday_hour_20_mean_share",
+        "profile_weekday_hour_20_sd_share",
+        "profile_weekday_hour_21_mean_share",
+        "profile_weekday_hour_21_sd_share",
+        "profile_weekday_hour_22_mean_share",
+        "profile_weekday_hour_22_sd_share",
+        "profile_weekday_hour_23_mean_share",
+        "profile_weekday_hour_23_sd_share",
+        "profile_weekend_holiday_hour_00_mean_share",
+        "profile_weekend_holiday_hour_00_sd_share",
+        "profile_weekend_holiday_hour_01_mean_share",
+        "profile_weekend_holiday_hour_01_sd_share",
+        "profile_weekend_holiday_hour_02_mean_share",
+        "profile_weekend_holiday_hour_02_sd_share",
+        "profile_weekend_holiday_hour_03_mean_share",
+        "profile_weekend_holiday_hour_03_sd_share",
+        "profile_weekend_holiday_hour_04_mean_share",
+        "profile_weekend_holiday_hour_04_sd_share",
+        "profile_weekend_holiday_hour_05_mean_share",
+        "profile_weekend_holiday_hour_05_sd_share",
+        "profile_weekend_holiday_hour_06_mean_share",
+        "profile_weekend_holiday_hour_06_sd_share",
+        "profile_weekend_holiday_hour_07_mean_share",
+        "profile_weekend_holiday_hour_07_sd_share",
+        "profile_weekend_holiday_hour_08_mean_share",
+        "profile_weekend_holiday_hour_08_sd_share",
+        "profile_weekend_holiday_hour_09_mean_share",
+        "profile_weekend_holiday_hour_09_sd_share",
+        "profile_weekend_holiday_hour_10_mean_share",
+        "profile_weekend_holiday_hour_10_sd_share",
+        "profile_weekend_holiday_hour_11_mean_share",
+        "profile_weekend_holiday_hour_11_sd_share",
+        "profile_weekend_holiday_hour_12_mean_share",
+        "profile_weekend_holiday_hour_12_sd_share",
+        "profile_weekend_holiday_hour_13_mean_share",
+        "profile_weekend_holiday_hour_13_sd_share",
+        "profile_weekend_holiday_hour_14_mean_share",
+        "profile_weekend_holiday_hour_14_sd_share",
+        "profile_weekend_holiday_hour_15_mean_share",
+        "profile_weekend_holiday_hour_15_sd_share",
+        "profile_weekend_holiday_hour_16_mean_share",
+        "profile_weekend_holiday_hour_16_sd_share",
+        "profile_weekend_holiday_hour_17_mean_share",
+        "profile_weekend_holiday_hour_17_sd_share",
+        "profile_weekend_holiday_hour_18_mean_share",
+        "profile_weekend_holiday_hour_18_sd_share",
+        "profile_weekend_holiday_hour_19_mean_share",
+        "profile_weekend_holiday_hour_19_sd_share",
+        "profile_weekend_holiday_hour_20_mean_share",
+        "profile_weekend_holiday_hour_20_sd_share",
+        "profile_weekend_holiday_hour_21_mean_share",
+        "profile_weekend_holiday_hour_21_sd_share",
+        "profile_weekend_holiday_hour_22_mean_share",
+        "profile_weekend_holiday_hour_22_sd_share",
+        "profile_weekend_holiday_hour_23_mean_share",
+        "profile_weekend_holiday_hour_23_sd_share",
+        "weekend_weekday_all_hours_ratio_of_means",
+        "weekend_weekday_all_hours_ratio_variance",
+        "weekend_weekday_all_hours_ratio_p10",
+        "weekend_weekday_all_hours_ratio_p90",
+        "weekend_weekday_daytime_ratio_of_means",
+        "weekend_weekday_daytime_ratio_variance",
+        "weekend_weekday_daytime_ratio_p10",
+        "weekend_weekday_daytime_ratio_p90",
+        "weekly_volume_relative_mad",
+        "weekly_shape_mean_distance",
+        "weekly_shape_p90_distance",
+        "weekly_weekday_evening_share_sd",
+        "weekly_weekend_evening_share_sd",
+        "weekly_weekend_share_sd",
+        "unfiltered_weekly_volume_relative_mad",
+        "unfiltered_weekly_shape_mean_distance",
+        "unfiltered_weekly_shape_p90_distance",
+        "unfiltered_weekly_weekday_evening_share_sd",
+        "unfiltered_weekly_weekend_evening_share_sd",
+        "unfiltered_weekly_weekend_share_sd",
+        "fixed_weekday_cos_1",
+        "fixed_weekday_sin_1",
+        "fixed_weekday_cos_2",
+        "fixed_weekday_sin_2",
+        "fixed_weekday_cos_3",
+        "fixed_weekday_sin_3",
+        "fixed_weekday_dispersion",
+        "fixed_weekend_holiday_cos_1",
+        "fixed_weekend_holiday_sin_1",
+        "fixed_weekend_holiday_cos_2",
+        "fixed_weekend_holiday_sin_2",
+        "fixed_weekend_holiday_cos_3",
+        "fixed_weekend_holiday_sin_3",
+        "fixed_weekend_holiday_dispersion",
+        "detrended_weekday_cos_1",
+        "detrended_weekday_sin_1",
+        "detrended_weekday_cos_2",
+        "detrended_weekday_sin_2",
+        "detrended_weekday_cos_3",
+        "detrended_weekday_sin_3",
+        "detrended_weekday_dispersion",
+        "detrended_weekend_holiday_cos_1",
+        "detrended_weekend_holiday_sin_1",
+        "detrended_weekend_holiday_cos_2",
+        "detrended_weekend_holiday_sin_2",
+        "detrended_weekend_holiday_cos_3",
+        "detrended_weekend_holiday_sin_3",
+        "detrended_weekend_holiday_dispersion",
+        "weekday_day_type_1_share",
+        "weekday_day_type_2_share",
+        "weekday_day_type_3_share",
+        "weekday_day_type_4_share",
+        "weekday_day_type_5_share",
+        "weekday_day_type_6_share",
+        "weekday_day_type_7_share",
+        "weekday_day_type_8_share",
+        "weekday_day_type_entropy",
+        "weekend_holiday_day_type_1_share",
+        "weekend_holiday_day_type_2_share",
+        "weekend_holiday_day_type_3_share",
+        "weekend_holiday_day_type_4_share",
+        "weekend_holiday_day_type_5_share",
+        "weekend_holiday_day_type_6_share",
+        "weekend_holiday_day_type_7_share",
+        "weekend_holiday_day_type_8_share",
+        "weekend_holiday_day_type_entropy",
+        "core_decision_maker",
+        "core_household_size",
+        "core_work_from_home",
+        "core_rooms",
+        "core_bedrooms",
+        "core_central_heating",
+        "core_water_heating",
+        "core_first_known_age_band",
+        "core_dwelling_type"
+      ]
+    },
+    "diagnostics": {
+      "history": {
+        "propensity_roc_auc_oof": 0.5321083172147002,
+        "overlap": {
+          "control": {
+            "propensity_p05_p50_p95": [
+              0.2193627692759037,
+              0.34686146676540375,
+              0.4949790716171264
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 1012.8371329313653
+          },
+          "dynamic": {
+            "propensity_p05_p50_p95": [
+              0.23212933987379075,
+              0.35373973846435547,
+              0.5164007306098937
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 539.882931392298
+          }
+        }
+      },
+      "history_and_nine": {
+        "propensity_roc_auc_oof": 0.5332184004709444,
+        "overlap": {
+          "control": {
+            "propensity_p05_p50_p95": [
+              0.21862990260124207,
+              0.346414715051651,
+              0.49620629996061316
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 1012.6056956986345
+          },
+          "dynamic": {
+            "propensity_p05_p50_p95": [
+              0.23328279852867126,
+              0.354731023311615,
+              0.5185266792774199
+            ],
+            "clipped": 0,
+            "ate_weight_ess": 540.6108245060269
+          }
+        }
+      }
+    },
+    "outcomes": {
+      "sb_high_signal_kwh": {
+        "unadjusted": {
+          "estimate": -0.18081312680458608,
+          "ci95": [
+            -0.20996480143854626,
+            -0.1529045694831557
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -0.17706776200830082,
+            "ci95": [
+              -0.20860163891611977,
+              -0.14604084041248785
+            ]
+          },
+          "tmle": {
+            "estimate": -0.17729675291322322,
+            "ci95": [
+              -0.20692973789821384,
+              -0.14824100850155703
+            ]
+          }
+        },
+        "history_and_nine": {
+          "aipw": {
+            "estimate": -0.17737553368990674,
+            "ci95": [
+              -0.20839859352318002,
+              -0.14650819193692058
+            ]
+          },
+          "tmle": {
+            "estimate": -0.17765198309692826,
+            "ci95": [
+              -0.20684233496337812,
+              -0.14875597226970827
+            ]
+          }
+        }
+      },
+      "sb_low_signal_kwh": {
+        "unadjusted": {
+          "estimate": 0.3118918385144536,
+          "ci95": [
+            0.25927059419375764,
+            0.36614820662503256
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": 0.325107537590466,
+            "ci95": [
+              0.2695047618431605,
+              0.3826675193628854
+            ]
+          },
+          "tmle": {
+            "estimate": 0.3254992119718956,
+            "ci95": [
+              0.2737759390577967,
+              0.37882326766008084
+            ]
+          }
+        },
+        "history_and_nine": {
+          "aipw": {
+            "estimate": 0.3216946601407195,
+            "ci95": [
+              0.26657892573730163,
+              0.37864463053267383
+            ]
+          },
+          "tmle": {
+            "estimate": 0.32201730777479515,
+            "ci95": [
+              0.27024735223748053,
+              0.3751129808698295
+            ]
+          }
+        }
+      },
+      "cm_signal_kwh": {
+        "unadjusted": {
+          "estimate": -0.45660515037229177,
+          "ci95": [
+            -0.5678948207888318,
+            -0.34506226956634906
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -0.45553393491165717,
+            "ci95": [
+              -0.5756539326174646,
+              -0.3382839018615176
+            ]
+          },
+          "tmle": {
+            "estimate": -0.45490730693337394,
+            "ci95": [
+              -0.5678436746205306,
+              -0.344932401382791
+            ]
+          }
+        },
+        "history_and_nine": {
+          "aipw": {
+            "estimate": -0.4540844701226809,
+            "ci95": [
+              -0.5724030425870348,
+              -0.33938213333289874
+            ]
+          },
+          "tmle": {
+            "estimate": -0.45379693412873956,
+            "ci95": [
+              -0.565898224167519,
+              -0.34602649278785913
+            ]
+          }
+        }
+      },
+      "cm_share_pp": {
+        "unadjusted": {
+          "estimate": -2.7334289440898836,
+          "ci95": [
+            -3.1621510888278657,
+            -2.32256161775789
+          ]
+        },
+        "history": {
+          "aipw": {
+            "estimate": -2.8057150998715565,
+            "ci95": [
+              -3.2584772396553046,
+              -2.3676129897124345
+            ]
+          },
+          "tmle": {
+            "estimate": -2.8037134158320325,
+            "ci95": [
+              -3.22795719067286,
+              -2.3958836991276686
+            ]
+          }
+        },
+        "history_and_nine": {
+          "aipw": {
+            "estimate": -2.812264964554926,
+            "ci95": [
+              -3.261833060634515,
+              -2.379137332219402
+            ]
+          },
+          "tmle": {
+            "estimate": -2.809048411416323,
+            "ci95": [
+              -3.231557353412736,
+              -2.403660216983008
+            ]
+          }
+        }
+      }
+    }
+  }
+}

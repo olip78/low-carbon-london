@@ -1,0 +1,355 @@
+{
+  "history_weeks": [
+    "2012-07-02",
+    "2012-07-09",
+    "2012-07-16",
+    "2012-07-23",
+    "2012-07-30",
+    "2012-08-06",
+    "2012-08-13",
+    "2012-08-20",
+    "2012-08-27",
+    "2012-09-03",
+    "2012-09-10",
+    "2012-09-17",
+    "2012-09-24"
+  ],
+  "target_weeks": {
+    "fit": [
+      "2012-10-15",
+      "2012-11-12",
+      "2012-11-19"
+    ],
+    "dev": [
+      "2012-11-26"
+    ],
+    "test": [
+      "2012-12-03",
+      "2012-12-10",
+      "2012-12-17"
+    ]
+  },
+  "forecast_test_household_weeks": 9364,
+  "handcrafted_forecast_features": 102,
+  "forecast_test_households": 3293,
+  "scores": {
+    "last_week": {
+      "rmse_kwh_per_hour": 0.5289657242534828,
+      "mae_kwh_per_hour": 0.25910380408040534,
+      "rmse_kwh_per_3h": 1.264831948888634
+    },
+    "two_week_mean": {
+      "rmse_kwh_per_hour": 0.4665156262544229,
+      "mae_kwh_per_hour": 0.23542350387723462,
+      "rmse_kwh_per_3h": 1.1251495934214226
+    },
+    "historical_mean": {
+      "rmse_kwh_per_hour": 0.534024688182858,
+      "mae_kwh_per_hour": 0.2568952320402171,
+      "rmse_kwh_per_3h": 1.4129770316215347
+    },
+    "recent_cnn": {
+      "rmse_kwh_per_hour": 0.42913409255105295,
+      "mae_kwh_per_hour": 0.23396709007089692,
+      "rmse_kwh_per_3h": 1.0589299024026249
+    },
+    "recent_cnn8": {
+      "rmse_kwh_per_hour": 0.4279988188518601,
+      "mae_kwh_per_hour": 0.23189353912476798,
+      "rmse_kwh_per_3h": 1.0540661033307435
+    },
+    "recent_cnn16": {
+      "rmse_kwh_per_hour": 0.4279518527789032,
+      "mae_kwh_per_hour": 0.23158758538960136,
+      "rmse_kwh_per_3h": 1.0537015170038668
+    },
+    "recent_cnn32": {
+      "rmse_kwh_per_hour": 0.42789566299923515,
+      "mae_kwh_per_hour": 0.2319682496943977,
+      "rmse_kwh_per_3h": 1.0530551448414682
+    },
+    "recent_manual": {
+      "rmse_kwh_per_hour": 0.4287715534573965,
+      "mae_kwh_per_hour": 0.22922348960540276,
+      "rmse_kwh_per_3h": 1.0562974944263832
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "fit_household_weeks": 6292,
+      "test_household_weeks": 1861,
+      "test_households": 655,
+      "scores": {
+        "last_week": {
+          "rmse_kwh_per_hour": 0.535853385925293,
+          "mae_kwh_per_hour": 0.2655622959136963,
+          "rmse_kwh_per_3h": 1.259414792060852
+        },
+        "two_week_mean": {
+          "rmse_kwh_per_hour": 0.47660452127456665,
+          "mae_kwh_per_hour": 0.24342644214630127,
+          "rmse_kwh_per_3h": 1.138238549232483
+        },
+        "historical_mean": {
+          "rmse_kwh_per_hour": 0.5397033095359802,
+          "mae_kwh_per_hour": 0.2661507725715637,
+          "rmse_kwh_per_3h": 1.4224292039871216
+        },
+        "recent_cnn": {
+          "rmse_kwh_per_hour": 0.4443384110927582,
+          "mae_kwh_per_hour": 0.2484738528728485,
+          "rmse_kwh_per_3h": 1.0893309116363525
+        },
+        "recent_cnn8": {
+          "rmse_kwh_per_hour": 0.44051843881607056,
+          "mae_kwh_per_hour": 0.24259932339191437,
+          "rmse_kwh_per_3h": 1.0757901668548584
+        },
+        "recent_cnn16": {
+          "rmse_kwh_per_hour": 0.4395659267902374,
+          "mae_kwh_per_hour": 0.24162507057189941,
+          "rmse_kwh_per_3h": 1.0725808143615723
+        },
+        "recent_cnn32": {
+          "rmse_kwh_per_hour": 0.4386580288410187,
+          "mae_kwh_per_hour": 0.24108491837978363,
+          "rmse_kwh_per_3h": 1.0686815977096558
+        },
+        "recent_manual": {
+          "rmse_kwh_per_hour": 0.4395943582057953,
+          "mae_kwh_per_hour": 0.23833784461021423,
+          "rmse_kwh_per_3h": 1.0727391242980957
+        }
+      },
+      "epochs": {
+        "recent_cnn": 2,
+        "recent_cnn8": 2,
+        "recent_cnn16": 2,
+        "recent_cnn32": 2,
+        "recent_manual": 2
+      }
+    },
+    {
+      "fold": 2,
+      "fit_household_weeks": 6277,
+      "test_household_weeks": 1875,
+      "test_households": 659,
+      "scores": {
+        "last_week": {
+          "rmse_kwh_per_hour": 0.5355411171913147,
+          "mae_kwh_per_hour": 0.260563462972641,
+          "rmse_kwh_per_3h": 1.2900410890579224
+        },
+        "two_week_mean": {
+          "rmse_kwh_per_hour": 0.4763021767139435,
+          "mae_kwh_per_hour": 0.23721688985824585,
+          "rmse_kwh_per_3h": 1.1610604524612427
+        },
+        "historical_mean": {
+          "rmse_kwh_per_hour": 0.5549530982971191,
+          "mae_kwh_per_hour": 0.26118069887161255,
+          "rmse_kwh_per_3h": 1.4811429977416992
+        },
+        "recent_cnn": {
+          "rmse_kwh_per_hour": 0.43625807762145996,
+          "mae_kwh_per_hour": 0.2396325170993805,
+          "rmse_kwh_per_3h": 1.0874828100204468
+        },
+        "recent_cnn8": {
+          "rmse_kwh_per_hour": 0.4350995719432831,
+          "mae_kwh_per_hour": 0.2328403741121292,
+          "rmse_kwh_per_3h": 1.0825040340423584
+        },
+        "recent_cnn16": {
+          "rmse_kwh_per_hour": 0.43477973341941833,
+          "mae_kwh_per_hour": 0.23053494095802307,
+          "rmse_kwh_per_3h": 1.0813957452774048
+        },
+        "recent_cnn32": {
+          "rmse_kwh_per_hour": 0.43422627449035645,
+          "mae_kwh_per_hour": 0.23041148483753204,
+          "rmse_kwh_per_3h": 1.0795596837997437
+        },
+        "recent_manual": {
+          "rmse_kwh_per_hour": 0.4386788308620453,
+          "mae_kwh_per_hour": 0.23142068088054657,
+          "rmse_kwh_per_3h": 1.0926051139831543
+        }
+      },
+      "epochs": {
+        "recent_cnn": 10,
+        "recent_cnn8": 10,
+        "recent_cnn16": 10,
+        "recent_cnn32": 10,
+        "recent_manual": 4
+      }
+    },
+    {
+      "fold": 3,
+      "fit_household_weeks": 6261,
+      "test_household_weeks": 1873,
+      "test_households": 659,
+      "scores": {
+        "last_week": {
+          "rmse_kwh_per_hour": 0.551706075668335,
+          "mae_kwh_per_hour": 0.2681078314781189,
+          "rmse_kwh_per_3h": 1.3194845914840698
+        },
+        "two_week_mean": {
+          "rmse_kwh_per_hour": 0.4803347885608673,
+          "mae_kwh_per_hour": 0.24169322848320007,
+          "rmse_kwh_per_3h": 1.1525529623031616
+        },
+        "historical_mean": {
+          "rmse_kwh_per_hour": 0.5473281145095825,
+          "mae_kwh_per_hour": 0.2612389922142029,
+          "rmse_kwh_per_3h": 1.4415037631988525
+        },
+        "recent_cnn": {
+          "rmse_kwh_per_hour": 0.43704402446746826,
+          "mae_kwh_per_hour": 0.23244625329971313,
+          "rmse_kwh_per_3h": 1.0711467266082764
+        },
+        "recent_cnn8": {
+          "rmse_kwh_per_hour": 0.435867041349411,
+          "mae_kwh_per_hour": 0.23586934804916382,
+          "rmse_kwh_per_3h": 1.0672906637191772
+        },
+        "recent_cnn16": {
+          "rmse_kwh_per_hour": 0.4364916980266571,
+          "mae_kwh_per_hour": 0.23536416888237,
+          "rmse_kwh_per_3h": 1.0689796209335327
+        },
+        "recent_cnn32": {
+          "rmse_kwh_per_hour": 0.4372955560684204,
+          "mae_kwh_per_hour": 0.23650653660297394,
+          "rmse_kwh_per_3h": 1.0707424879074097
+        },
+        "recent_manual": {
+          "rmse_kwh_per_hour": 0.43753963708877563,
+          "mae_kwh_per_hour": 0.23193207383155823,
+          "rmse_kwh_per_3h": 1.0707628726959229
+        }
+      },
+      "epochs": {
+        "recent_cnn": 12,
+        "recent_cnn8": 12,
+        "recent_cnn16": 12,
+        "recent_cnn32": 12,
+        "recent_manual": 11
+      }
+    },
+    {
+      "fold": 4,
+      "fit_household_weeks": 6284,
+      "test_household_weeks": 1884,
+      "test_households": 660,
+      "scores": {
+        "last_week": {
+          "rmse_kwh_per_hour": 0.536254346370697,
+          "mae_kwh_per_hour": 0.2581557631492615,
+          "rmse_kwh_per_3h": 1.3074012994766235
+        },
+        "two_week_mean": {
+          "rmse_kwh_per_hour": 0.46863192319869995,
+          "mae_kwh_per_hour": 0.23332594335079193,
+          "rmse_kwh_per_3h": 1.1458853483200073
+        },
+        "historical_mean": {
+          "rmse_kwh_per_hour": 0.5349019169807434,
+          "mae_kwh_per_hour": 0.2525443732738495,
+          "rmse_kwh_per_3h": 1.4235012531280518
+        },
+        "recent_cnn": {
+          "rmse_kwh_per_hour": 0.4360276162624359,
+          "mae_kwh_per_hour": 0.2309853881597519,
+          "rmse_kwh_per_3h": 1.0918620824813843
+        },
+        "recent_cnn8": {
+          "rmse_kwh_per_hour": 0.4387786388397217,
+          "mae_kwh_per_hour": 0.23129044473171234,
+          "rmse_kwh_per_3h": 1.0976321697235107
+        },
+        "recent_cnn16": {
+          "rmse_kwh_per_hour": 0.43876856565475464,
+          "mae_kwh_per_hour": 0.23301634192466736,
+          "rmse_kwh_per_3h": 1.0974966287612915
+        },
+        "recent_cnn32": {
+          "rmse_kwh_per_hour": 0.43888014554977417,
+          "mae_kwh_per_hour": 0.23459617793560028,
+          "rmse_kwh_per_3h": 1.097364068031311
+        },
+        "recent_manual": {
+          "rmse_kwh_per_hour": 0.43452566862106323,
+          "mae_kwh_per_hour": 0.22645379602909088,
+          "rmse_kwh_per_3h": 1.0868983268737793
+        }
+      },
+      "epochs": {
+        "recent_cnn": 5,
+        "recent_cnn8": 2,
+        "recent_cnn16": 2,
+        "recent_cnn32": 2,
+        "recent_manual": 5
+      }
+    },
+    {
+      "fold": 5,
+      "fit_household_weeks": 6277,
+      "test_household_weeks": 1871,
+      "test_households": 660,
+      "scores": {
+        "last_week": {
+          "rmse_kwh_per_hour": 0.48277971148490906,
+          "mae_kwh_per_hour": 0.2431580275297165,
+          "rmse_kwh_per_3h": 1.1389501094818115
+        },
+        "two_week_mean": {
+          "rmse_kwh_per_hour": 0.42875927686691284,
+          "mae_kwh_per_hour": 0.22150182723999023,
+          "rmse_kwh_per_3h": 1.0219182968139648
+        },
+        "historical_mean": {
+          "rmse_kwh_per_hour": 0.4908493459224701,
+          "mae_kwh_per_hour": 0.24342721700668335,
+          "rmse_kwh_per_3h": 1.288630723953247
+        },
+        "recent_cnn": {
+          "rmse_kwh_per_hour": 0.389748752117157,
+          "mae_kwh_per_hour": 0.21838520467281342,
+          "rmse_kwh_per_3h": 0.9474080204963684
+        },
+        "recent_cnn8": {
+          "rmse_kwh_per_hour": 0.38731494545936584,
+          "mae_kwh_per_hour": 0.21692334115505219,
+          "rmse_kwh_per_3h": 0.9389715790748596
+        },
+        "recent_cnn16": {
+          "rmse_kwh_per_hour": 0.3877985179424286,
+          "mae_kwh_per_hour": 0.21743933856487274,
+          "rmse_kwh_per_3h": 0.9400907754898071
+        },
+        "recent_cnn32": {
+          "rmse_kwh_per_hour": 0.3880983293056488,
+          "mae_kwh_per_hour": 0.21727107465267181,
+          "rmse_kwh_per_3h": 0.9411445260047913
+        },
+        "recent_manual": {
+          "rmse_kwh_per_hour": 0.39150816202163696,
+          "mae_kwh_per_hour": 0.21803341805934906,
+          "rmse_kwh_per_3h": 0.9517969489097595
+        }
+      },
+      "epochs": {
+        "recent_cnn": 14,
+        "recent_cnn8": 14,
+        "recent_cnn16": 14,
+        "recent_cnn32": 14,
+        "recent_manual": 10
+      }
+    }
+  ],
+  "definition": "Hourly kWh; three consecutive complete weeks; forward prediction on held-out households."
+}

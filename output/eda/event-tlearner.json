@@ -1,0 +1,3001 @@
+{
+  "households": {
+    "dynamic": 817,
+    "control": 3071
+  },
+  "excluded_households_for_undefined_share": 45,
+  "folds": 5,
+  "used_events": [
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-01-04",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-01",
+        "2013-02-22"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-01-07",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-14",
+        "2013-01-21"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-01-09",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-30"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-01-11",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-01",
+        "2013-02-22"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-01-13",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-24",
+        "2013-03-03"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-01-16",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-02",
+        "2013-01-23"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-01-25",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-01"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-01-28",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-21",
+        "2013-02-18"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-02-03",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-24",
+        "2013-03-03"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-02-05",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-22",
+        "2013-02-12"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L24",
+      "day": "2013-02-07",
+      "window_hours": [
+        24.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-31"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-02-11",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-21",
+        "2013-02-18"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-02-15",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-01"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-02-17",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-03-03",
+        "2013-03-10"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-02-26",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-22",
+        "2013-03-05"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-02-27",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-13",
+        "2013-04-03"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-02-28",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-31",
+        "2013-04-11"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-03-01",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-22",
+        "2013-03-22"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-03-07",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-31",
+        "2013-04-18"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-03-08",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-02-22",
+        "2013-03-22"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-03-14",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-01-31",
+        "2013-04-18"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-03-19",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-03-12",
+        "2013-04-02"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-04-05",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-03-22",
+        "2013-04-19"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-04-08",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-01",
+        "2013-04-29"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-04-10",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-17",
+        "2013-05-15"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-04-13",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-06",
+        "2013-05-04"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-04-16",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-02",
+        "2013-05-21"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-04-21",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-14",
+        "2013-04-28"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-04-26",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-19",
+        "2013-05-10"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-04-27",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-06",
+        "2013-05-04"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-05-08",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-04-24",
+        "2013-05-15"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-05-13",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-06",
+        "2013-05-20"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-05-18",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-11",
+        "2013-06-01"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-05-25",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-11",
+        "2013-06-01"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-05-29",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-22",
+        "2013-05-15"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-06-03",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-27",
+        "2013-06-10"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-06-12",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-05",
+        "2013-07-10"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-06-13",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-30",
+        "2013-06-27"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-06-15",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-01",
+        "2013-06-22"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-06-17",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-10",
+        "2013-06-24"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-06-18",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-04",
+        "2013-07-09"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-06-19",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-05",
+        "2013-07-10"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-06-26",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-22",
+        "2013-08-14"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-06-30",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-23",
+        "2013-07-07"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-07-03",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-05-22",
+        "2013-08-14"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-07-05",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-28",
+        "2013-08-02"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-07-12",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-28",
+        "2013-08-02"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-07-14",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-07",
+        "2013-08-04"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-07-19",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-28",
+        "2013-08-02"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-07-22",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-15",
+        "2013-08-19"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-07-24",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-14",
+        "2013-08-21"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-07-25",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-06-27",
+        "2013-08-01"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-07-27",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-20",
+        "2013-08-03"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-07-30",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-16",
+        "2013-08-20"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-07-31",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-17",
+        "2013-08-07"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-08-06",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-16",
+        "2013-08-20"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-08-09",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-02",
+        "2013-08-23"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-08-13",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-16",
+        "2013-08-20"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-08-17",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-10",
+        "2013-09-14"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-08-18",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-11",
+        "2013-09-22"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-08-25",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-11",
+        "2013-09-22"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-08-28",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-21",
+        "2013-09-04"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-09-01",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-11",
+        "2013-09-22"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-09-02",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-07-08",
+        "2013-09-23"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-09-03",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-20",
+        "2013-09-10"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-09-08",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-08-11",
+        "2013-09-22"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-09-13",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-06",
+        "2013-09-20"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-09-16",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-09",
+        "2013-09-23"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-09-17",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-10",
+        "2013-09-24"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-09-29",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-10-06",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-10-11",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-04",
+        "2013-10-25"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-10-15",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-08",
+        "2013-10-22"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-10-16",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-09",
+        "2013-10-23"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-10-17",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-03",
+        "2013-10-24"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H6",
+      "day": "2013-10-18",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-09-20",
+        "2013-10-25"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-11-03",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-27",
+        "2013-11-10"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-11-05",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-10-22",
+        "2013-11-12"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-11-14",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-07",
+        "2013-10-24"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-11-21",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-07",
+        "2013-12-05"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L6",
+      "day": "2013-11-29",
+      "window_hours": [
+        6.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-22",
+        "2013-12-20"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-12-01",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-24",
+        "2013-12-08"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-12-04",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-06",
+        "2013-10-23"
+      ]
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-12-07",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-23",
+        "2013-12-21"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-12-12",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-12-05",
+        "2013-11-07"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L24",
+      "day": "2013-12-19",
+      "window_hours": [
+        24.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-11-07",
+        "2013-10-24"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-12-26",
+      "window_hours": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-12-05",
+        "2013-11-07"
+      ]
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L12",
+      "day": "2013-12-29",
+      "window_hours": [
+        12.0,
+        3.0,
+        3.0
+      ],
+      "reference_days": [
+        "2013-12-22",
+        "2013-12-08"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-01-19",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-02-23",
+        "2013-03-02"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-01-29",
+      "window_hours": [
+        3.0,
+        2.0,
+        19.0
+      ],
+      "reference_days": [
+        "2013-01-22",
+        "2013-02-12"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-02-09",
+      "window_hours": [
+        4.0,
+        5.0,
+        15.0
+      ],
+      "reference_days": [
+        "2013-01-26",
+        "2013-02-23"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-02-20",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-01-30",
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-03-16",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-03-09",
+        "2013-03-23"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-03-21",
+      "window_hours": [
+        3.0,
+        2.0,
+        19.0
+      ],
+      "reference_days": [
+        "2013-01-31",
+        "2013-04-11"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "3_day",
+      "day": "2013-03-27",
+      "window_hours": [
+        18.0,
+        36.0,
+        18.0
+      ],
+      "reference_days": [
+        "2013-01-30",
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-04-23",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-04-02",
+        "2013-05-14"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "3_day",
+      "day": "2013-05-01",
+      "window_hours": [
+        18.0,
+        36.0,
+        18.0
+      ],
+      "reference_days": [
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-10-13",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-10-20",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-11-26",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-10-22",
+        "2013-10-08"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-12-15",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-12-08",
+        "2013-12-22"
+      ]
+    }
+  ],
+  "excluded_events": [
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-06-07",
+      "reason": "Incomplete windows or adjacent hours were not at the expected rate"
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H12",
+      "day": "2013-06-08",
+      "reason": "Incomplete windows or adjacent hours were not at the expected rate"
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L24",
+      "day": "2013-06-20",
+      "reason": "No comparable no-signal dates within eight weeks"
+    },
+    {
+      "kind": "sb_high",
+      "tag": "H3",
+      "day": "2013-10-30",
+      "reason": "Incomplete windows or adjacent hours were not at the expected rate"
+    },
+    {
+      "kind": "sb_low",
+      "tag": "L3",
+      "day": "2013-10-31",
+      "reason": "Incomplete windows or adjacent hours were not at the expected rate"
+    }
+  ],
+  "observed_difference": {
+    "sb_high_signal_kwh": -0.16576396943441374,
+    "sb_high_before_kwh": 0.005015872837151832,
+    "sb_high_after_kwh": 0.009163076686361998,
+    "sb_low_signal_kwh": 0.2822361936834264,
+    "sb_low_before_kwh": -0.030163429137358998,
+    "sb_low_after_kwh": 0.009426798554082395,
+    "cm_signal_kwh": -0.3740614392926702,
+    "cm_before_kwh": 0.5374374628703092,
+    "cm_after_kwh": 0.11101658468715069,
+    "cm_share_pp": -2.4548595085661438
+  },
+  "models": {
+    "volume": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh"
+      ],
+      "outcomes": {
+        "sb_high_signal_kwh": {
+          "ate": -0.16950655384668492,
+          "att": -0.16520478154104942,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2209227948109741,
+                "mae": 0.1451995664306495
+              },
+              "constant": {
+                "rmse": 0.21921608807108833,
+                "mae": 0.14537635698917364
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.3367032937297996,
+                "mae": 0.21045347796863756
+              },
+              "constant": {
+                "rmse": 0.3138760885917466,
+                "mae": 0.20861468791206977
+              }
+            }
+          }
+        },
+        "sb_high_before_kwh": {
+          "ate": 0.0029022501044974466,
+          "att": 0.0032117059221537974,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.1538712845732504,
+                "mae": 0.09837503860989971
+              },
+              "constant": {
+                "rmse": 0.1496931603572045,
+                "mae": 0.09742855036378814
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.1512654926824129,
+                "mae": 0.09819309975844964
+              },
+              "constant": {
+                "rmse": 0.14781850109292274,
+                "mae": 0.0962650867288506
+              }
+            }
+          }
+        },
+        "sb_high_after_kwh": {
+          "ate": 0.009720526363331755,
+          "att": 0.010854035272739837,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.15034896046892607,
+                "mae": 0.0982414156541649
+              },
+              "constant": {
+                "rmse": 0.1489332991505256,
+                "mae": 0.09818032261553072
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.16246594308101261,
+                "mae": 0.10633745983710574
+              },
+              "constant": {
+                "rmse": 0.15354409176195802,
+                "mae": 0.10427500290870767
+              }
+            }
+          }
+        },
+        "sb_low_signal_kwh": {
+          "ate": 0.28083255626987186,
+          "att": 0.2782321019090183,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2845380916439934,
+                "mae": 0.17479241038644844
+              },
+              "constant": {
+                "rmse": 0.29634345818731833,
+                "mae": 0.18313910214297607
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.5928944629861074,
+                "mae": 0.37325591860698276
+              },
+              "constant": {
+                "rmse": 0.5901513354502677,
+                "mae": 0.3926698788230786
+              }
+            }
+          }
+        },
+        "sb_low_before_kwh": {
+          "ate": -0.032169055008054614,
+          "att": -0.028775564789057583,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13909779372308714,
+                "mae": 0.08938316494717936
+              },
+              "constant": {
+                "rmse": 0.1364960865558012,
+                "mae": 0.0885657520216015
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14677567261132943,
+                "mae": 0.09164409668955426
+              },
+              "constant": {
+                "rmse": 0.1349140613376329,
+                "mae": 0.08711205367261436
+              }
+            }
+          }
+        },
+        "sb_low_after_kwh": {
+          "ate": 0.010282213634419338,
+          "att": 0.010748710171426057,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13760579523416727,
+                "mae": 0.09035634897323494
+              },
+              "constant": {
+                "rmse": 0.13670047433170313,
+                "mae": 0.09109416511354781
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.1324178983182798,
+                "mae": 0.09051217836426896
+              },
+              "constant": {
+                "rmse": 0.13775365400445694,
+                "mae": 0.09469873045341166
+              }
+            }
+          }
+        },
+        "cm_signal_kwh": {
+          "ate": -0.3963587782410762,
+          "att": -0.3859564487467836,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.9625225289851583,
+                "mae": 0.576038672892419
+              },
+              "constant": {
+                "rmse": 0.9885466186919517,
+                "mae": 0.6078664378182831
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.211306110960273,
+                "mae": 0.728255079470812
+              },
+              "constant": {
+                "rmse": 1.1852201647621496,
+                "mae": 0.7098298479291897
+              }
+            }
+          }
+        },
+        "cm_before_kwh": {
+          "ate": 0.5569623164677372,
+          "att": 0.5209821620306303,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 1.2877692454272582,
+                "mae": 0.7716527280097586
+              },
+              "constant": {
+                "rmse": 1.432534616751264,
+                "mae": 0.8808323295270206
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.6773710232664905,
+                "mae": 1.0446069537105898
+              },
+              "constant": {
+                "rmse": 1.799674384182902,
+                "mae": 1.219881921697988
+              }
+            }
+          }
+        },
+        "cm_after_kwh": {
+          "ate": 0.11750966360736645,
+          "att": 0.1112079397399626,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.71511355210398,
+                "mae": 0.39919272302602793
+              },
+              "constant": {
+                "rmse": 0.6968152593583665,
+                "mae": 0.3925787495166863
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.8268519711399688,
+                "mae": 0.47203950101025915
+              },
+              "constant": {
+                "rmse": 0.7815317875219201,
+                "mae": 0.4593872585565132
+              }
+            }
+          }
+        },
+        "cm_share_pp": {
+          "ate": -2.427306678437656,
+          "att": -2.419407575645437,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 2.4639090378205672,
+                "mae": 1.8395696377130095
+              },
+              "constant": {
+                "rmse": 2.4460728311736935,
+                "mae": 1.8267100757999963
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 4.89143786392083,
+                "mae": 3.416233405109385
+              },
+              "constant": {
+                "rmse": 4.720252611294758,
+                "mae": 3.3390642573672205
+              }
+            }
+          }
+        },
+        "sb_high_net_kwh": {
+          "ate": -0.15688377737885573,
+          "att": -0.15113904034615577
+        },
+        "sb_low_net_kwh": {
+          "ate": 0.2589457148962366,
+          "att": 0.2602052472913868
+        },
+        "cm_net_kwh": {
+          "ate": 0.27811320183402743,
+          "att": 0.2462336530238093
+        }
+      }
+    },
+    "shape_and_variability": {
+      "features": [
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap"
+      ],
+      "outcomes": {
+        "sb_high_signal_kwh": {
+          "ate": -0.1678953836889758,
+          "att": -0.16811219086683568,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.22066097973909837,
+                "mae": 0.14784671755442857
+              },
+              "constant": {
+                "rmse": 0.21921608807108833,
+                "mae": 0.14537635698917364
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.3136138978205141,
+                "mae": 0.21150172041121024
+              },
+              "constant": {
+                "rmse": 0.3138760885917466,
+                "mae": 0.20861468791206977
+              }
+            }
+          }
+        },
+        "sb_high_before_kwh": {
+          "ate": 0.0052952216166424265,
+          "att": 0.005290902939453668,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.15115306271481052,
+                "mae": 0.09934318302593405
+              },
+              "constant": {
+                "rmse": 0.1496931603572045,
+                "mae": 0.09742855036378814
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15353057000579098,
+                "mae": 0.10155491612374322
+              },
+              "constant": {
+                "rmse": 0.14781850109292274,
+                "mae": 0.0962650867288506
+              }
+            }
+          }
+        },
+        "sb_high_after_kwh": {
+          "ate": 0.008707143072301022,
+          "att": 0.011496136498868619,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.1495873855443305,
+                "mae": 0.09913755677911383
+              },
+              "constant": {
+                "rmse": 0.1489332991505256,
+                "mae": 0.09818032261553072
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15670702487378368,
+                "mae": 0.10904479501020264
+              },
+              "constant": {
+                "rmse": 0.15354409176195802,
+                "mae": 0.10427500290870767
+              }
+            }
+          }
+        },
+        "sb_low_signal_kwh": {
+          "ate": 0.2774562605507773,
+          "att": 0.2845383859344962,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.29758122843204643,
+                "mae": 0.18522084674639314
+              },
+              "constant": {
+                "rmse": 0.29634345818731833,
+                "mae": 0.18313910214297607
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.5972904384094859,
+                "mae": 0.3970521867164023
+              },
+              "constant": {
+                "rmse": 0.5901513354502677,
+                "mae": 0.3926698788230786
+              }
+            }
+          }
+        },
+        "sb_low_before_kwh": {
+          "ate": -0.03215359904858212,
+          "att": -0.03154032690350235,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13823253445888967,
+                "mae": 0.09054772067092988
+              },
+              "constant": {
+                "rmse": 0.1364960865558012,
+                "mae": 0.0885657520216015
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.13906042206820413,
+                "mae": 0.09097474138538128
+              },
+              "constant": {
+                "rmse": 0.1349140613376329,
+                "mae": 0.08711205367261436
+              }
+            }
+          }
+        },
+        "sb_low_after_kwh": {
+          "ate": 0.008134370161847196,
+          "att": 0.008103724234584135,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13684079896975243,
+                "mae": 0.09153087531769702
+              },
+              "constant": {
+                "rmse": 0.13670047433170313,
+                "mae": 0.09109416511354781
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14621987175948212,
+                "mae": 0.10157812339120798
+              },
+              "constant": {
+                "rmse": 0.13775365400445694,
+                "mae": 0.09469873045341166
+              }
+            }
+          }
+        },
+        "cm_signal_kwh": {
+          "ate": -0.3647385690311827,
+          "att": -0.3646017030160796,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.9973485440234726,
+                "mae": 0.6125223787448987
+              },
+              "constant": {
+                "rmse": 0.9885466186919517,
+                "mae": 0.6078664378182831
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.1999541440438877,
+                "mae": 0.7436119024252026
+              },
+              "constant": {
+                "rmse": 1.1852201647621496,
+                "mae": 0.7098298479291897
+              }
+            }
+          }
+        },
+        "cm_before_kwh": {
+          "ate": 0.5521075001433554,
+          "att": 0.5632273001910382,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 1.406241682400792,
+                "mae": 0.8642842073591954
+              },
+              "constant": {
+                "rmse": 1.432534616751264,
+                "mae": 0.8808323295270206
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.8131082487792662,
+                "mae": 1.2242563042448222
+              },
+              "constant": {
+                "rmse": 1.799674384182902,
+                "mae": 1.219881921697988
+              }
+            }
+          }
+        },
+        "cm_after_kwh": {
+          "ate": 0.09752459116746878,
+          "att": 0.11561425479246228,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.7023383542771664,
+                "mae": 0.4078106420343336
+              },
+              "constant": {
+                "rmse": 0.6968152593583665,
+                "mae": 0.3925787495166863
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.7950072979673969,
+                "mae": 0.48145210266435756
+              },
+              "constant": {
+                "rmse": 0.7815317875219201,
+                "mae": 0.4593872585565132
+              }
+            }
+          }
+        },
+        "cm_share_pp": {
+          "ate": -2.388413334697784,
+          "att": -2.5008370425545574,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 2.476589140105764,
+                "mae": 1.8390191309239838
+              },
+              "constant": {
+                "rmse": 2.4460728311736935,
+                "mae": 1.8267100757999963
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 4.81084392768243,
+                "mae": 3.4039330860939208
+              },
+              "constant": {
+                "rmse": 4.720252611294758,
+                "mae": 3.3390642573672205
+              }
+            }
+          }
+        },
+        "sb_high_net_kwh": {
+          "ate": -0.15389301900003236,
+          "att": -0.15132515142851338
+        },
+        "sb_low_net_kwh": {
+          "ate": 0.2534370316640424,
+          "att": 0.261101783265578
+        },
+        "cm_net_kwh": {
+          "ate": 0.2848935222796415,
+          "att": 0.3142398519674209
+        }
+      }
+    },
+    "history": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap"
+      ],
+      "outcomes": {
+        "sb_high_signal_kwh": {
+          "ate": -0.16773772669239126,
+          "att": -0.16165327686566774,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.22390761864775155,
+                "mae": 0.1466992572799372
+              },
+              "constant": {
+                "rmse": 0.21921608807108833,
+                "mae": 0.14537635698917364
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.3128141801642641,
+                "mae": 0.20300089423226253
+              },
+              "constant": {
+                "rmse": 0.3138760885917466,
+                "mae": 0.20861468791206977
+              }
+            }
+          }
+        },
+        "sb_high_before_kwh": {
+          "ate": 0.004370042847732675,
+          "att": 0.003849676422824806,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.15237761729493599,
+                "mae": 0.09870143671696256
+              },
+              "constant": {
+                "rmse": 0.1496931603572045,
+                "mae": 0.09742855036378814
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15658607594729493,
+                "mae": 0.10007387032958265
+              },
+              "constant": {
+                "rmse": 0.14781850109292274,
+                "mae": 0.0962650867288506
+              }
+            }
+          }
+        },
+        "sb_high_after_kwh": {
+          "ate": 0.009081277155811585,
+          "att": 0.011345029060911664,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.14855623449561736,
+                "mae": 0.09779866475113114
+              },
+              "constant": {
+                "rmse": 0.1489332991505256,
+                "mae": 0.09818032261553072
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15453508786054873,
+                "mae": 0.10613052930785702
+              },
+              "constant": {
+                "rmse": 0.15354409176195802,
+                "mae": 0.10427500290870767
+              }
+            }
+          }
+        },
+        "sb_low_signal_kwh": {
+          "ate": 0.2751534978959792,
+          "att": 0.27371777791147733,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.29118448051758083,
+                "mae": 0.17732519591844126
+              },
+              "constant": {
+                "rmse": 0.29634345818731833,
+                "mae": 0.18313910214297607
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.574437677978017,
+                "mae": 0.36376207264004684
+              },
+              "constant": {
+                "rmse": 0.5901513354502677,
+                "mae": 0.3926698788230786
+              }
+            }
+          }
+        },
+        "sb_low_before_kwh": {
+          "ate": -0.032817569390974514,
+          "att": -0.030339173103098555,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.1387877369109247,
+                "mae": 0.08977372761969109
+              },
+              "constant": {
+                "rmse": 0.1364960865558012,
+                "mae": 0.0885657520216015
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14027603791873494,
+                "mae": 0.08858672830243206
+              },
+              "constant": {
+                "rmse": 0.1349140613376329,
+                "mae": 0.08711205367261436
+              }
+            }
+          }
+        },
+        "sb_low_after_kwh": {
+          "ate": 0.008586583208985372,
+          "att": 0.008817864823108939,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13733237458418798,
+                "mae": 0.09070118978114441
+              },
+              "constant": {
+                "rmse": 0.13670047433170313,
+                "mae": 0.09109416511354781
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.13606247886062683,
+                "mae": 0.09361061496970864
+              },
+              "constant": {
+                "rmse": 0.13775365400445694,
+                "mae": 0.09469873045341166
+              }
+            }
+          }
+        },
+        "cm_signal_kwh": {
+          "ate": -0.381269652503978,
+          "att": -0.3628429305933346,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.9540458747613065,
+                "mae": 0.5725744942318269
+              },
+              "constant": {
+                "rmse": 0.9885466186919517,
+                "mae": 0.6078664378182831
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.1837131234883391,
+                "mae": 0.7175183244615263
+              },
+              "constant": {
+                "rmse": 1.1852201647621496,
+                "mae": 0.7098298479291897
+              }
+            }
+          }
+        },
+        "cm_before_kwh": {
+          "ate": 0.5751812487642795,
+          "att": 0.5628443958495392,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 1.3007689581705804,
+                "mae": 0.7737610281549242
+              },
+              "constant": {
+                "rmse": 1.432534616751264,
+                "mae": 0.8808323295270206
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.663565878515543,
+                "mae": 1.0410070913244345
+              },
+              "constant": {
+                "rmse": 1.799674384182902,
+                "mae": 1.219881921697988
+              }
+            }
+          }
+        },
+        "cm_after_kwh": {
+          "ate": 0.10184861150005624,
+          "att": 0.10386239384952049,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.6929262462405578,
+                "mae": 0.3923809747768425
+              },
+              "constant": {
+                "rmse": 0.6968152593583665,
+                "mae": 0.3925787495166863
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.8146056788742945,
+                "mae": 0.47533553239875637
+              },
+              "constant": {
+                "rmse": 0.7815317875219201,
+                "mae": 0.4593872585565132
+              }
+            }
+          }
+        },
+        "cm_share_pp": {
+          "ate": -2.400170480802081,
+          "att": -2.4977578183106286,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 2.4747711345925394,
+                "mae": 1.8398587276348535
+              },
+              "constant": {
+                "rmse": 2.4460728311736935,
+                "mae": 1.8267100757999963
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 4.813388764388061,
+                "mae": 3.399413976857391
+              },
+              "constant": {
+                "rmse": 4.720252611294758,
+                "mae": 3.3390642573672205
+              }
+            }
+          }
+        },
+        "sb_high_net_kwh": {
+          "ate": -0.154286406688847,
+          "att": -0.14645857138193127
+        },
+        "sb_low_net_kwh": {
+          "ate": 0.25092251171399005,
+          "att": 0.25219646963148773
+        },
+        "cm_net_kwh": {
+          "ate": 0.2957602077603577,
+          "att": 0.30386385910572505
+        }
+      }
+    },
+    "survey": {
+      "features": [
+        "dwelling_type",
+        "central_heat_single_option",
+        "water_heating_single_option",
+        "work_from_home_frequency",
+        "listed_known_ages",
+        "listed_under18",
+        "listed_age65plus"
+      ],
+      "outcomes": {
+        "sb_high_signal_kwh": {
+          "ate": -0.15025679153842111,
+          "att": -0.1633785337330748,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2191457681645636,
+                "mae": 0.1454752547476126
+              },
+              "constant": {
+                "rmse": 0.21921608807108833,
+                "mae": 0.14537635698917364
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.3149700502422889,
+                "mae": 0.20771834579208776
+              },
+              "constant": {
+                "rmse": 0.3138760885917466,
+                "mae": 0.20861468791206977
+              }
+            }
+          }
+        },
+        "sb_high_before_kwh": {
+          "ate": 0.010889101499730842,
+          "att": 0.004305991323379108,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.15051555829771446,
+                "mae": 0.09837282020196664
+              },
+              "constant": {
+                "rmse": 0.1496931603572045,
+                "mae": 0.09742855036378814
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14856205585412596,
+                "mae": 0.09790887753724926
+              },
+              "constant": {
+                "rmse": 0.14781850109292274,
+                "mae": 0.0962650867288506
+              }
+            }
+          }
+        },
+        "sb_high_after_kwh": {
+          "ate": 0.011233047753572135,
+          "att": 0.010104319066906575,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.1493409659942029,
+                "mae": 0.09867089793585165
+              },
+              "constant": {
+                "rmse": 0.1489332991505256,
+                "mae": 0.09818032261553072
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15957641187512553,
+                "mae": 0.10746521435522055
+              },
+              "constant": {
+                "rmse": 0.15354409176195802,
+                "mae": 0.10427500290870767
+              }
+            }
+          }
+        },
+        "sb_low_signal_kwh": {
+          "ate": 0.2702629307864112,
+          "att": 0.28813382614853666,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2965966627425877,
+                "mae": 0.1838489936648256
+              },
+              "constant": {
+                "rmse": 0.29634345818731833,
+                "mae": 0.18313910214297607
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.5983934244708764,
+                "mae": 0.3911381061595351
+              },
+              "constant": {
+                "rmse": 0.5901513354502677,
+                "mae": 0.3926698788230786
+              }
+            }
+          }
+        },
+        "sb_low_before_kwh": {
+          "ate": -0.019205650257345604,
+          "att": -0.026751254476348796,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13740533718310363,
+                "mae": 0.08966227402586488
+              },
+              "constant": {
+                "rmse": 0.1364960865558012,
+                "mae": 0.0885657520216015
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.13861982375581838,
+                "mae": 0.08911051379956204
+              },
+              "constant": {
+                "rmse": 0.1349140613376329,
+                "mae": 0.08711205367261436
+              }
+            }
+          }
+        },
+        "sb_low_after_kwh": {
+          "ate": 0.010776076863987993,
+          "att": 0.011945716101607688,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13793065440450814,
+                "mae": 0.09165218847278654
+              },
+              "constant": {
+                "rmse": 0.13670047433170313,
+                "mae": 0.09109416511354781
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14393899127186438,
+                "mae": 0.09748796352851281
+              },
+              "constant": {
+                "rmse": 0.13775365400445694,
+                "mae": 0.09469873045341166
+              }
+            }
+          }
+        },
+        "cm_signal_kwh": {
+          "ate": -0.3049746961508469,
+          "att": -0.37539959084222635,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.9935616234639193,
+                "mae": 0.6087059835626617
+              },
+              "constant": {
+                "rmse": 0.9885466186919517,
+                "mae": 0.6078664378182831
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.1971877516240266,
+                "mae": 0.7393350102908006
+              },
+              "constant": {
+                "rmse": 1.1852201647621496,
+                "mae": 0.7098298479291897
+              }
+            }
+          }
+        },
+        "cm_before_kwh": {
+          "ate": 0.568734901091899,
+          "att": 0.5521284491632383,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 1.4236634045101797,
+                "mae": 0.8760841556618469
+              },
+              "constant": {
+                "rmse": 1.432534616751264,
+                "mae": 0.8808323295270206
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.8189586221154437,
+                "mae": 1.1820228554116066
+              },
+              "constant": {
+                "rmse": 1.799674384182902,
+                "mae": 1.219881921697988
+              }
+            }
+          }
+        },
+        "cm_after_kwh": {
+          "ate": 0.045374565332878675,
+          "att": 0.1256421787558922,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.7019323614861218,
+                "mae": 0.3989274879805266
+              },
+              "constant": {
+                "rmse": 0.6968152593583665,
+                "mae": 0.3925787495166863
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.8106587745612189,
+                "mae": 0.4710542790571081
+              },
+              "constant": {
+                "rmse": 0.7815317875219201,
+                "mae": 0.4593872585565132
+              }
+            }
+          }
+        },
+        "cm_share_pp": {
+          "ate": -2.1072691147989864,
+          "att": -2.4342037160912784,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 2.4600915571652213,
+                "mae": 1.8439707105385499
+              },
+              "constant": {
+                "rmse": 2.4460728311736935,
+                "mae": 1.8267100757999963
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 4.752979055445245,
+                "mae": 3.3558697558667485
+              },
+              "constant": {
+                "rmse": 4.720252611294758,
+                "mae": 3.3390642573672205
+              }
+            }
+          }
+        },
+        "sb_high_net_kwh": {
+          "ate": -0.12813464228511812,
+          "att": -0.1489682233427891
+        },
+        "sb_low_net_kwh": {
+          "ate": 0.26183335739305363,
+          "att": 0.27332828777379553
+        },
+        "cm_net_kwh": {
+          "ate": 0.30913477027393077,
+          "att": 0.30237103707690416
+        }
+      }
+    },
+    "history_and_survey": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "weekday_night_weekly_sd_share",
+        "weekday_morning_weekly_sd_share",
+        "weekday_daytime_weekly_sd_share",
+        "weekday_evening_peak_weekly_sd_share",
+        "weekday_late_evening_weekly_sd_share",
+        "weekend_holiday_night_weekly_sd_share",
+        "weekend_holiday_morning_weekly_sd_share",
+        "weekend_holiday_daytime_weekly_sd_share",
+        "weekend_holiday_evening_peak_weekly_sd_share",
+        "weekend_holiday_late_evening_weekly_sd_share",
+        "weekend_minus_weekday_night_weekly_sd_share",
+        "weekend_minus_weekday_morning_weekly_sd_share",
+        "weekend_minus_weekday_daytime_weekly_sd_share",
+        "weekend_minus_weekday_evening_peak_weekly_sd_share",
+        "weekend_minus_weekday_late_evening_weekly_sd_share",
+        "weekday_mean_adjacent_week_shift",
+        "weekend_holiday_mean_adjacent_week_shift",
+        "mean_within_week_weekend_weekday_gap",
+        "dwelling_type",
+        "central_heat_single_option",
+        "water_heating_single_option",
+        "work_from_home_frequency",
+        "listed_known_ages",
+        "listed_under18",
+        "listed_age65plus"
+      ],
+      "outcomes": {
+        "sb_high_signal_kwh": {
+          "ate": -0.1610633614181464,
+          "att": -0.16025981663036898,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2242085000686383,
+                "mae": 0.14674497588619723
+              },
+              "constant": {
+                "rmse": 0.21921608807108833,
+                "mae": 0.14537635698917364
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.31316998254311074,
+                "mae": 0.20187981649994066
+              },
+              "constant": {
+                "rmse": 0.3138760885917466,
+                "mae": 0.20861468791206977
+              }
+            }
+          }
+        },
+        "sb_high_before_kwh": {
+          "ate": 0.006059871749823601,
+          "att": 0.003596045720239436,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.1516773705043844,
+                "mae": 0.09847722746848572
+              },
+              "constant": {
+                "rmse": 0.1496931603572045,
+                "mae": 0.09742855036378814
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.1543808384711734,
+                "mae": 0.09873088839791999
+              },
+              "constant": {
+                "rmse": 0.14781850109292274,
+                "mae": 0.0962650867288506
+              }
+            }
+          }
+        },
+        "sb_high_after_kwh": {
+          "ate": 0.00842982271021277,
+          "att": 0.01132285405700276,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.14849875336749058,
+                "mae": 0.09784435663725212
+              },
+              "constant": {
+                "rmse": 0.1489332991505256,
+                "mae": 0.09818032261553072
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.15340274207132262,
+                "mae": 0.10498864522078957
+              },
+              "constant": {
+                "rmse": 0.15354409176195802,
+                "mae": 0.10427500290870767
+              }
+            }
+          }
+        },
+        "sb_low_signal_kwh": {
+          "ate": 0.2650492372590952,
+          "att": 0.2704356174906482,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.2903197240634725,
+                "mae": 0.17707062048671862
+              },
+              "constant": {
+                "rmse": 0.29634345818731833,
+                "mae": 0.18313910214297607
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.5760973660421693,
+                "mae": 0.3639702709578388
+              },
+              "constant": {
+                "rmse": 0.5901513354502677,
+                "mae": 0.3926698788230786
+              }
+            }
+          }
+        },
+        "sb_low_before_kwh": {
+          "ate": -0.02779176347922534,
+          "att": -0.029081852030007748,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13870547381888113,
+                "mae": 0.08975693273932854
+              },
+              "constant": {
+                "rmse": 0.1364960865558012,
+                "mae": 0.0885657520216015
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.14097925452411098,
+                "mae": 0.08917685403408335
+              },
+              "constant": {
+                "rmse": 0.1349140613376329,
+                "mae": 0.08711205367261436
+              }
+            }
+          }
+        },
+        "sb_low_after_kwh": {
+          "ate": 0.00790714546799813,
+          "att": 0.008261391265693831,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.13780790355350034,
+                "mae": 0.09087550673229908
+              },
+              "constant": {
+                "rmse": 0.13670047433170313,
+                "mae": 0.09109416511354781
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.13663570807189346,
+                "mae": 0.09407531870139724
+              },
+              "constant": {
+                "rmse": 0.13775365400445694,
+                "mae": 0.09469873045341166
+              }
+            }
+          }
+        },
+        "cm_signal_kwh": {
+          "ate": -0.373273585538225,
+          "att": -0.366665210345312,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.9531727168327129,
+                "mae": 0.5724422820593673
+              },
+              "constant": {
+                "rmse": 0.9885466186919517,
+                "mae": 0.6078664378182831
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.1868860421617753,
+                "mae": 0.7186410188106913
+              },
+              "constant": {
+                "rmse": 1.1852201647621496,
+                "mae": 0.7098298479291897
+              }
+            }
+          }
+        },
+        "cm_before_kwh": {
+          "ate": 0.5515841474569939,
+          "att": 0.5488740759816207,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 1.2967597118024485,
+                "mae": 0.7713551669582046
+              },
+              "constant": {
+                "rmse": 1.432534616751264,
+                "mae": 0.8808323295270206
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 1.657393284978994,
+                "mae": 1.0396283569521987
+              },
+              "constant": {
+                "rmse": 1.799674384182902,
+                "mae": 1.219881921697988
+              }
+            }
+          }
+        },
+        "cm_after_kwh": {
+          "ate": 0.06880836513310436,
+          "att": 0.10997847890977365,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 0.6945567886359635,
+                "mae": 0.39356738404128105
+              },
+              "constant": {
+                "rmse": 0.6968152593583665,
+                "mae": 0.3925787495166863
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 0.8213338599087682,
+                "mae": 0.47949838503400405
+              },
+              "constant": {
+                "rmse": 0.7815317875219201,
+                "mae": 0.4593872585565132
+              }
+            }
+          }
+        },
+        "cm_share_pp": {
+          "ate": -2.2317582285061617,
+          "att": -2.475536429410817,
+          "factual_prediction": {
+            "control": {
+              "xgboost": {
+                "rmse": 2.476763190998831,
+                "mae": 1.8402294160519193
+              },
+              "constant": {
+                "rmse": 2.4460728311736935,
+                "mae": 1.8267100757999963
+              }
+            },
+            "dynamic": {
+              "xgboost": {
+                "rmse": 4.778574756121987,
+                "mae": 3.3621121748820877
+              },
+              "constant": {
+                "rmse": 4.720252611294758,
+                "mae": 3.3390642573672205
+              }
+            }
+          }
+        },
+        "sb_high_net_kwh": {
+          "ate": -0.14657366695811,
+          "att": -0.14534091685312678
+        },
+        "sb_low_net_kwh": {
+          "ate": 0.24516461924786798,
+          "att": 0.2496151567263343
+        },
+        "cm_net_kwh": {
+          "ate": 0.24711892705187327,
+          "att": 0.29218734454608236
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2128 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  10pt,
+  a4paper,
+]{scrartcl}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+  \setmainfont[]{Georgia}
+  \setsansfont[]{Arial}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=20mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{caption}
+\usepackage{float}
+\newcommand{\KeepUpliftTogether}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi}
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\definecolor{ReportInk}{HTML}{1F2D3C}
+\definecolor{ReportMuted}{HTML}{405569}
+\makeatletter
+\renewcommand{\maketitle}{\noindent{\usekomafont{title}\@title\par}\vspace{.8\baselineskip}}
+\makeatother
+\RedeclareSectionCommand[beforeskip=2.2ex,afterskip=.95ex,afterindent=false,tocbeforeskip=2pt]{section}
+\RedeclareSectionCommand[beforeskip=1.7ex,afterskip=.8ex,afterindent=false]{subsection}
+\RedeclareSectionCommand[beforeskip=1.45ex,afterskip=.55ex,afterindent=false]{subsubsection}
+\setkomafont{title}{\sffamily\bfseries\color{ReportInk}\fontsize{21}{26}\selectfont}
+\setkomafont{section}{\sffamily\bfseries\Large\color{ReportInk}}
+\setkomafont{subsection}{\sffamily\bfseries\large\color{ReportInk}}
+\setkomafont{subsubsection}{\sffamily\bfseries\normalsize\color{ReportMuted}}
+\captionsetup[table]{labelformat=empty,font={small,rm,it},justification=raggedright,singlelinecheck=false,position=top,skip=5pt}
+\captionsetup[figure]{labelformat=empty,font={small,rm,it},justification=centering,skip=4pt}
+\floatplacement{figure}{H}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{10pt}
+\newfontfamily\ReportTableFont[BoldFont=AvenirNext-Medium,Numbers=Monospaced]{AvenirNext-Regular}
+\newfontfamily\ReportTableHeaderFont{AvenirNext-Italic}
+\newcommand{\ReportTableHeader}[1]{{\ReportTableHeaderFont #1}}
+\AtBeginEnvironment{longtable}{\ReportTableFont\fontsize{8.5}{10.8}\selectfont\renewcommand{\arraystretch}{1.12}}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{\fill}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{7pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\sffamily\small\color{ReportMuted}Low Carbon London}
+\fancyfoot[R]{\sffamily\small\color{ReportMuted}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\AtBeginDocument{\hypersetup{bookmarksdepth=3}}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  pdftitle={Low Carbon London: bills and demand response},
+  colorlinks=true,
+  linkcolor={ReportMuted},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={ReportMuted},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Low Carbon London: bills and demand response}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent{\small\color{ReportMuted}\itshape Independent study in applied causal inference · Developed in collaboration with OpenAI Codex}\par
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\hypertarget{executive-summary}{%
+\section{Executive summary}\label{executive-summary}}
+\enlargethispage{10pt}\begingroup\fontsize{9.6pt}{11.2pt}\selectfont\setlength{\parskip}{3pt}
+
+How much did the 2013 Low Carbon London dynamic tariff reduce demand in
+high-price hours? We use \textbf{causal inference} to estimate the average load reduction during high-price hours relative to the flat tariff and the additional response relative
+to matched hours without signals. We use \textbf{uplift modelling} to
+assess whether pre-trial data can identify stronger responders.
+
+The trial tested a dynamic electricity tariff. Households that met the
+trial requirements could choose to switch. We compare them with
+households that stayed on a flat tariff. The trial used two types of
+price signal. System Balancing (SB) used high or low prices to reduce or
+increase demand. Constraint Management (CM) placed a high-price window
+between two low-price windows to relieve local peaks. We use
+July--December 2012 meter readings to describe households, 2013 readings
+and tariff schedules to measure responses, and survey answers where
+available. \protect\hyperlink{data-and-household-features}{Data and
+household features}
+
+\textbf{Electricity bills.} Applying the dynamic rates to observed
+consumption, \textbf{88.8\%} of flat-tariff households would have paid
+less, with an average annual saving of \textbf{£12.47} across the group.
+\protect\hyperlink{electricity-costs}{Electricity costs}
+
+\hypertarget{effects-of-the-dynamic-tariff}{%
+\subsection{Effects of the dynamic
+tariff}\label{effects-of-the-dynamic-tariff}}
+
+We compare the same scheduled hours under both tariffs for 3,305
+households, including 705 on the dynamic tariff. We adjust for pre-trial
+use with 206 handcrafted features. AIPW and TMLE give similar estimates.
+The table shows AIPW estimates and 95\% household bootstrap intervals.
+Energy effects are per household per event. For CM, 21 signal
+days form 13 equally weighted episodes of one to three consecutive days.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Average treatment effects in the scheduled event
+windows}\tabularnewline
+\toprule()
+\ReportTableHeader{Signal and outcome} & \ReportTableHeader{AIPW estimate} & \ReportTableHeader{95\% CI} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Signal and outcome} & \ReportTableHeader{AIPW estimate} & \ReportTableHeader{95\% CI} \\
+\midrule()
+\endhead
+SB high-price use & −0.25 kWh & {[}−0.30, −0.19{]} \\*
+SB low-price use & +0.15 kWh & {[}+0.09, +0.22{]} \\*
+CM high-price use & −0.59 kWh & {[}−0.75, −0.43{]} \\*
+CM high-price share & −2.51 pp & {[}−2.93, −2.09{]} \\
+\bottomrule()
+\end{longtable}
+
+\textbf{Households responded to price signals as intended.} They used
+less electricity in high-price windows and more during low-price SB events.
+The confidence intervals in the table exclude zero. During high-price hours in 55 analysed events (42 SB events and 13 CM episodes), households on the
+dynamic tariff drew \textbf{32.7 kW less} on average than estimated
+under the flat tariff, a \textbf{9.9\% reduction} for that group (95\%
+CI 7.7\% to 12.0\%).
+\protect\hyperlink{aggregate-demand-in-high-price-windows}{Aggregate
+demand}
+
+\begin{samepage}
+\textbf{Demand on days without signals.} A difference-in-differences
+check estimated \textbf{0.40 kWh less per household per quiet day}. The
+results are consistent with a lasting change in everyday demand, and the
+estimated change depends on the sample and adjustment. During CM, extra
+use in the two low-price windows outweighed the reduction in the
+high-price window relative to comparable quiet hours. This is consistent
+with some demand shifting into those windows from outside the event.
+\protect\hyperlink{response-relative-to-days-without-signals}{Response
+relative to days without signals}
+
+\end{samepage}
+
+\textbf{Comparison with London A3.} A3's ATT-style estimate measures the
+short-term response among households on the dynamic tariff, using a
+baseline fitted on days without signals. Our main ATE compares demand
+under the two tariffs during the same event hours. Our participant-only
+estimates show slightly larger high-price reductions than A3's results
+section. After accounting for matched quiet hours, our ATT is close to
+the values in A3's results section for both SB signals.
+\protect\hyperlink{low-carbon-london-trial-report}{Comparison with A3}
+
+\hypertarget{questionnaire-and-feature-representation}{%
+\subsection{Questionnaire and feature
+representation}\label{questionnaire-and-feature-representation}}
+
+\textbf{Questionnaire.} Survey completion was part of trial eligibility.
+The response flag predicted tariff group membership (ROC-AUC about 0.7).
+Among 1,314 households with all nine core answers, adding those answers
+to the handcrafted profile changed the CM high-price estimate from
+\textbf{−0.71 to −0.72 kWh}. Estimates changed little for the other
+outcomes as well. \protect\hyperlink{what-the-survey-answers-add}{Survey
+comparison}
+
+\textbf{Pre-trial consumption profiles.} We compared handcrafted
+features describing the level, timing and stability of electricity use
+with two profiles learned by one-dimensional convolutional networks. One
+network was trained to forecast the next week's use. The other used
+contrastive learning to capture recurring patterns across weeks from the
+same household. All three profiles gave limited insight into household
+flexibility and what drove it. The handcrafted features helped
+distinguish stronger from weaker responses to high prices in our initial
+analysis. We used them to adjust the main ATE estimates and rank
+households in the uplift analysis.
+\protect\hyperlink{household-feature-representation}{Household feature
+representation}
+
+\hypertarget{uplift-modelling}{%
+\subsection{Can we identify more responsive households? (uplift
+modelling)}\label{uplift-modelling}}
+
+We tested whether a model using pre-trial meter readings could
+distinguish households by how strongly they would respond if they switched
+to the dynamic tariff.
+We ranked households separately for high-price SB, low-price SB and
+high-price CM. We compared X-learner, R-learner and causal forest, with
+DR-learner as an additional benchmark for low-price SB. We scored
+held-out rankings with AIPW in five household folds across 2013. We also
+trained the X-learner on January--October and tested it on
+November--December.
+
+For high-price CM, the estimated tariff-induced reduction was \textbf{0.83 kWh larger} per selected household per episode in the X-learner’s top quarter than under random selection in full-year cross-validation (95\% CI 0.27 to 1.45). On the temporal holdout, the handcrafted model’s intervals included zero for all three signals. Both neural profiles showed gains over random selection for high-price CM, and Contrastive-16 did so for high-price SB. Their paired advantages over the handcrafted profile remained uncertain. \protect\hyperlink{can-we-identify-more-responsive-households-uplift-modelling}{Household
+targeting}
+
+\endgroup
+
+\hypertarget{the-trial}{%
+\section{The trial}\label{the-trial}}
+
+\hypertarget{trial-design}{%
+\subsection{Trial design}\label{trial-design}}
+
+The 2013 Low Carbon London trial tested whether households could shift
+demand to help balance the power system and relieve local peaks.
+Eligible households could opt into a dynamic electricity tariff. The
+comparison group stayed on a flat tariff. Households were offered £100 for joining the dynamic tariff and a further £50 for staying until the end. The trial guaranteed to reimburse them at the end if the dynamic tariff cost more than their previous tariff.
+\href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=24}{Low
+Carbon London report A3, trial recruitment}
+
+\hypertarget{tariff-and-price-signals}{%
+\subsection{Tariff and price signals}\label{tariff-and-price-signals}}
+
+Households on the dynamic tariff were told the day before a price
+change. The three fixed rates were \textbf{3.99 p/kWh} (low),
+\textbf{11.76 p/kWh} (base), and \textbf{67.20 p/kWh} (high). The flat
+tariff charged \textbf{14.228 p/kWh}, above the dynamic tariff's base
+rate. The trial used two types of price signal, with different start
+times and window lengths.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{System Balancing (SB).} Each event used a single price window.
+  High prices encouraged households to use less electricity, and low
+  prices encouraged them to use more. Windows lasted 3, 6, or 12 hours,
+  with some low-price windows lasting 24 hours.
+\item
+  \textbf{Constraint Management (CM).} A high-price window targeted a
+  period of expected local demand. Two low-price windows, one before and
+  one after it, gave households cheaper times to use electricity. Events
+  included weekday morning and evening peaks and weekend daytime peaks.
+  \href{https://doc.ukdataservice.ac.uk/doc/7857/mrdoc/pdf/7857_userguide.pdf\#page=2}{UK Data Service trial
+  guide}
+\end{itemize}
+
+\hypertarget{event-calendar-and-examples}{%
+\subsection{Event calendar and
+examples}\label{event-calendar-and-examples}}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/tariff-signals-2013.png}
+\caption{Calendar of high-price SB, low-price SB, and CM events in 2013}
+\end{figure}
+
+\href{../../docs/../output/eda/tariff-signals-2013.png}{Full-size
+figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/tariff-signal-examples.png}
+\caption{Daily examples of high-price SB, low-price SB, and CM events}
+\end{figure}
+
+\href{../../docs/../output/eda/tariff-signal-examples.png}{Full-size
+figure}
+
+\hypertarget{research-questions}{%
+\section{Research questions}\label{research-questions}}
+
+The main question is how the dynamic tariff affected demand in the hours
+targeted by price signals. We look at three aspects of the tariff.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Electricity costs.} How did charges compare when we applied
+  both tariffs to the same household consumption profile?
+\item
+  \textbf{Demand response.} How did electricity use under the dynamic
+  tariff compare with the flat tariff during SB and CM signals? For CM,
+  what happened to demand in the two low-price windows?
+\item
+  \textbf{Household targeting.} Can pre-trial data help identify which
+  households would respond more strongly to each signal if they switched
+  to the dynamic tariff?
+\end{enumerate}
+
+\hypertarget{data-and-household-features}{%
+\section{Data and household
+features}\label{data-and-household-features}}
+
+\hypertarget{data-sources}{%
+\subsection{Data sources}\label{data-sources}}
+
+\begin{itemize}
+\item
+  \textbf{Smart meters.} Half-hourly electricity use from the UK Data
+  Service. We use July--December 2012 to describe household demand
+  before the trial and 2013 to measure bills and responses. We
+  interpolate gaps of one or two readings. Longer gaps remain missing.
+\item
+  \textbf{Tariff calendar.} The 2013 schedule gives the price and event
+  type for each half-hour. We apply the same analysis windows to both
+  tariff groups, so we compare consumption at the same times.
+\item
+  \textbf{Household and appliance survey.} The survey covered household
+  composition, housing, appliances, and heating. To join the dynamic
+  tariff, households had to opt in and meet eligibility rules, including
+  a compatible smart meter, a working in-home display, and a completed
+  survey. The flat-tariff group could therefore include both households
+  that were ineligible and households that chose to stay on their
+  tariff. Families who expected to stay on the flat tariff may have had
+  less reason to complete the survey.
+
+  The response flag predicted tariff group membership with a ROC-AUC of
+  about 0.7. This association can partly reflect how the trial recruited
+  households. We assess what the answers add among households with all
+  nine core answers. \href{https://doc.ukdataservice.ac.uk/doc/7857/mrdoc/pdf/7857_userguide.pdf\#page=3}{UK
+  Data Service trial guide} ·
+  \href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=25}{Low
+  Carbon London report A3, eligibility rules}
+\item
+  \textbf{Grid demand.} We use the England and Wales demand series to
+  identify regular peak hours.
+\end{itemize}
+
+\hypertarget{household-feature-representation}{%
+\subsection{Household feature
+representation}\label{household-feature-representation}}
+
+We tested three ways to describe households using pre-trial meter
+readings. We compared them on household retrieval, next-week forecasting
+and uplift ranking. The uplift ranking determines which profile we carry
+forward.
+
+\hypertarget{pre-trial-consumption-profiles}{%
+\subsubsection{Pre-trial consumption
+profiles}\label{pre-trial-consumption-profiles}}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Handcrafted profile.} We calculated \textbf{206 features} from
+  the 2012 meter readings. They describe the amount and timing of
+  consumption and how stable these patterns are. For example, we measure
+  how the share of use in different parts of the day varies over time,
+  including differences between weekdays and weekends.
+\item
+  \textbf{Forecast-trained household embedding.} A one-dimensional
+  convolutional neural network (CNN) compresses 13 weeks of hourly
+  readings from July--September 2012 into \textbf{8, 16, or 32
+  features}. A second branch takes the two most recent weeks. The model
+  uses both inputs to forecast the next week. For uplift modelling, we
+  use the fixed household embedding by itself.
+  \protect\hyperlink{a7-household-embedding-training}{Network and
+  training details}
+\item
+  \textbf{Contrastive learning.} We trained an encoder to bring weekly
+  profiles from the same household closer together. We used pairs of
+  distinct weeks from July--October 2012 and pooled July--August
+  embeddings into household vectors with \textbf{8 or 16 features} for
+  uplift modelling.
+\end{itemize}
+
+\hypertarget{retrieval-and-forecast-checks}{%
+\subsubsection{Retrieval and forecast
+checks}\label{retrieval-and-forecast-checks}}
+
+We ran two checks on pre-trial meter readings. For \textbf{KNN
+retrieval}, we used each of 3,305 December 2012 profiles to search the
+July--September profiles in the same held-out household fold. Top 1 and
+top 5 indicate how often the correct household appeared first or among
+the first five results. For the handcrafted profile, we use standardised
+Euclidean distance on 102 hourly summaries that can be recomputed over
+both windows. We use cosine distance for the embeddings.
+
+For the \textbf{next-week forecast}, we added each fixed household
+profile to a ridge model using the two preceding weeks. The 206
+handcrafted features use 2 July to 30 September 2012, the CNN's
+household input window. We learned day types from training households
+within each fold. We fitted the ridge on autumn 2012 targets and tested
+it on 9,364 December household-weeks from held-out households.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.25}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.13}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.13}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.25}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.24}}@{}}
+\caption{Household retrieval and next-week load forecasting on pre-trial
+data}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Representation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{KNN top 1}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{KNN top 5}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Forecast RMSE (kWh per hour)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{RMSE change vs recent-only}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Representation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{KNN top 1}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{KNN top 5}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Forecast RMSE (kWh per hour)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{RMSE change vs recent-only}
+\end{minipage} \\
+\midrule()
+\endhead
+Two-week mean & --- & --- & 0.4665 & --- \\*
+Recent weeks only (ridge) & --- & --- & 0.4281 & --- \\*
+Handcrafted & 35.1\% & 54.0\% & 0.4291 & +0.22\% \\*
+CNN-8 & 3.0\% & 8.7\% & 0.4273 & −0.19\% \\*
+CNN-16 & 5.8\% & 13.6\% & 0.4273 & −0.18\% \\*
+CNN-32 & 8.1\% & 17.5\% & 0.4272 & −0.22\% \\*
+Contrastive-8 & 24.9\% & 48.4\% & 0.4281 & 0.00\% \\*
+Contrastive-16 & 37.0\% & 58.5\% & 0.4280 & −0.02\% \\
+\bottomrule()
+\end{longtable}
+
+Contrastive-16 leads on household retrieval, with \textbf{58.5\%} in the
+top five. In the December forecast, the handcrafted profile increased
+hourly RMSE by \textbf{0.22\%} compared with the recent-weeks-only
+ridge. In the end-to-end CNN, adding the household embedding lowered
+hourly RMSE from 0.429 to about 0.428 kWh across all widths.
+\href{../../docs/../output/eda/recent-week-forecast-widths.json}{Original
+CNN forecast} ·
+\href{../../docs/../output/eda/profile-retrieval-forecast.json}{Retrieval
+and forecast results}
+
+\hypertarget{feature-selection-for-uplift-modelling}{%
+\subsubsection{Feature selection for uplift
+modelling}\label{feature-selection-for-uplift-modelling}}
+
+We compare six feature representations using only January--April 2013.
+This covers 17 high-price SB events, 13 low-price SB events and 8 CM
+events. In each of five household folds, we fit the same X-learner on
+the training households. We rank held-out households and use common AIPW
+scores based on the handcrafted profile to evaluate each ranking. Both
+steps use observed event-window outcomes. All features come from
+pre-trial meter readings.
+
+The table reports the estimated gap between the top and bottom quarters.
+A positive gap means the top quarter reduced use more at high prices or
+increased use more at low prices.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.245}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.125}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.15}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.165}}@{}}
+\caption{Uplift ranking by feature representation, January--April
+2013}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-32}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-16}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-32}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-16}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high-price use (kWh) & \textbf{+0.517} & −0.055 & −0.093 & −0.265 &
++0.110 & +0.184 \\*
+SB low-price use (kWh) & +0.132 & +0.030 & +0.117 & −0.116 & +0.404 &
++0.173 \\*
+CM high-price use (kWh) & \textbf{+1.881} & +0.039 & −0.096 & −0.268 &
++0.356 & +0.422 \\*
+CM high-price share (pp) & +0.240 & +1.716 & +1.866 & +2.237 & +0.896 &
++0.585 \\
+\bottomrule()
+\end{longtable}
+
+We select the \textbf{handcrafted profile} using the average gap for
+high-price SB and CM, giving the two signal types equal weight. It has
+the largest point estimate for both high-price outcomes. For high-price
+CM, the paired 95\% household bootstrap intervals favour the handcrafted
+profile over both contrastive widths. For SB, the intervals for both
+widths include zero at both prices.
+\href{../../docs/../output/eda/feature-validation-uplift.json}{Validation
+results}
+
+We carry the handcrafted profile into the main X-learner. This
+January--April comparison uses events inside the January--October
+training block. November--December is held out from fitting the
+rankings. Earlier exploratory runs examined late outcomes, so the
+temporal test is retrospective.
+\protect\hyperlink{validation-design}{Uplift validation design}
+
+\hypertarget{electricity-costs}{%
+\section{Electricity costs}\label{electricity-costs}}
+
+\hypertarget{repricing-the-same-consumption}{%
+\subsection{Repricing the same
+consumption}\label{repricing-the-same-consumption}}
+
+We applied both tariffs to the same 2013 meter readings for each
+household with a complete year of data. This measures the difference in
+energy charges at the household's observed level and timing of use. The estimates cover energy charges before any reimbursement or participation payments. We
+use a paired household bootstrap for the 95\% confidence intervals.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Flat-tariff group (3,109 households).} On their observed
+  profile, \textbf{88.8\%} would have paid less on the dynamic tariff.
+  The average saving was \textbf{£12.47} for the year (95\% CI £11.93 to
+  £13.01), or \textbf{2.4\%} of the flat-rate charge.
+\item
+  \textbf{Dynamic-tariff group (823 households).} On their observed
+  profile, \textbf{94.2\%} would have paid more at the flat rate. The
+  dynamic tariff saved \textbf{£20.10} on average for the year (95\% CI
+  £18.74 to £21.52), or \textbf{4.4\%} of the flat-rate charge.
+\end{itemize}
+
+In each chart, values below zero mean the other tariff would cost more.
+Most households on the flat tariff would have saved with their existing
+consumption.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/report-bill-comparison.png}
+\caption{Annual bill comparison for control households on the left and
+dynamic-tariff households on the right}
+\end{figure}
+
+\href{../../docs/../output/eda/report-bill-comparison.png}{Full-size
+figure} ·
+\href{../../docs/../output/eda/comparison-group-repricing.png}{Comparison
+group} ·
+\href{../../docs/../output/eda/dynamic-group-repricing.png}{Dynamic
+group}
+
+\hypertarget{difference-in-differences-check}{%
+\subsection{Difference-in-differences
+check}\label{difference-in-differences-check}}
+
+Repricing shows how charges differ when electricity use stays the same.
+To check how much households saved when consumption could also change,
+we compared the change in daily charges in both groups from
+July--December 2012 to the same months in 2013. The estimated saving for
+households on the dynamic tariff was \textbf{15.0p per household per
+day} (95\% CI 12.3p to 17.8p).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{11.3p per day} came from applying the dynamic rates to the
+  electricity these households actually used in 2013.
+\item
+  \textbf{3.7p per day} came from lower estimated total use, valued at
+  the flat rate (95\% CI 1.1p to 6.4p). This estimate assumes that total
+  use in both groups would have changed by the same amount without the
+  dynamic tariff.
+\end{itemize}
+
+The next section examines whether households also shifted electricity
+use between hours in response to individual price signals.
+
+\hypertarget{average-treatment-effects}{%
+\section{Average treatment effects}\label{average-treatment-effects}}
+
+Average daily grid demand shows when the usual peaks occur. In the
+household data, the share used during the regular evening peak changed
+by only −0.07 percentage points relative to the comparison group (95\%
+CI −0.26 to +0.13). Only 58 of the 252 high-price half-hours in
+July--December 2013 fell in that regular peak window. The tariff was
+designed around specific balancing and network needs, so we examine how
+households responded in the actual event windows.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/report-regular-peaks.png}
+\caption{Daily grid demand and regular peak windows on the left, and
+household electricity use by demand period on the right}
+\end{figure}
+
+\href{../../docs/../output/eda/report-regular-peaks.png}{Full-size
+figure} ·
+\href{https://www.figma.com/design/KaIg3t1ECmiZeV6ceyF6pR?node-id=1-2}{Editable
+figure in Figma}
+
+We estimate average treatment effects for two related questions.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Demand during events.} How much did the dynamic tariff change
+  electricity use in the scheduled event windows? For the grid, the
+  priority is how much load the tariff reduced during high-price
+  windows.
+\item
+  \textbf{Household response to signals.} How did the effect during
+  events differ from the effect in the same hours on comparable days
+  without a signal? The quiet windows provide a reference for demand on days
+  without signals.
+\end{itemize}
+
+\hypertarget{demand-during-events-without-reference-adjustment}{%
+\subsection{Demand during events without reference
+adjustment}\label{demand-during-events-without-reference-adjustment}}
+
+\hypertarget{potential-outcomes-in-event-windows}{%
+\subsubsection{Potential outcomes in event
+windows}\label{potential-outcomes-in-event-windows}}
+
+Let \(Y_{ij}(d)\) be household \(i\)'s electricity use or high-price
+share in the scheduled window of event \(j\) under tariff \(d\). Here
+\(d=1\) is the dynamic tariff and \(d=0\) is the flat tariff. Both
+scenarios use the same event hours. The flat-tariff household pays its
+usual rate in those hours.
+
+We average events of each signal type and define the tariff effect over
+the analysis sample.
+
+\[
+\bar Y_i(d)=\frac{1}{|\mathcal{J}|}\sum_{j\in\mathcal{J}}Y_{ij}(d),
+\qquad
+\operatorname{ATE}=\mathbb E_i\!\left[\bar Y_i(1)-\bar Y_i(0)\right].
+\]
+
+This is the effect of being on the tariff during the scheduled hours. It
+can include changes in everyday routines as well as a response to the
+advance notice. For each household we observe \(\bar Y_i(D_i)\) under
+its actual tariff \(D_i\). The outcome under the other tariff is
+counterfactual. Our \(d=1\) outcome model learns from households on the
+dynamic tariff and uses pre-trial features to predict what comparable
+flat-tariff households would have used under that tariff. The \(d=0\)
+model gives the reverse comparison. AIPW and TMLE combine those
+predictions with observed outcomes and estimated tariff probabilities.
+Households opted into the dynamic tariff, so we use these methods to
+adjust for measured differences between the groups. The analysis assumes
+overlap and comparable mean potential outcomes given the pre-trial
+features. Under these assumptions, both methods can give consistent
+estimates if either the outcome models or the tariff-choice model is
+correctly specified.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{SB high price (42 events).} Electricity used during the
+  high-price window, in kWh.
+\item
+  \textbf{SB low price (46 events).} Electricity used during the
+  low-price window, in kWh.
+\item
+  \textbf{CM high-price use (13 episodes).} Total electricity used
+  during the high-price windows in an episode, in kWh.
+\item
+  \textbf{CM high-price share (same 13 episodes).} The high-price
+  windows' share of use across all high- and low-price windows in an
+  episode. We report effects in percentage points.
+\end{itemize}
+
+We combine consecutive CM signal days into a single episode lasting one,
+two or three days. We sum energy within the relevant windows of each
+episode and give each episode equal weight in the ATE.
+\href{../../docs/../scripts/evaluate_ukds_event_tlearner.py}{Event construction}
+
+\hypertarget{analysis-setup}{%
+\subsubsection{Analysis setup}\label{analysis-setup}}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Calendar and households.} We keep the previously selected
+  events and the common sample of 3,305 households, including 705 on the
+  dynamic tariff. This lets us change the outcome while keeping the
+  calendar and sample fixed.
+\item
+  \textbf{Features.} The main adjustment uses the 206 handcrafted
+  features from pre-trial meter readings. A separate AIPW check compares
+  CNN-16 and Contrastive-16 on the same sample. We assess survey answers
+  separately among households with all nine core answers.
+  \protect\hyperlink{household-feature-representation}{Household feature
+  representation}
+\item
+  \textbf{Estimation.} XGBoost fits outcome and tariff models with
+  five-fold cross-fitting by household. The 95\% intervals use 4,000
+  paired household bootstrap draws within tariff groups, with the
+  calendar and fitted models held fixed.
+\end{itemize}
+
+\hypertarget{results-in-the-scheduled-event-windows}{%
+\subsubsection{Results in the scheduled event
+windows}\label{results-in-the-scheduled-event-windows}}
+
+\begin{longtable}[]{@{}llrr@{}}
+\caption{SB high-price use (kWh)}\tabularnewline
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endhead
+Unadjusted & None & −0.319 & --- \\*
+\textbf{AIPW} & \textbf{Handcrafted} & \textbf{−0.246} &
+\textbf{{[}−0.301, −0.188{]}} \\*
+TMLE & Handcrafted & −0.246 & --- \\
+\bottomrule()
+\end{longtable}
+
+\begin{longtable}[]{@{}llrr@{}}
+\caption{SB low-price use (kWh)}\tabularnewline
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endhead
+Unadjusted & None & +0.047 & --- \\*
+\textbf{AIPW} & \textbf{Handcrafted} & \textbf{+0.154} &
+\textbf{{[}+0.091, +0.218{]}} \\*
+TMLE & Handcrafted & +0.152 & --- \\
+\bottomrule()
+\end{longtable}
+
+\begin{longtable}[]{@{}llrr@{}}
+\caption{CM high-price use (kWh)}\tabularnewline
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endhead
+Unadjusted & None & −0.745 & --- \\*
+\textbf{AIPW} & \textbf{Handcrafted} & \textbf{−0.589} &
+\textbf{{[}−0.748, −0.429{]}} \\*
+TMLE & Handcrafted & −0.591 & --- \\
+\bottomrule()
+\end{longtable}
+
+\begin{longtable}[]{@{}llrr@{}}
+\caption{CM high-price share (pp)}\tabularnewline
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Method} & \ReportTableHeader{Adjustment} & \ReportTableHeader{Estimate} & \ReportTableHeader{AIPW 95\%
+CI} \\
+\midrule()
+\endhead
+Unadjusted & None & −2.362 & --- \\*
+\textbf{AIPW} & \textbf{Handcrafted} & \textbf{−2.509} &
+\textbf{{[}−2.935, −2.094{]}} \\*
+TMLE & Handcrafted & −2.506 & --- \\
+\bottomrule()
+\end{longtable}
+
+\hypertarget{sensitivity-to-household-feature-representation}{%
+\subsubsection{Sensitivity to household feature
+representation}\label{sensitivity-to-household-feature-representation}}
+
+We use AIPW with the same events, 3,305 households, household folds and
+XGBoost settings. The compact profiles each use 16 pre-trial features.
+Intervals use the same bootstrap draws.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.24}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.25}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.25}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.26}}@{}}
+\caption{Event-window AIPW estimates by household representation (95\%
+CI)}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-16}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CNN-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Contrastive-16}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high-price use (kWh) & −0.246 {[}−0.301, −0.188{]} & −0.222
+{[}−0.304, −0.142{]} & −0.337 {[}−0.457, −0.213{]} \\*
+SB low-price use (kWh) & +0.154 {[}+0.091, +0.218{]} & +0.184 {[}+0.087,
++0.277{]} & +0.027 {[}−0.117, +0.178{]} \\*
+CM high-price use (kWh) & −0.589 {[}−0.748, −0.429{]} & −0.530
+{[}−0.775, −0.284{]} & −0.794 {[}−1.128, −0.453{]} \\*
+CM high-price share (pp) & −2.509 {[}−2.935, −2.094{]} & −2.339
+{[}−2.843, −1.861{]} & −2.497 {[}−2.946, −2.055{]} \\
+\bottomrule()
+\end{longtable}
+
+All three profiles give the same direction of effect for the four
+outcomes. All eight paired 95\% intervals for differences from the
+handcrafted estimate include zero. The Contrastive-16 interval for
+low-price SB includes zero. Unmeasured differences in eligibility and
+tariff choice can still affect all three estimates.
+\href{../../docs/../output/eda/ate-feature-sensitivity.json}{Paired AIPW
+sensitivity results}
+
+\hypertarget{what-the-survey-answers-add}{%
+\subsubsection{What the survey answers
+add}\label{what-the-survey-answers-add}}
+
+We fit the same models on the 1,314 households with all nine core
+answers and the required meter history. Adjusted columns give AIPW
+estimates.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\caption{Effect of adding survey answers on the complete-survey
+sample}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Unadjusted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Survey only}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + survey}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Unadjusted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Survey only}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + survey}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high-price use (kWh) & −0.257 & −0.268 & −0.252 & −0.252 \\*
+SB low-price use (kWh) & +0.159 & +0.097 & +0.160 & +0.162 \\*
+CM high-price use (kWh) & −0.711 & −0.771 & −0.714 & −0.719 \\*
+CM high-price share (pp) & −2.895 & −2.917 & −2.828 & −2.838 \\
+\bottomrule()
+\end{longtable}
+
+Adding survey answers preserves the estimated direction of all four
+effects. The paired intervals for the survey adjustment all include
+zero. This comparison applies to households with complete answers.
+\href{../../docs/../output/eda/event-only-ate.json}{Survey intervals}
+
+\hypertarget{sb-response-by-start-time}{%
+\subsubsection{SB response by start
+time}\label{sb-response-by-start-time}}
+
+We compare signals of the same price direction and duration at different
+London start times. Each estimate uses observed electricity use in the
+window and AIPW scores from the handcrafted profile. The intervals
+reflect uncertainty across households on these dates. Each point covers
+only two or three events, and start time can coincide with season and
+day of week.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/sb-event-only-start-time.png}
+\caption{AIPW estimates of observed electricity use by London start
+time}
+\end{figure}
+
+\protect\hyperlink{a3-sb-response-by-window-length}{Full estimates by
+duration}
+
+\hypertarget{robustness-checks}{%
+\subsubsection{Robustness checks}\label{robustness-checks}}
+
+We test whether the same differences appear on dates without signals and
+whether a single CM event or household drives the result.
+
+\textbf{Placebo dates.} We moved 92 event templates to the same weekday
+and hours on days without signals. Across 3,881 households, the raw
+contrasts on actual dates were outside the central 95\% of the 1,000
+quiet-day calendars for all four outcomes. Raw differences between
+tariff groups also appeared on quiet days. After adjustment with the
+handcrafted profile, the placebo estimate for low-price SB was
+\textbf{−0.09 kWh} per household per event (95\% CI {[}−0.15, −0.02{]}).
+The other three adjusted placebo intervals include zero. Quiet-day gaps
+could reflect differences between households or changes in routines
+under the dynamic tariff.
+\href{../../docs/../output/eda/event-only-date-placebo.json}{Placebo
+estimates}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/event-only-date-placebo.png}
+\caption{Observed tariff gaps on signal and quiet days across 1,000
+placebo calendars}
+\end{figure}
+
+\textbf{Omitting CM events or households.} The raw differences in both
+outcomes remained negative after omitting any one event or household.
+The figure shows the results for individual events.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/cm-event-only-influence.png}
+\caption{Leave-one-event-out sensitivity for observed high-price use and
+share}
+\end{figure}
+
+\href{../../docs/../output/eda/event-only-cm-influence.json}{Full event
+sensitivity results}
+
+\hypertarget{aggregate-demand-in-high-price-windows}{%
+\subsubsection{Aggregate demand in high-price
+windows}\label{aggregate-demand-in-high-price-windows}}
+
+For this calculation we target the \textbf{817 households on the dynamic
+tariff} in the wider meter sample. We estimate the ATT in the high-price
+windows using the handcrafted profile. We divide the estimated reduction
+in total electricity use by what those households would have used in the
+same hours on the flat tariff.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\caption{Aggregate high-price-window ATT for 817 dynamic-tariff households}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal type}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Events}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Estimated reduction (95\% CI)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Average demand reduction}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal type}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Events}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Estimated reduction (95\% CI)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Average demand reduction}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high & 42 & 10.2\% (8.3\% to 11.9\%) & 33.8 kW \\*
+CM high & 13 & 9.7\% (7.5\% to 11.8\%) & 49.4 kW \\*
+Both signal types & 55 & 10.0\% (8.1\% to 11.7\%) & 39.2 kW \\
+\bottomrule()
+\end{longtable}
+
+Across both signal types, the group used about \textbf{13.4 MWh less} in
+the high-price windows. These figures describe the combined demand of
+the dynamic-tariff households in the analysis. The wider network impact
+depends on the share of local load covered by the tariff and when
+households respond.
+\href{../../docs/../output/eda/event-only-ate.json}{Aggregate ATT}
+
+Restricting the aggregate calculation to the \textbf{705 dynamic-tariff
+households in the main analysis sample} gives a \textbf{9.9\%} reduction
+(95\% CI 7.7\% to 12.0\%), or \textbf{32.7 kW} less load on average
+across high-price hours in the same 55 events. The Executive Summary uses this estimate.
+\href{../../docs/../output/eda/event-only-ate.json}{Aggregate ATT by sample}
+
+\hypertarget{response-relative-to-days-without-signals}{%
+\subsection{Response relative to days without
+signals}\label{response-relative-to-days-without-signals}}
+
+We compare the tariff gap during signals with the gap in matched hours without signals.
+
+\hypertarget{potential-outcomes-with-reference-windows}{%
+\subsubsection{Potential outcomes with reference
+windows}\label{potential-outcomes-with-reference-windows}}
+
+Let \(\bar Q_i(d)\) be household \(i\)'s average outcome in the event
+windows under tariff \(d\). Let \(\bar R_i(d)\) be the corresponding
+average in matched windows without signals under the same tariff. We
+match by weekday, London clock hours and window length, and use the same
+windows for both groups.
+
+\[
+\begin{aligned}
+\tau_{\mathrm{event}} &= \mathbb E_i[\bar Q_i(1)-\bar Q_i(0)],\\
+\tau_{\mathrm{response}} &= \mathbb E_i[(\bar Q_i(1)-\bar R_i(1))-(\bar Q_i(0)-\bar R_i(0))],\\
+\tau_{\mathrm{reference}} &= \tau_{\mathrm{event}}-\tau_{\mathrm{response}}
+                          = \mathbb E_i[\bar R_i(1)-\bar R_i(0)].
+\end{aligned}
+\]
+
+\hypertarget{paired-aipw-estimates}{%
+\subsubsection{Paired AIPW estimates}\label{paired-aipw-estimates}}
+
+We use AIPW with the handcrafted profile on the same 3,305 households
+and events as above. The estimates share the same household bootstrap
+draws for their 95\% confidence intervals. Electricity use is in kWh per
+household per event. Shares are in percentage points.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.24}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.24}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.25}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.27}}@{}}
+\caption{Effects with and without a reference window}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Event-window ATE}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{ATE after subtracting the reference}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Implied reference-window ATE}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Event-window ATE}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{ATE after subtracting the reference}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Implied reference-window ATE}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high-price use (kWh) & −0.246 {[}−0.301, −0.188{]} & −0.150
+{[}−0.176, −0.126{]} & −0.096 {[}−0.146, −0.041{]} \\*
+SB low-price use (kWh) & +0.154 {[}+0.091, +0.218{]} & +0.251 {[}+0.207,
++0.296{]} & −0.097 {[}−0.154, −0.039{]} \\*
+CM high-price use (kWh) & −0.589 {[}−0.748, −0.429{]} & −0.336
+{[}−0.432, −0.238{]} & −0.253 {[}−0.377, −0.124{]} \\*
+CM high-price share (pp) & −2.509 {[}−2.935, −2.094{]} & −2.168
+{[}−2.557, −1.788{]} & −0.341 {[}−0.593, −0.095{]} \\
+\bottomrule()
+\end{longtable}
+
+Subtracting quiet-day use makes the high-price reductions smaller and
+the low-price SB increase larger. The negative reference-window
+estimates may reflect changes in everyday demand, remaining differences
+between the tariff groups, or both. Interpreting the reference-adjusted
+contrast as a signal effect assumes that the matched quiet windows
+capture how demand would have changed on the event day without the
+signal. \href{../../docs/../output/eda/ate-outcome-comparison.json}{Paired AIPW
+results}
+
+\hypertarget{how-demand-moved-across-the-three-cm-windows}{%
+\subsubsection{How demand moved across the three CM
+windows}\label{how-demand-moved-across-the-three-cm-windows}}
+
+Relative to matched quiet windows, demand rose by \textbf{0.52 kWh}
+before the expensive window and \textbf{0.10 kWh} after it. It fell by
+\textbf{0.34 kWh} in the expensive window. Across all three windows, the
+net response was \textbf{+0.29 kWh} per household per event (95\% CI
+{[}+0.09, +0.48{]}). These estimates compare each tariff group's change
+from its own quiet windows and then compare the changes across groups.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{/private/tmp/london-manual-effects.R3egiF/cm-reference-response-handcrafted.png}
+\caption{Handcrafted AIPW estimates of the event-to-reference response
+in the three CM windows and across the full episode}
+\end{figure}
+
+\href{../../docs/../output/eda/forecast-cnn16-ate.json}{CM window
+estimates} ·
+\protect\hyperlink{a8-half-hourly-response-to-cm-signals}{Half-hourly
+demand during the events}
+
+\hypertarget{difference-in-differences-on-days-without-signals}{%
+\subsubsection{Difference-in-differences on days without
+signals}\label{difference-in-differences-on-days-without-signals}}
+
+We compare July--December 2013 with the same weekdays and local hours
+364 days earlier. We use \textbf{59 pairs of full quiet days} from
+\textbf{2,814 households} with readings in both periods. The 2013 days
+have no signal on the day itself or on either adjacent day. Within those
+days, we also compare the hours used by the original reference
+templates. This gives 16 high-price SB, 25 low-price SB and 4 CM
+templates with a valid match.
+
+Let \(g_t(x)\) be the dynamic-minus-flat difference in quiet-window
+outcomes for households with pre-trial features \(x\) in year \(t\).
+Group membership in 2012 is defined by the tariff that households
+actually used in 2013. We estimate both gaps with the same handcrafted
+profile and AIPW.
+
+\[
+\mathrm{DiD}_{\mathrm{quiet}} = \mathbb E_X[g_{2013}(X)-g_{2012}(X)].
+\]
+
+\begin{longtable}[]{@{}lr@{}}
+\caption{Estimated changes on days without price signals}\tabularnewline
+\toprule()
+\ReportTableHeader{Quiet-day outcome} & \ReportTableHeader{Adjusted DiD {[}95\% CI{]}} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Quiet-day outcome} & \ReportTableHeader{Adjusted DiD {[}95\% CI{]}} \\
+\midrule()
+\endhead
+Whole quiet day (kWh per household per day) & −0.40 {[}−0.62,
+−0.19{]} \\*
+SB high-price use (kWh) in matched hours & −0.09 {[}−0.15, −0.04{]} \\*
+SB low-price use (kWh) in matched hours & −0.09 {[}−0.16, −0.03{]} \\*
+CM high-price use (kWh) in matched hours & −0.22 {[}−0.36, −0.07{]} \\
+\bottomrule()
+\end{longtable}
+
+The main difference-in-differences estimates point to lower demand on
+quiet days. A separate check aligns the sample and reference dates for
+both comparisons and targets households on the dynamic tariff. For the
+matched CM quiet windows, the adjusted 2013 gap was \textbf{−0.17 kWh}
+(95\% CI {[}−0.33, −0.01{]}). Its estimated change from 2012 was
+\textbf{+0.01 kWh} (95\% CI {[}−0.28, +0.35{]}). Both are per
+participating household per matched window. The two specifications use
+different calendars, target populations and adjustments. A causal
+reading of either DiD assumes comparable trends in quiet-hour demand
+without the dynamic tariff.
+\href{../../docs/../output/eda/reference-window-did-handcrafted.json}{Main DiD} ·
+\href{../../docs/../output/eda/aligned-reference-did.json}{Aligned comparison}
+
+\hypertarget{comparison-with-previous-studies}{%
+\subsection{Comparison with previous
+studies}\label{comparison-with-previous-studies}}
+
+\hypertarget{low-carbon-london-trial-report}{%
+\subsubsection{Low Carbon London trial
+report}\label{low-carbon-london-trial-report}}
+
+We designed our analysis before comparing it with Low Carbon London report A3. The authors estimated the short-term response to a price signal for each participating household. They fitted a regression on days without events before and during the trial. It used the flat-tariff group's demand at the same time, hour of the week and a linear trend. The response was the difference between actual and predicted demand. The authors noted that this baseline could absorb a lasting change in electricity use. \href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=40}{A3 baseline model} · \href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=52}{A3 discussion of long-term changes}
+
+{\interlinepenalty=10000 \textbf{Our ATT after reference subtraction is the closest comparison with A3.} We measure the change from matched quiet hours in each tariff group and compare the two changes. Our event-window ATT answers a separate grid question. How much did demand change in the targeted hours compared with staying on the flat tariff?\par}
+
+Our two ATT estimates cover the same 817 dynamic-tariff households. We divide kWh per event by the mean window length to give kW per household. A3 analysed 922 dynamic-tariff households and called our SB signals \emph{Supply Following}. Its SB comparison excluded the 24-hour low-price schedule. Ours includes two such windows. \href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=69}{A3 sample} · \href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=57}{A3 SB results} · \href{../../docs/../output/eda/event-only-ate.json}{Event-window ATT} · \href{../../docs/../output/eda/att-sensitivity.json}{ATT with matched reference windows}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\caption{Estimates of mean demand changes during SB and CM signals (kW
+per household)}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{A3 results section}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Our event-window ATT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Our ATT after reference subtraction}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{A3 results section}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Our event-window ATT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Our ATT after reference subtraction}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high price & −0.03 & −0.041 & −0.030 \\*
+SB low price & +0.04 & +0.031 & +0.043 \\*
+CM high price & −0.05 & −0.060 & −0.041 \\
+\bottomrule()
+\end{longtable}
+
+Our reference-based estimates for both SB signals are close to A3's
+results section. The A3 conclusion instead lists −0.04 and +0.03 kW per
+household for high- and low-price SB, respectively. It also gives 0.08
+kW for the CM reduction, compared with 0.05 kW in the results section.
+The reported 5--10\% for CM refers to maximum demand, while our 9.7\%
+refers to energy across all CM high-price hours.
+\href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=53}{A3
+CM results} ·
+\href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=57}{A3
+SB results} ·
+\href{https://spiral.imperial.ac.uk/server/api/core/bitstreams/b056b88a-d7bd-4cd6-b486-e50620e2e6b6/content\#page=70}{A3
+conclusions}
+
+\textbf{Event-window and quiet-hour estimates.} In the main sample, the
+estimated CM high-price reduction was 0.59 kWh per household per event.
+It was 0.34 kWh after subtracting the matched quiet-hour gap, a paired
+difference of 0.25 kWh (95\% CI 0.12 to 0.38). The two estimates answer
+different questions. The first measures relief in the targeted hours.
+The second isolates the additional reduction during the signal if the
+quiet windows capture what would otherwise have happened.
+\href{../../docs/../output/eda/ate-outcome-comparison.json}{Paired AIPW estimates}
+
+\hypertarget{evidence-from-the-irish-trial}{%
+\subsubsection{Evidence from the Irish
+trial}\label{evidence-from-the-irish-trial}}
+
+In Ireland's 2010 trial, households were randomly assigned to a flat
+tariff or one of several time-of-use packages. O'Neill and Weeks compared 233 households on a time-of-use tariff with an in-home display against 768 on the flat tariff. During the fixed weekday peak
+(17:00--19:00), the package reduced use by about \textbf{0.07--0.09 kWh
+per household per half-hour}, roughly \textbf{10\%} of peak use in the
+control group. \href{https://arxiv.org/pdf/1810.09179\#page=10}{O'Neill
+and Weeks (2019), sections 3--4} ·
+\href{https://arxiv.org/pdf/1810.09179\#page=20}{Tariff schedule}
+
+\clearpage
+\hypertarget{can-we-identify-more-responsive-households-uplift-modelling}{%
+\section{Can we identify more responsive households? (uplift modelling)}\label{can-we-identify-more-responsive-households-uplift-modelling}}
+\enlargethispage{24pt}
+
+We ask which households would change their electricity use most during a
+scheduled event if they switched to the dynamic tariff. We rank
+households by the estimated effect of tariff participation, using the
+same event windows for both tariff groups. Estimating the effect of an
+invitation would also require modelling the likelihood of accepting it.
+
+\hypertarget{validation-design}{%
+\subsection{Validation design}\label{validation-design}}
+
+Both evaluations use the same five household folds, stratified by
+tariff, in a sample of 3,305 households. The main X-learner uses the
+same fixed profile of 206 features from \textbf{July--December 2012} in
+both evaluations.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\caption{Feature, training and evaluation periods}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Evaluation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Meter data for features}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Events used to fit the ranking}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Events used to evaluate the ranking}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Evaluation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Meter data for features}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Events used to fit the ranking}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Events used to evaluate the ranking}
+\end{minipage} \\
+\midrule()
+\endhead
+Full-year cross-validation & July--December 2012 & January--December
+2013 on training households & January--December 2013 on held-out
+households \\*
+Temporal test & July--December 2012 & January--October 2013 on training
+households & November--December 2013 on held-out households \\
+\bottomrule()
+\end{longtable}
+
+The full-year comparison covers \textbf{42 high-price SB, 46 low-price
+SB and 13 CM} events. In the temporal split, \textbf{87 events} go into
+training (39 high-price SB, 37 low-price SB and 11 CM) and \textbf{14
+events} go into testing (3, 9 and 2, respectively). On the temporal
+test, the ranking comes from January--October. The separate AIPW
+evaluator uses November--December outcomes from other household folds to
+estimate the gain.
+\protect\hyperlink{a6-limits-of-the-uplift-validation}{Holdout
+assumptions and sample}
+
+Let \(\bar Y_{is}(d)\) be the mean electricity use of household \(i\) in
+the windows of signal type \(s\) under tariff \(d\). For each of the
+three signal types we estimate a conditional average treatment effect.
+
+\[
+\tau_s(x) = \mathbb E[\bar Y_{is}(1)-\bar Y_{is}(0)\mid X_i=x].
+\]
+
+Larger reductions rank higher for expensive signals. Larger increases
+rank higher for cheap signals. The X-learner uses XGBoost effect models.
+A separate cross-fitted AIPW model evaluates every ranking using the
+same handcrafted inputs, logistic regression for tariff choice and ridge
+regression for consumption. We pool percentile ranks across household
+folds.
+
+The \textbf{top-quarter gain} is the average effect in the
+highest-ranked 25\% minus the average effect under random selection, in
+kWh per selected household per event. The \textbf{Qini curve} repeats
+this comparison at different selection fractions and scales the gain by
+the fraction selected. Zero is the random-selection benchmark. The grey
+bands show pointwise 95\% intervals from 4,000 household bootstrap
+draws, conditional on the fitted rankings, AIPW scores and event dates.
+\href{../../docs/../output/eda/report-uplift.json}{Full results}
+
+\KeepUpliftTogether{.38\textheight}
+\hypertarget{low-price-sb}{%
+\subsection{Low-price SB}\label{low-price-sb}}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{/private/tmp/london-uplift-two-periods.8M33Fb/report-uplift-sb_low-qini.png}
+\caption{Qini curves for the handcrafted X-learner on the full calendar
+and the late holdout for Low-price SB}
+\end{figure}
+
+The X-learner's top-quarter gain was \textbf{−0.06 {[}−0.24, +0.12{]}
+kWh} in full-calendar cross-validation and \textbf{−0.27 {[}−0.79,
++0.19{]} kWh} on the temporal holdout. Brackets give 95\% intervals.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Low-price SB ranking models on the full
+calendar}\tabularnewline
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endhead
+X-learner & −0.06 {[}−0.24, +0.12{]} & −0.030 \\*
+R-learner & −0.09 {[}−0.31, +0.14{]} & −0.014 \\*
+Causal forest & −0.14 {[}−0.35, +0.07{]} & −0.021 \\*
+DR-learner & +0.05 {[}−0.14, +0.24{]} & +0.001 \\
+\bottomrule()
+\end{longtable}
+
+The DR-learner is an exploratory benchmark. Its training target includes
+inverse-probability weights that can amplify consumption noise. We have
+only the full-calendar comparison for this learner, so its score there
+gives limited evidence about targeting on later events.
+\protect\hyperlink{a5-sb-dr-learner-diagnostics}{DR-learner diagnostics}
+
+\KeepUpliftTogether{.33\textheight}
+\hypertarget{high-price-sb}{%
+\subsection{High-price SB}\label{high-price-sb}}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{/private/tmp/london-uplift-two-periods.8M33Fb/report-uplift-sb_high-qini.png}
+\caption{Qini curves for the handcrafted X-learner on the full calendar
+and the late holdout for High-price SB}
+\end{figure}
+
+The X-learner's top-quarter gain was \textbf{+0.13 {[}−0.09, +0.34{]}
+kWh} in full-calendar cross-validation and \textbf{+0.06 {[}−0.50,
++0.62{]} kWh} on the temporal holdout. Brackets give 95\% intervals.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{High-price SB ranking models on the full
+calendar}\tabularnewline
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endhead
+X-learner & +0.13 {[}−0.09, +0.34{]} & +0.017 \\*
+R-learner & +0.10 {[}−0.05, +0.25{]} & +0.020 \\*
+Causal forest & +0.05 {[}−0.15, +0.25{]} & +0.011 \\
+\bottomrule()
+\end{longtable}
+
+\KeepUpliftTogether{.35\textheight}
+\hypertarget{high-price-cm}{%
+\subsection{High-price CM}\label{high-price-cm}}
+\enlargethispage{18pt}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{/private/tmp/london-uplift-two-periods.8M33Fb/report-uplift-cm-qini.png}
+\caption{Qini curves for the handcrafted X-learner on the full calendar
+and the late holdout for High-price CM}
+\end{figure}
+
+The X-learner's top-quarter gain was \textbf{+0.83 {[}+0.27, +1.45{]}
+kWh} in full-calendar cross-validation and \textbf{+0.94 {[}−0.02,
++2.04{]} kWh} on the temporal holdout. Brackets give 95\% intervals.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{High-price CM ranking models on the full
+calendar}\tabularnewline
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Model} & \emph{Top-quarter gain (kWh) {[}95\% CI{]}} & \ReportTableHeader{Qini
+area} \\
+\midrule()
+\endhead
+X-learner & +0.83 {[}+0.27, +1.45{]} & +0.133 \\*
+R-learner & +0.41 {[}−0.24, +1.08{]} & +0.048 \\*
+Causal forest & +0.68 {[}+0.08, +1.34{]} & +0.103 \\
+\bottomrule()
+\end{longtable}
+
+The CM holdout gives equal weight to two episodes, a two-day episode
+starting 26 November and a one-day episode on 15 December. The interval
+describes household variation on those dates.
+\protect\hyperlink{a6-limits-of-the-uplift-validation}{Limits of
+validation}
+
+\KeepUpliftTogether{.28\textheight}
+\hypertarget{feature-sensitivity-under-temporal-holdout}{%
+\subsection{Feature sensitivity under temporal
+holdout}\label{feature-sensitivity-under-temporal-holdout}}
+
+We compare the same X-learner across three pre-trial profiles. We fit
+each ranking on January--October and test on November--December 2013.
+The last column gives the paired difference from the handcrafted
+ranking. Gains are in kWh per selected household per event.
+
+\hypertarget{high-price-cm}{%
+\subsubsection{High-price CM}\label{high-price-cm}}
+
+Two events. Positive values indicate extra reduction.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Top-quarter gain over random selection}\tabularnewline
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endhead
+Handcrafted & +0.94 {[}−0.02, +2.04{]} & --- \\*
+CNN-16 & +1.25 {[}+0.20, +2.46{]} & +0.31 {[}−0.55, +1.27{]} \\*
+Contrastive-16 & +0.99 {[}+0.06, +2.07{]} & +0.06 {[}−1.30, +1.37{]} \\
+\bottomrule()
+\end{longtable}
+
+\hypertarget{holdout-high-price-sb}{%
+\subsubsection{High-price SB}\label{holdout-high-price-sb}}
+
+Three late events. Positive values indicate extra reduction.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Top-quarter gain over random selection}\tabularnewline
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endhead
+Handcrafted & +0.06 {[}−0.50, +0.62{]} & --- \\*
+CNN-16 & +0.05 {[}−0.54, +0.65{]} & −0.01 {[}−0.81, +0.79{]} \\*
+Contrastive-16 & +0.62 {[}+0.04, +1.25{]} & +0.56 {[}−0.21, +1.42{]} \\
+\bottomrule()
+\end{longtable}
+
+\hypertarget{low-price-sb}{%
+\subsubsection{Low-price SB}\label{low-price-sb}}
+
+Nine events. Positive values indicate extra consumption.
+
+\begin{longtable}[]{@{}lrr@{}}
+\caption{Top-quarter gain over random selection}\tabularnewline
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endfirsthead
+\toprule()
+\ReportTableHeader{Features} & \emph{Gain {[}95\% CI{]}} & \emph{Change vs
+handcrafted {[}95\% CI{]}} \\
+\midrule()
+\endhead
+Handcrafted & −0.27 {[}−0.79, +0.19{]} & --- \\*
+CNN-16 & −0.07 {[}−0.65, +0.40{]} & +0.19 {[}−0.44, +0.75{]} \\*
+Contrastive-16 & +0.35 {[}−0.04, +0.77{]} & +0.62 {[}−0.01, +1.33{]} \\
+\bottomrule()
+\end{longtable}
+
+On the temporal holdout, both neural profiles showed a gain over random selection for the two high-price CM episodes. Contrastive-16 also showed a gain for the three high-price SB events. All paired 95\% intervals for differences from the handcrafted ranking included zero. \href{../../docs/../output/eda/report-uplift.json}{Full results}
+
+\hypertarget{related-work-on-household-response}{%
+\subsection{Related work on household
+response}\label{related-work-on-household-response}}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{London.} Bañales et al.~used LASSO to estimate household
+  responses in expensive and cheap hours relative to base-price hours.
+  Boosting linked stronger responses to more variable consumption. We
+  evaluate household rankings using a flat-tariff comparison.
+  \href{https://doi.org/10.1016/j.egyai.2026.100686}{Bañales et
+  al.~(2026)}
+\item
+  \textbf{Ireland.} O'Neill and Weeks used a causal forest for the fixed
+  weekday peak (17:00--19:00). Estimated reductions were \textbf{0.150
+  kWh per half-hour} in the top quarter and \textbf{0.046 kWh} in the
+  bottom quarter. We compare the top quarter with random selection for
+  each signal. \href{https://arxiv.org/pdf/1810.09179\#page=26}{O'Neill
+  and Weeks (2019), table 5}
+\end{itemize}
+
+\hypertarget{conclusion}{%
+\section{Conclusion}\label{conclusion}}
+
+During CM, estimated demand was \textbf{0.59 kWh lower per household per
+episode} in the high-price windows under the dynamic tariff. After
+subtracting the tariff gap in matched hours without signals, the
+estimated reduction was \textbf{0.34 kWh}. The event-window estimate
+measures relief in the targeted hours, and the reference-adjusted
+estimate captures the additional signal response if matched quiet hours
+capture how demand would otherwise have changed.
+
+\hypertarget{appendix}{%
+\section{Appendix}\label{appendix}}
+
+\hypertarget{a1-full-confidence-intervals}{%
+\subsection{A1. Full confidence
+intervals}\label{a1-full-confidence-intervals}}
+
+These intervals are for the observed event-window outcome. The first
+three outcome columns are in kWh per household per event. The CM share
+column is in percentage points.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1364}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1364}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}@{}}
+\caption{Event-window intervals by model and household
+sample}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Sample and adjustment}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Method}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{SB high}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{SB low}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CM high use}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CM high share}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Sample and adjustment}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Method}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{SB high}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{SB low}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CM high use}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{CM high share}
+\end{minipage} \\
+\midrule()
+\endhead
+3,305, handcrafted & AIPW & {[}−0.30, −0.19{]} & {[}+0.09, +0.22{]} &
+{[}−0.75, −0.43{]} & {[}−2.93, −2.09{]} \\*
+3,305, handcrafted & TMLE & {[}−0.30, −0.19{]} & {[}+0.09, +0.21{]} &
+{[}−0.74, −0.44{]} & {[}−2.90, −2.12{]} \\*
+3,888, handcrafted & AIPW & {[}−0.29, −0.18{]} & {[}+0.11, +0.24{]} &
+{[}−0.69, −0.37{]} & {[}−3.01, −2.25{]} \\*
+3,888, handcrafted & TMLE & {[}−0.29, −0.18{]} & {[}+0.11, +0.23{]} &
+{[}−0.68, −0.39{]} & {[}−2.98, −2.28{]} \\
+\bottomrule()
+\end{longtable}
+
+\hypertarget{a2-tariff-model-and-overlap}{%
+\subsection{A2. Tariff model and
+overlap}\label{a2-tariff-model-and-overlap}}
+
+These diagnostics use the XGBoost tariff models from the current ATE
+analyses. ROC-AUC uses out-of-fold predictions. Effective sample size
+(ESS) measures how much information remains after inverse-probability
+weighting. We clip the estimated probabilities to {[}0.03, 0.97{]} when
+calculating the weights.
+\href{../../docs/../output/eda/ate-overlap.json}{Full diagnostics}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1364}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1364}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1818}}@{}}
+\caption{Out-of-fold tariff prediction and ATE weight
+diagnostics}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Sample}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Adjustment}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{ROC-AUC}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Dynamic ESS}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Flat ESS}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Clipped}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Sample}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Adjustment}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{ROC-AUC}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Dynamic ESS}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Flat ESS}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Clipped}
+\end{minipage} \\
+\midrule()
+\endhead
+Main (3,305) & Handcrafted & 0.520 & 667 & 2,589 & 0 \\*
+Wider (3,888) & Handcrafted & 0.515 & 770 & 3,059 & 0 \\*
+Complete survey (1,314) & Handcrafted & 0.507 & 456 & 809 & 0 \\*
+Complete survey (1,314) & Handcrafted + survey & 0.509 & 455 & 808 &
+0 \\
+\bottomrule()
+\end{longtable}
+
+The main model gives similar propensity distributions across the two
+observed tariff groups. These diagnostics describe overlap on measured
+features. Confounding by unobserved factors remains possible.
+
+\KeepUpliftTogether{.31\textheight}
+\hypertarget{a3-sb-response-by-window-length}{%
+\subsection{A3. SB response by window
+length}\label{a3-sb-response-by-window-length}}
+
+These exploratory estimates use the same observed outcome as the main
+analysis. They use AIPW scores from the handcrafted profile, with a
+logistic tariff model and ridge outcome models. Each event within a
+duration has equal weight.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\caption{SB effects per event and per hour by window
+length}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Window (hours)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Events}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{kWh per household per event (95\% CI)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{kWh per household per hour (95\% CI)}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Signal}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Window (hours)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Events}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{kWh per household per event (95\% CI)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{kWh per household per hour (95\% CI)}
+\end{minipage} \\
+\midrule()
+\endhead
+High price & 3 & 23 & −0.124 {[}−0.181, −0.064{]} & −0.041 {[}−0.060,
+−0.021{]} \\*
+High price & 6 & 12 & −0.256 {[}−0.356, −0.156{]} & −0.043 {[}−0.059,
+−0.026{]} \\*
+High price & 12 & 7 & −0.632 {[}−0.882, −0.367{]} & −0.053 {[}−0.073,
+−0.031{]} \\*
+Low price & 3 & 23 & +0.147 {[}+0.080, +0.218{]} & +0.049 {[}+0.027,
++0.073{]} \\*
+Low price & 6 & 12 & +0.269 {[}+0.155, +0.382{]} & +0.045 {[}+0.026,
++0.064{]} \\*
+Low price & 12 & 9 & +0.085 {[}−0.102, +0.275{]} & +0.007 {[}−0.008,
++0.023{]} \\*
+Low price & 24 & 2 & +0.676 {[}−0.017, +1.355{]} & +0.028 {[}−0.001,
++0.056{]} \\
+\bottomrule()
+\end{longtable}
+
+\href{../../docs/../output/eda/event-only-sb-timing.json}{Start times
+and duration estimates}
+
+\hypertarget{a4-supporting-analyses-and-files}{%
+\subsection{A4. Supporting analyses and
+files}\label{a4-supporting-analyses-and-files}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Analysis}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Results}
+\end{minipage} \\
+\midrule()
+\endhead
+Event-window ATE and aggregate ATT &
+\href{../../docs/../output/eda/event-only-ate.json}{Main estimates} ·
+\href{../../docs/../output/eda/ate-feature-sensitivity.json}{ATE feature
+sensitivity} \\*
+Survey response and complete answers &
+\href{../../docs/../output/eda/event-survey-flag-benchmark.json}{Response
+flag} · \href{../../docs/../output/eda/event-only-ate.json}{Nine-answer
+comparison} \\*
+No-signal comparisons &
+\href{../../docs/../output/eda/ate-outcome-comparison.json}{Paired
+reference estimates} ·
+\href{../../docs/../output/eda/reference-window-did-handcrafted.json}{Quiet-day
+DiD} \\*
+Robustness checks &
+\href{../../docs/../output/eda/event-only-date-placebo.json}{Placebo
+dates} · \href{../../docs/../output/eda/event-only-cm-influence.json}{CM
+event and household influence} \\*
+Household profile checks &
+\href{../../docs/../output/eda/profile-retrieval-forecast.json}{Retrieval
+and load forecasts} ·
+\href{../../docs/../output/eda/feature-validation-uplift.json}{Feature
+selection} \\*
+Household uplift modelling &
+\href{../../docs/../output/eda/report-uplift.json}{Full-calendar and
+temporal results} \\*
+Bill comparison &
+\href{../../docs/../output/eda/annual-repricing-intervals.json}{Annual
+repricing} ·
+\href{../../docs/../output/eda/simple-did-repricing.json}{DiD and cost
+breakdown} \\
+\bottomrule()
+\end{longtable}
+
+\hypertarget{a5-sb-dr-learner-diagnostics}{%
+\subsection{A5. SB DR-learner
+diagnostics}\label{a5-sb-dr-learner-diagnostics}}
+
+The DR-learner fits an XGBoost regressor to cross-fitted doubly robust
+scores. The correction to the outcome-model contrast divides treated
+residuals by estimated tariff probabilities and flat-tariff residuals by
+their complements. For the handcrafted evaluator in full-calendar
+cross-validation, estimated probabilities ranged from \textbf{0.05\% to
+99.99\%} and \textbf{47} propensities were clipped at 0.03 or 0.97. For
+households on the dynamic tariff, the median inverse weight was
+\textbf{5.0}, the 95th percentile \textbf{14.3}, and the maximum
+\textbf{33.3}.
+
+For cheap SB, the held-out doubly robust scores had a standard deviation
+of \textbf{3.04 kWh} per household per event. The 1st, 50th and 99th
+percentiles were \textbf{−6.03, +0.15 and +7.59 kWh}. These held-out
+scores use the same score construction as the DR-learner's inner-fold
+target. This dispersion can make it difficult to learn a stable
+household ranking.
+\href{../../docs/../output/eda/report-uplift.json}{Overlap and score
+diagnostics}
+
+\hypertarget{a6-limits-of-the-uplift-validation}{%
+\subsection{A6. Limits of the uplift
+validation}\label{a6-limits-of-the-uplift-validation}}
+
+Full-calendar cross-validation holds out households on the same
+calendar. The temporal test trains on January--October and tests on
+November--December 2013. Feature selection used January--April. Earlier
+runs examined late outcomes, and the sample requires full-year meter
+coverage. We fitted the typical-day dictionary once on 2012 readings
+from all households.
+
+The bootstrap holds event dates and fitted scores fixed. The late test
+includes three high-price SB and two CM events. AIPW assumes the tariff
+groups are comparable given pre-trial features.
+\href{../../docs/../output/eda/report-uplift.json}{Full-calendar and
+temporal results}
+
+\KeepUpliftTogether{.35\textheight}
+\hypertarget{a7-household-embedding-training}{%
+\subsection{A7. Household embedding
+training}\label{a7-household-embedding-training}}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.91\textwidth,height=\textheight]{./report-assets/household-forecast-architecture.png}
+\caption{Two-branch CNN showing how a household embedding and two recent
+weeks are used to forecast 168 hourly values}
+\end{figure}
+
+\hypertarget{forecast-inputs-and-target}{%
+\subsubsection{Forecast inputs and
+target}\label{forecast-inputs-and-target}}
+
+We sum consecutive pairs of half-hour readings into hourly energy
+values. The household branch takes the 13 weeks starting 2 July through
+24 September 2012. Its input has two channels per hour, electricity use
+and an observation mask. Missing values are set to zero alongside the
+mask. The short-term branch aligns the two weeks immediately before the
+target by hour of the week and adds sine and cosine clock features for
+daily and weekly cycles. Each example requires three consecutive
+complete weeks for the two inputs and the target. Triplets spanning the
+October clock change were excluded.
+
+\hypertarget{network-architecture}{%
+\subsubsection{Network architecture}\label{network-architecture}}
+
+The household branch uses two shared Conv1D layers with eight filters
+each. The first uses a kernel of nine hours and stride three. The second
+uses a kernel of five positions at the reduced resolution. Average
+pooling across the 13 weeks keeps the hour-of-week positions separate. A
+dense layer with a tanh activation compresses those features to 8, 16,
+or 32 values. The recent-week branch has an initial Conv1D layer and
+three residual layers. It uses 16 channels, kernels of size five, and
+dilations of 1, 3, and 7 in the residual layers. The household vector is
+repeated across the 168 hours and concatenated with the recent-week
+features. Two pointwise convolutions predict a correction to the
+same-hour average of the two preceding weeks. The final forecast is
+clipped at zero.
+
+For hour \(h\) of the target week, let \(x_{1,h}\) and \(x_{2,h}\) be
+energy use at that hour in the two preceding weeks. Let \(z_i\) be the
+household embedding and \(\Delta_\theta(h; x_1,x_2,z_i)\) be the learned
+correction in kWh. We predict
+
+\[
+\widehat y_{i,h} = \max\!\left(0,\frac{x_{1,h}+x_{2,h}}{2}+\Delta_\theta(h;x_1,x_2,z_i)\right).
+\]
+
+\hypertarget{training-and-feature-extraction}{%
+\subsubsection{Training and feature
+extraction}\label{training-and-feature-extraction}}
+
+We split households into five folds. Within each training fold, 20\% of
+households were held out for early stopping. Fit targets were the weeks
+starting 15 October, 12 November, and 19 November. Early stopping used
+the week starting 26 November. All dates are in 2012. We scaled demand
+using the training data and minimised the mean squared error of the
+hourly correction. We used Adam with learning rate 0.001, batches of
+128, and up to 20 epochs. Early stopping restored the weights with the
+lowest validation loss after waiting up to four epochs for improvement.
+
+For the ATE and uplift comparisons, we extract each household's fixed
+vector from the encoder for its fold. The ATE and uplift fits use the
+household vector by itself.
+\href{../../docs/../scripts/evaluate_ukds_recent_week_cnn.py}{Training
+code}
+
+\hypertarget{contrastive-training}{%
+\subsubsection{Contrastive training}\label{contrastive-training}}
+
+Within each training fold, the encoder sees pairs of different weeks
+from the same household. Pairs from other households provide
+comparisons. The training weeks start from 2 July through 29 October
+2012. We pool and normalise a household's embeddings from complete weeks
+starting from 2 July through 27 August to produce an 8- or 16-feature
+vector.
+\href{../../docs/../scripts/evaluate_ukds_contrastive_weeks.py}{Contrastive
+training code} ·
+\href{../../docs/../scripts/prepare_ukds_contrastive_validation.py}{Fold
+preparation}
+
+\KeepUpliftTogether{.27\textheight}
+\hypertarget{a8-half-hourly-response-to-cm-signals}{%
+\subsection{A8. Half-hourly response to CM
+signals}\label{a8-half-hourly-response-to-cm-signals}}
+\enlargethispage{18pt}
+
+We used a separate CNN to estimate when consumption changed within the
+CM windows. The analysis uses the same 13 events and 3,888 households as
+the wider handcrafted sample.
+
+\hypertarget{model-and-estimation}{%
+\subsubsection{Model and estimation}\label{model-and-estimation}}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Inputs.} One branch compresses 26 weeks of hourly 2012 meter
+  readings into 16 features. A mask marks missing readings. A second
+  branch uses mean load from training households on the flat tariff over
+  seven days ending at least one day before each event. The model also
+  uses the calendar and position in the price window.
+\item
+  \textbf{Estimation.} Two output heads predict actual half-hourly use,
+  one for each tariff. We combine held-out predictions with an estimated
+  propensity in AIPW and sum the half-hour effects across each window.
+  \href{../../docs/../scripts/evaluate_ukds_cm_cnn_trajectory.py}{Model
+  code}
+\end{itemize}
+
+\hypertarget{half-hourly-estimates}{%
+\subsubsection{Half-hourly estimates}\label{half-hourly-estimates}}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.79\textwidth,height=\textheight]{./report-assets/cm-event-only-trajectory.png}
+\caption{Half-hourly tariff effect by position in each CM window, with
+the two estimated load profiles for one event}
+\end{figure}
+
+The half-hour estimates sum to \textbf{−0.56 kWh} per household in the
+high-price window (95\% CI {[}−0.72, −0.39{]}). The handcrafted AIPW
+estimate on the same sample and calendar was \textbf{−0.53 kWh} per
+event (95\% CI {[}−0.69, −0.37{]}). The upper panels align windows by
+their relative duration. The lower panel shows the estimated demand
+under each tariff for one event.
+\href{../../docs/../output/eda/cm-event-only-trajectory.json}{Half-hourly
+estimates}
+
+\KeepUpliftTogether{.22\textheight}
+\hypertarget{a9-combining-handcrafted-and-learned-features}{%
+\subsection{A9. Combining handcrafted and learned
+features}\label{a9-combining-handcrafted-and-learned-features}}
+
+We added the best width from each embedding family under the
+January--April selection rule. All rows use the same five household
+folds, X-learner and AIPW evaluator. The handcrafted profile leads on
+both high-price energy outcomes. Adding Contrastive-16 gives the largest
+point gain for low-price SB, with a paired interval that includes zero.
+\href{../../docs/../output/eda/combined-feature-validation.json}{Combined
+profile results and paired intervals}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\caption{Top-to-bottom uplift gaps for combined profiles, January--April
+2013}\tabularnewline
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + CNN-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + Contrastive-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + both}
+\end{minipage} \\
+\midrule()
+\endfirsthead
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\ReportTableHeader{Outcome}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + CNN-8}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + Contrastive-16}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\ReportTableHeader{Handcrafted + both}
+\end{minipage} \\
+\midrule()
+\endhead
+SB high (kWh) & +0.517 & +0.247 & +0.407 & +0.163 \\*
+SB low (kWh) & +0.132 & +0.148 & +0.314 & +0.108 \\*
+CM high (kWh) & +1.881 & +1.588 & +1.632 & +1.708 \\*
+CM share (pp) & +0.240 & +0.467 & +0.431 & +0.671 \\
+\bottomrule()
+\end{longtable}
+
+\end{document}

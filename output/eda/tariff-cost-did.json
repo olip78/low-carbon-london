@@ -1,0 +1,349 @@
+{
+  "pre": [
+    "2012-07",
+    "2012-08",
+    "2012-09",
+    "2012-10",
+    "2012-11",
+    "2012-12"
+  ],
+  "post": [
+    "2013-07",
+    "2013-08",
+    "2013-09",
+    "2013-10",
+    "2013-11",
+    "2013-12"
+  ],
+  "days_per_window": 184,
+  "flat_rate_gbp_kwh": 0.14228,
+  "coverage": {
+    "D": {
+      "all": 1025,
+      "pre_complete": 673,
+      "post_complete": 897,
+      "both_complete": 599,
+      "both_complete_with_raw_pre": 298
+    },
+    "N": {
+      "all": 4173,
+      "pre_complete": 2631,
+      "post_complete": 3444,
+      "both_complete": 2184,
+      "both_complete_with_raw_pre": 1028
+    }
+  },
+  "survey_available": {
+    "D": 506,
+    "N": 919
+  },
+  "simple": {
+    "unadjusted_did": {
+      "estimate_gbp_day": 0.15040602733510744,
+      "se_gbp_day": 0.013848040936379266,
+      "ci95_gbp_day": [
+        0.12326386709980408,
+        0.1775481875704108
+      ]
+    },
+    "proportional_growth": {
+      "estimate_gbp_day": 0.15206322241986103,
+      "se_gbp_day": 0.01324192888340286,
+      "ci95_gbp_day": [
+        0.12610904180839144,
+        0.17801740303133062
+      ]
+    },
+    "groups": {
+      "N": {
+        "households": 2184,
+        "pre_gbp_day": 1.3449897203839187,
+        "post_gbp_day": 1.306554400461459,
+        "change_gbp_day": -0.03843531992245971,
+        "growth_percent": -2.857666444579854
+      },
+      "D": {
+        "households": 599,
+        "pre_gbp_day": 1.2869985196299996,
+        "post_gbp_day": 1.0981571723724326,
+        "change_gbp_day": -0.18884134725756715,
+        "growth_percent": -14.673004232503484
+      }
+    },
+    "growth_difference_d_minus_n_percentage_points": -11.81533778792363,
+    "control_growth_counterfactual_d_post_gbp_day": 1.2502203947922936
+  },
+  "adjusted_dr_did": {
+    "volume": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh"
+      ],
+      "estimate_gbp_day": 0.15664349235734065,
+      "se_gbp_day": 0.013261745223572733,
+      "ci95_gbp_day": [
+        0.1306504717191381,
+        0.1826365129955432
+      ],
+      "outcome_regression_gbp_day": 0.1537552567073438,
+      "overlap": {
+        "quantiles": [
+          0.01,
+          0.05,
+          0.5,
+          0.95,
+          0.99
+        ],
+        "propensity_dynamic": [
+          0.15768381749686172,
+          0.18182036899192608,
+          0.21848956425259614,
+          0.2402628590732937,
+          0.2513364066958459
+        ],
+        "propensity_control": [
+          0.16053664120113997,
+          0.1788923095300238,
+          0.2179258578183631,
+          0.23912762115226954,
+          0.2633520515609587
+        ],
+        "control_effective_households": 2147.569236371178,
+        "max_control_weight": 0.0014284256218841495,
+        "dynamic_outside_control_score_range": 0
+      }
+    },
+    "volume_survey": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "dwelling_type",
+        "central_heat_single_option",
+        "water_heating_single_option",
+        "work_from_home_frequency",
+        "listed_known_ages",
+        "listed_under18",
+        "listed_age65plus"
+      ],
+      "estimate_gbp_day": 0.14291374482201144,
+      "se_gbp_day": 0.013810958302684728,
+      "ci95_gbp_day": [
+        0.11584426654874938,
+        0.1699832230952735
+      ],
+      "outcome_regression_gbp_day": 0.14377045500202876,
+      "overlap": {
+        "quantiles": [
+          0.01,
+          0.05,
+          0.5,
+          0.95,
+          0.99
+        ],
+        "propensity_dynamic": [
+          0.06161860669834342,
+          0.0668257934929086,
+          0.33694694887484394,
+          0.5318545269657725,
+          0.6449660070650703
+        ],
+        "propensity_control": [
+          0.05584513530764162,
+          0.06217977790004981,
+          0.07919078439751234,
+          0.451797284312078,
+          0.5507440677021744
+        ],
+        "control_effective_households": 1048.0253691055138,
+        "max_control_weight": 0.004663134529227071,
+        "dynamic_outside_control_score_range": 2
+      }
+    },
+    "volume_survey_shape": {
+      "features": [
+        "profile_weekday_daily_mean_kwh",
+        "profile_weekday_daily_sd_kwh",
+        "profile_weekend_holiday_daily_mean_kwh",
+        "profile_weekend_holiday_daily_sd_kwh",
+        "profile_weekday_night_mean_share",
+        "profile_weekday_morning_mean_share",
+        "profile_weekday_daytime_mean_share",
+        "profile_weekday_evening_peak_mean_share",
+        "profile_weekday_late_evening_mean_share",
+        "profile_weekend_holiday_night_mean_share",
+        "profile_weekend_holiday_morning_mean_share",
+        "profile_weekend_holiday_daytime_mean_share",
+        "profile_weekend_holiday_evening_peak_mean_share",
+        "profile_weekend_holiday_late_evening_mean_share",
+        "profile_weekday_night_sd_share",
+        "profile_weekday_morning_sd_share",
+        "profile_weekday_daytime_sd_share",
+        "profile_weekday_evening_peak_sd_share",
+        "profile_weekday_late_evening_sd_share",
+        "profile_weekday_evening_peak_time_sd_minutes",
+        "profile_weekend_holiday_night_sd_share",
+        "profile_weekend_holiday_morning_sd_share",
+        "profile_weekend_holiday_daytime_sd_share",
+        "profile_weekend_holiday_evening_peak_sd_share",
+        "profile_weekend_holiday_late_evening_sd_share",
+        "profile_weekend_holiday_evening_peak_time_sd_minutes",
+        "dwelling_type",
+        "central_heat_single_option",
+        "water_heating_single_option",
+        "work_from_home_frequency",
+        "listed_known_ages",
+        "listed_under18",
+        "listed_age65plus"
+      ],
+      "estimate_gbp_day": 0.13924293669575208,
+      "se_gbp_day": 0.014425916669236443,
+      "ci95_gbp_day": [
+        0.11096814002404864,
+        0.1675177333674555
+      ],
+      "outcome_regression_gbp_day": 0.1435431190847309,
+      "overlap": {
+        "quantiles": [
+          0.01,
+          0.05,
+          0.5,
+          0.95,
+          0.99
+        ],
+        "propensity_dynamic": [
+          0.0480589932978037,
+          0.060184147624531614,
+          0.3272731587968405,
+          0.5668492785018346,
+          0.7019377535178738
+        ],
+        "propensity_control": [
+          0.03658641450808097,
+          0.04740502523782591,
+          0.09183863664791303,
+          0.47152950802539917,
+          0.5890045241784927
+        ],
+        "control_effective_households": 952.5689436839277,
+        "max_control_weight": 0.005236571957820951,
+        "dynamic_outside_control_score_range": 4
+      }
+    }
+  },
+  "raw_pre_completeness_sensitivity": {
+    "unadjusted_did": {
+      "estimate_gbp_day": 0.11699117709478443,
+      "se_gbp_day": 0.019521142319680825,
+      "ci95_gbp_day": [
+        0.07872973814821002,
+        0.15525261604135884
+      ]
+    },
+    "proportional_growth": {
+      "estimate_gbp_day": 0.11867957764301496,
+      "se_gbp_day": 0.018663198150750817,
+      "ci95_gbp_day": [
+        0.08209970926754336,
+        0.15525944601848657
+      ]
+    },
+    "groups": {
+      "N": {
+        "households": 1028,
+        "pre_gbp_day": 1.3387334529540265,
+        "post_gbp_day": 1.2884813901095418,
+        "change_gbp_day": -0.05025206284448483,
+        "growth_percent": -3.753701883941074
+      },
+      "D": {
+        "households": 298,
+        "pre_gbp_day": 1.2937538408155824,
+        "post_gbp_day": 1.126510600876313,
+        "change_gbp_day": -0.16724323993926926,
+        "growth_percent": -12.92697533820184
+      }
+    },
+    "growth_difference_d_minus_n_percentage_points": -9.173273454260766,
+    "control_growth_counterfactual_d_post_gbp_day": 1.245190178519328
+  },
+  "pre_trends": {
+    "2012-07": {
+      "dynamic_gbp_day": 1.097763155949163,
+      "control_gbp_day": 1.1602383806114855,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": 0.0,
+        "se_gbp_day": 0.0,
+        "ci95_gbp_day": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "2012-08": {
+      "dynamic_gbp_day": 1.0667126281609136,
+      "control_gbp_day": 1.1382503877177126,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": 0.009062534894476445,
+        "se_gbp_day": 0.010832897268889087,
+        "ci95_gbp_day": [
+          -0.012169943752546167,
+          0.030295013541499057
+        ]
+      }
+    },
+    "2012-09": {
+      "dynamic_gbp_day": 1.1433855280923766,
+      "control_gbp_day": 1.219599699653236,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": 0.013738946898536865,
+        "se_gbp_day": 0.012394575996810512,
+        "ci95_gbp_day": [
+          -0.010554422055211739,
+          0.03803231585228547
+        ]
+      }
+    },
+    "2012-10": {
+      "dynamic_gbp_day": 1.3320408338790461,
+      "control_gbp_day": 1.3704132401556777,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": -0.024102818385690783,
+        "se_gbp_day": 0.021157526856516642,
+        "ci95_gbp_day": [
+          -0.0655715710244634,
+          0.017365934253081833
+        ]
+      }
+    },
+    "2012-11": {
+      "dynamic_gbp_day": 1.4898917183238733,
+      "control_gbp_day": 1.5226886718275339,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": -0.029678271158662117,
+        "se_gbp_day": 0.03212117123365628,
+        "ci95_gbp_day": [
+          -0.09263576677662842,
+          0.03327922445930419
+        ]
+      }
+    },
+    "2012-12": {
+      "dynamic_gbp_day": 1.5941095181216005,
+      "control_gbp_day": 1.6604353271995747,
+      "saving_relative_to_july": {
+        "estimate_gbp_day": 0.003850584415651559,
+        "se_gbp_day": 0.039149869302157365,
+        "ci95_gbp_day": [
+          -0.07288315941657687,
+          0.08058432824787999
+        ]
+      }
+    }
+  },
+  "adjustment_folds": 5,
+  "adjustment_seed": 42
+}

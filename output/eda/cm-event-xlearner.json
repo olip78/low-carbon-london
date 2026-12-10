@@ -1,0 +1,3723 @@
+{
+  "households": {
+    "dynamic": 817,
+    "flat": 3071
+  },
+  "features": [
+    "profile_weekday_daily_mean_kwh",
+    "profile_weekday_daily_sd_kwh",
+    "profile_weekend_holiday_daily_mean_kwh",
+    "profile_weekend_holiday_daily_sd_kwh",
+    "profile_weekday_night_mean_share",
+    "profile_weekday_morning_mean_share",
+    "profile_weekday_daytime_mean_share",
+    "profile_weekday_evening_peak_mean_share",
+    "profile_weekday_late_evening_mean_share",
+    "profile_weekend_holiday_night_mean_share",
+    "profile_weekend_holiday_morning_mean_share",
+    "profile_weekend_holiday_daytime_mean_share",
+    "profile_weekend_holiday_evening_peak_mean_share",
+    "profile_weekend_holiday_late_evening_mean_share",
+    "profile_weekday_night_sd_share",
+    "profile_weekday_morning_sd_share",
+    "profile_weekday_daytime_sd_share",
+    "profile_weekday_evening_peak_sd_share",
+    "profile_weekday_late_evening_sd_share",
+    "profile_weekday_evening_peak_time_sd_minutes",
+    "profile_weekend_holiday_night_sd_share",
+    "profile_weekend_holiday_morning_sd_share",
+    "profile_weekend_holiday_daytime_sd_share",
+    "profile_weekend_holiday_evening_peak_sd_share",
+    "profile_weekend_holiday_late_evening_sd_share",
+    "profile_weekend_holiday_evening_peak_time_sd_minutes",
+    "weekday_night_weekly_sd_share",
+    "weekday_morning_weekly_sd_share",
+    "weekday_daytime_weekly_sd_share",
+    "weekday_evening_peak_weekly_sd_share",
+    "weekday_late_evening_weekly_sd_share",
+    "weekend_holiday_night_weekly_sd_share",
+    "weekend_holiday_morning_weekly_sd_share",
+    "weekend_holiday_daytime_weekly_sd_share",
+    "weekend_holiday_evening_peak_weekly_sd_share",
+    "weekend_holiday_late_evening_weekly_sd_share",
+    "weekend_minus_weekday_night_weekly_sd_share",
+    "weekend_minus_weekday_morning_weekly_sd_share",
+    "weekend_minus_weekday_daytime_weekly_sd_share",
+    "weekend_minus_weekday_evening_peak_weekly_sd_share",
+    "weekend_minus_weekday_late_evening_weekly_sd_share",
+    "weekday_mean_adjacent_week_shift",
+    "weekend_holiday_mean_adjacent_week_shift",
+    "mean_within_week_weekend_weekday_gap",
+    "profile_weekday_hour_00_mean_share",
+    "profile_weekday_hour_00_sd_share",
+    "profile_weekday_hour_01_mean_share",
+    "profile_weekday_hour_01_sd_share",
+    "profile_weekday_hour_02_mean_share",
+    "profile_weekday_hour_02_sd_share",
+    "profile_weekday_hour_03_mean_share",
+    "profile_weekday_hour_03_sd_share",
+    "profile_weekday_hour_04_mean_share",
+    "profile_weekday_hour_04_sd_share",
+    "profile_weekday_hour_05_mean_share",
+    "profile_weekday_hour_05_sd_share",
+    "profile_weekday_hour_06_mean_share",
+    "profile_weekday_hour_06_sd_share",
+    "profile_weekday_hour_07_mean_share",
+    "profile_weekday_hour_07_sd_share",
+    "profile_weekday_hour_08_mean_share",
+    "profile_weekday_hour_08_sd_share",
+    "profile_weekday_hour_09_mean_share",
+    "profile_weekday_hour_09_sd_share",
+    "profile_weekday_hour_10_mean_share",
+    "profile_weekday_hour_10_sd_share",
+    "profile_weekday_hour_11_mean_share",
+    "profile_weekday_hour_11_sd_share",
+    "profile_weekday_hour_12_mean_share",
+    "profile_weekday_hour_12_sd_share",
+    "profile_weekday_hour_13_mean_share",
+    "profile_weekday_hour_13_sd_share",
+    "profile_weekday_hour_14_mean_share",
+    "profile_weekday_hour_14_sd_share",
+    "profile_weekday_hour_15_mean_share",
+    "profile_weekday_hour_15_sd_share",
+    "profile_weekday_hour_16_mean_share",
+    "profile_weekday_hour_16_sd_share",
+    "profile_weekday_hour_17_mean_share",
+    "profile_weekday_hour_17_sd_share",
+    "profile_weekday_hour_18_mean_share",
+    "profile_weekday_hour_18_sd_share",
+    "profile_weekday_hour_19_mean_share",
+    "profile_weekday_hour_19_sd_share",
+    "profile_weekday_hour_20_mean_share",
+    "profile_weekday_hour_20_sd_share",
+    "profile_weekday_hour_21_mean_share",
+    "profile_weekday_hour_21_sd_share",
+    "profile_weekday_hour_22_mean_share",
+    "profile_weekday_hour_22_sd_share",
+    "profile_weekday_hour_23_mean_share",
+    "profile_weekday_hour_23_sd_share",
+    "profile_weekend_holiday_hour_00_mean_share",
+    "profile_weekend_holiday_hour_00_sd_share",
+    "profile_weekend_holiday_hour_01_mean_share",
+    "profile_weekend_holiday_hour_01_sd_share",
+    "profile_weekend_holiday_hour_02_mean_share",
+    "profile_weekend_holiday_hour_02_sd_share",
+    "profile_weekend_holiday_hour_03_mean_share",
+    "profile_weekend_holiday_hour_03_sd_share",
+    "profile_weekend_holiday_hour_04_mean_share",
+    "profile_weekend_holiday_hour_04_sd_share",
+    "profile_weekend_holiday_hour_05_mean_share",
+    "profile_weekend_holiday_hour_05_sd_share",
+    "profile_weekend_holiday_hour_06_mean_share",
+    "profile_weekend_holiday_hour_06_sd_share",
+    "profile_weekend_holiday_hour_07_mean_share",
+    "profile_weekend_holiday_hour_07_sd_share",
+    "profile_weekend_holiday_hour_08_mean_share",
+    "profile_weekend_holiday_hour_08_sd_share",
+    "profile_weekend_holiday_hour_09_mean_share",
+    "profile_weekend_holiday_hour_09_sd_share",
+    "profile_weekend_holiday_hour_10_mean_share",
+    "profile_weekend_holiday_hour_10_sd_share",
+    "profile_weekend_holiday_hour_11_mean_share",
+    "profile_weekend_holiday_hour_11_sd_share",
+    "profile_weekend_holiday_hour_12_mean_share",
+    "profile_weekend_holiday_hour_12_sd_share",
+    "profile_weekend_holiday_hour_13_mean_share",
+    "profile_weekend_holiday_hour_13_sd_share",
+    "profile_weekend_holiday_hour_14_mean_share",
+    "profile_weekend_holiday_hour_14_sd_share",
+    "profile_weekend_holiday_hour_15_mean_share",
+    "profile_weekend_holiday_hour_15_sd_share",
+    "profile_weekend_holiday_hour_16_mean_share",
+    "profile_weekend_holiday_hour_16_sd_share",
+    "profile_weekend_holiday_hour_17_mean_share",
+    "profile_weekend_holiday_hour_17_sd_share",
+    "profile_weekend_holiday_hour_18_mean_share",
+    "profile_weekend_holiday_hour_18_sd_share",
+    "profile_weekend_holiday_hour_19_mean_share",
+    "profile_weekend_holiday_hour_19_sd_share",
+    "profile_weekend_holiday_hour_20_mean_share",
+    "profile_weekend_holiday_hour_20_sd_share",
+    "profile_weekend_holiday_hour_21_mean_share",
+    "profile_weekend_holiday_hour_21_sd_share",
+    "profile_weekend_holiday_hour_22_mean_share",
+    "profile_weekend_holiday_hour_22_sd_share",
+    "profile_weekend_holiday_hour_23_mean_share",
+    "profile_weekend_holiday_hour_23_sd_share",
+    "weekend_weekday_all_hours_ratio_of_means",
+    "weekend_weekday_all_hours_ratio_variance",
+    "weekend_weekday_all_hours_ratio_p10",
+    "weekend_weekday_all_hours_ratio_p90",
+    "weekend_weekday_daytime_ratio_of_means",
+    "weekend_weekday_daytime_ratio_variance",
+    "weekend_weekday_daytime_ratio_p10",
+    "weekend_weekday_daytime_ratio_p90",
+    "weekly_volume_relative_mad",
+    "weekly_shape_mean_distance",
+    "weekly_shape_p90_distance",
+    "weekly_weekday_evening_share_sd",
+    "weekly_weekend_evening_share_sd",
+    "weekly_weekend_share_sd",
+    "unfiltered_weekly_volume_relative_mad",
+    "unfiltered_weekly_shape_mean_distance",
+    "unfiltered_weekly_shape_p90_distance",
+    "unfiltered_weekly_weekday_evening_share_sd",
+    "unfiltered_weekly_weekend_evening_share_sd",
+    "unfiltered_weekly_weekend_share_sd",
+    "fixed_weekday_cos_1",
+    "fixed_weekday_sin_1",
+    "fixed_weekday_cos_2",
+    "fixed_weekday_sin_2",
+    "fixed_weekday_cos_3",
+    "fixed_weekday_sin_3",
+    "fixed_weekday_dispersion",
+    "fixed_weekend_holiday_cos_1",
+    "fixed_weekend_holiday_sin_1",
+    "fixed_weekend_holiday_cos_2",
+    "fixed_weekend_holiday_sin_2",
+    "fixed_weekend_holiday_cos_3",
+    "fixed_weekend_holiday_sin_3",
+    "fixed_weekend_holiday_dispersion",
+    "detrended_weekday_cos_1",
+    "detrended_weekday_sin_1",
+    "detrended_weekday_cos_2",
+    "detrended_weekday_sin_2",
+    "detrended_weekday_cos_3",
+    "detrended_weekday_sin_3",
+    "detrended_weekday_dispersion",
+    "detrended_weekend_holiday_cos_1",
+    "detrended_weekend_holiday_sin_1",
+    "detrended_weekend_holiday_cos_2",
+    "detrended_weekend_holiday_sin_2",
+    "detrended_weekend_holiday_cos_3",
+    "detrended_weekend_holiday_sin_3",
+    "detrended_weekend_holiday_dispersion",
+    "weekday_day_type_1_share",
+    "weekday_day_type_2_share",
+    "weekday_day_type_3_share",
+    "weekday_day_type_4_share",
+    "weekday_day_type_5_share",
+    "weekday_day_type_6_share",
+    "weekday_day_type_7_share",
+    "weekday_day_type_8_share",
+    "weekday_day_type_entropy",
+    "weekend_holiday_day_type_1_share",
+    "weekend_holiday_day_type_2_share",
+    "weekend_holiday_day_type_3_share",
+    "weekend_holiday_day_type_4_share",
+    "weekend_holiday_day_type_5_share",
+    "weekend_holiday_day_type_6_share",
+    "weekend_holiday_day_type_7_share",
+    "weekend_holiday_day_type_8_share",
+    "weekend_holiday_day_type_entropy"
+  ],
+  "model": {
+    "n_estimators": 120,
+    "max_depth": 2,
+    "learning_rate": 0.04,
+    "reg_lambda": 12,
+    "min_child_weight": 12,
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "seed": 42,
+  "event_features": [
+    "high_hours",
+    "low_before_hours",
+    "low_after_hours"
+  ],
+  "late_window_profiles_seen_early": [
+    "2013-10-13",
+    "2013-10-20",
+    "2013-11-26",
+    "2013-12-15"
+  ],
+  "event_model_late_leave_one_block_out": {
+    "cm_signal_kwh": [
+      {
+        "omitted_days": [
+          "2013-10-13",
+          "2013-10-20"
+        ],
+        "events_kept": 2,
+        "top_minus_random": -0.0052599120748063055,
+        "qini_area": -0.01713683288475217
+      },
+      {
+        "omitted_days": [
+          "2013-11-26"
+        ],
+        "events_kept": 3,
+        "top_minus_random": -0.12652202038718327,
+        "qini_area": 0.0272009769565715
+      },
+      {
+        "omitted_days": [
+          "2013-12-15"
+        ],
+        "events_kept": 3,
+        "top_minus_random": 0.056383351413849536,
+        "qini_area": 0.010034929753426989
+      }
+    ],
+    "cm_share_pp": [
+      {
+        "omitted_days": [
+          "2013-10-13",
+          "2013-10-20"
+        ],
+        "events_kept": 2,
+        "top_minus_random": 2.185246989660926,
+        "qini_area": 0.266409142572443
+      },
+      {
+        "omitted_days": [
+          "2013-11-26"
+        ],
+        "events_kept": 3,
+        "top_minus_random": 0.011952472975878425,
+        "qini_area": 0.09987536073616131
+      },
+      {
+        "omitted_days": [
+          "2013-12-15"
+        ],
+        "events_kept": 3,
+        "top_minus_random": -0.14118111703251968,
+        "qini_area": 0.11741926070642443
+      }
+    ]
+  },
+  "outcome_units": {
+    "cm_signal_kwh": "kWh",
+    "cm_share_pp": "percentage points"
+  },
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "bootstrap_draws": 4000,
+  "interval_method": "Household bootstrap, pointwise and conditional on fixed rankings, scores and events",
+  "calendar": {
+    "cutoff_local": "2013-10-01",
+    "full_events": [
+      {
+        "kind": "cm",
+        "tag": "2_day",
+        "day": "2013-01-19",
+        "window_hours": [
+          12.0,
+          24.0,
+          12.0
+        ],
+        "reference_days": [
+          "2013-02-23",
+          "2013-03-02"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-01-29",
+        "window_hours": [
+          3.0,
+          2.0,
+          19.0
+        ],
+        "reference_days": [
+          "2013-01-22",
+          "2013-02-12"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-02-09",
+        "window_hours": [
+          4.0,
+          5.0,
+          15.0
+        ],
+        "reference_days": [
+          "2013-01-26",
+          "2013-02-23"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "2_day",
+        "day": "2013-02-20",
+        "window_hours": [
+          12.0,
+          24.0,
+          12.0
+        ],
+        "reference_days": [
+          "2013-01-30",
+          "2013-04-17"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "2_day",
+        "day": "2013-03-16",
+        "window_hours": [
+          12.0,
+          24.0,
+          12.0
+        ],
+        "reference_days": [
+          "2013-03-09",
+          "2013-03-23"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-03-21",
+        "window_hours": [
+          3.0,
+          2.0,
+          19.0
+        ],
+        "reference_days": [
+          "2013-01-31",
+          "2013-04-11"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "3_day",
+        "day": "2013-03-27",
+        "window_hours": [
+          18.0,
+          36.0,
+          18.0
+        ],
+        "reference_days": [
+          "2013-01-30",
+          "2013-04-17"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-04-23",
+        "window_hours": [
+          6.0,
+          12.0,
+          6.0
+        ],
+        "reference_days": [
+          "2013-04-02",
+          "2013-05-14"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "3_day",
+        "day": "2013-05-01",
+        "window_hours": [
+          18.0,
+          36.0,
+          18.0
+        ],
+        "reference_days": [
+          "2013-04-17"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-10-13",
+        "window_hours": [
+          6.0,
+          12.0,
+          6.0
+        ],
+        "reference_days": [
+          "2013-09-22",
+          "2013-10-27"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-10-20",
+        "window_hours": [
+          6.0,
+          12.0,
+          6.0
+        ],
+        "reference_days": [
+          "2013-09-22",
+          "2013-10-27"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "2_day",
+        "day": "2013-11-26",
+        "window_hours": [
+          12.0,
+          24.0,
+          12.0
+        ],
+        "reference_days": [
+          "2013-10-22",
+          "2013-10-08"
+        ]
+      },
+      {
+        "kind": "cm",
+        "tag": "1_day",
+        "day": "2013-12-15",
+        "window_hours": [
+          6.0,
+          12.0,
+          6.0
+        ],
+        "reference_days": [
+          "2013-12-08",
+          "2013-12-22"
+        ]
+      }
+    ],
+    "early_days": [
+      "2013-01-19",
+      "2013-01-29",
+      "2013-02-09",
+      "2013-02-20",
+      "2013-03-16",
+      "2013-03-21",
+      "2013-03-27",
+      "2013-04-23",
+      "2013-05-01"
+    ],
+    "late_days": [
+      "2013-10-13",
+      "2013-10-20",
+      "2013-11-26",
+      "2013-12-15"
+    ],
+    "purged_days": [],
+    "late_blocks": [
+      [
+        "2013-10-13",
+        "2013-10-20"
+      ],
+      [
+        "2013-11-26"
+      ],
+      [
+        "2013-12-15"
+      ]
+    ]
+  },
+  "results": {
+    "full": {
+      "cm_signal_kwh": {
+        "average_benefit": {
+          "estimate": 0.47044949271634107,
+          "ci95": [
+            0.23534745739035234,
+            0.7337913802868644
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 200,
+                "benefit_kwh": {
+                  "estimate": 0.9774600138834745,
+                  "ci95": [
+                    0.2013456160160865,
+                    1.8695671805530005
+                  ]
+                },
+                "predicted_benefit_kwh": 0.7360066166478438
+              },
+              {
+                "households": 972,
+                "dynamic": 235,
+                "benefit_kwh": {
+                  "estimate": 0.31597528024179994,
+                  "ci95": [
+                    0.05876369032724715,
+                    0.5797008731099708
+                  ]
+                },
+                "predicted_benefit_kwh": 0.380634017875241
+              },
+              {
+                "households": 972,
+                "dynamic": 218,
+                "benefit_kwh": {
+                  "estimate": 0.08052232094851368,
+                  "ci95": [
+                    -0.22813640205091973,
+                    0.4081756245591074
+                  ]
+                },
+                "predicted_benefit_kwh": 0.22573552718510645
+              },
+              {
+                "households": 972,
+                "dynamic": 164,
+                "benefit_kwh": {
+                  "estimate": 0.5078403557915765,
+                  "ci95": [
+                    0.19471546924192423,
+                    0.8736995319458788
+                  ]
+                },
+                "predicted_benefit_kwh": 0.06777173425350548
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.469619658091898,
+              "ci95": [
+                -0.41903028716298835,
+                1.4263399866788782
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.5070105211671334,
+              "ci95": [
+                -0.08942836999316509,
+                1.1901545431662925
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.10800102686923785,
+                  "ci95": [
+                    -0.03886739826313253,
+                    0.2976061500873189
+                  ]
+                },
+                {
+                  "estimate": 0.11954091826491355,
+                  "ci95": [
+                    -0.04702935556763209,
+                    0.32108162122831585
+                  ]
+                },
+                {
+                  "estimate": 0.13213582917116162,
+                  "ci95": [
+                    -0.030264817275280183,
+                    0.3215212691433513
+                  ]
+                },
+                {
+                  "estimate": 0.11925673633380779,
+                  "ci95": [
+                    -0.03772770071336327,
+                    0.30362013460453213
+                  ]
+                },
+                {
+                  "estimate": 0.12675263029178335,
+                  "ci95": [
+                    -0.02235709249829127,
+                    0.29753863579157314
+                  ]
+                },
+                {
+                  "estimate": 0.09853168950691504,
+                  "ci95": [
+                    -0.04606177057278031,
+                    0.2614622266181469
+                  ]
+                },
+                {
+                  "estimate": 0.07997285375115198,
+                  "ci95": [
+                    -0.05888145992125275,
+                    0.23434523208749647
+                  ]
+                },
+                {
+                  "estimate": 0.08226577479432994,
+                  "ci95": [
+                    -0.051054882753527084,
+                    0.22588994308574714
+                  ]
+                },
+                {
+                  "estimate": 0.0947760012210191,
+                  "ci95": [
+                    -0.03734944116674081,
+                    0.23145247582797682
+                  ]
+                },
+                {
+                  "estimate": 0.08813407717314803,
+                  "ci95": [
+                    -0.037008532360403947,
+                    0.21825954747491977
+                  ]
+                },
+                {
+                  "estimate": 0.06743338817384478,
+                  "ci95": [
+                    -0.051030175514693875,
+                    0.18752248664464263
+                  ]
+                },
+                {
+                  "estimate": 0.08151912098463454,
+                  "ci95": [
+                    -0.02857577486037873,
+                    0.19305743329184177
+                  ]
+                },
+                {
+                  "estimate": 0.047442240716290426,
+                  "ci95": [
+                    -0.05479538020313626,
+                    0.15012403312843586
+                  ]
+                },
+                {
+                  "estimate": 0.010687983172198141,
+                  "ci95": [
+                    -0.0838178436849678,
+                    0.10405155129309741
+                  ]
+                },
+                {
+                  "estimate": -0.009347715768808856,
+                  "ci95": [
+                    -0.09623741241945134,
+                    0.07476303860332248
+                  ]
+                },
+                {
+                  "estimate": -0.006382492185564955,
+                  "ci95": [
+                    -0.08875308169555636,
+                    0.07222894919879265
+                  ]
+                },
+                {
+                  "estimate": 0.008101608228671685,
+                  "ci95": [
+                    -0.06908996789637492,
+                    0.07872811679071014
+                  ]
+                },
+                {
+                  "estimate": -0.024136627684889243,
+                  "ci95": [
+                    -0.09593931884579587,
+                    0.03666550986936988
+                  ]
+                },
+                {
+                  "estimate": -0.01766718843961867,
+                  "ci95": [
+                    -0.07762468810373238,
+                    0.02932476021710379
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.06035089272871132,
+                "ci95": [
+                  -0.038109332537797545,
+                  0.16813871137423972
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 201,
+                "benefit_kwh": {
+                  "estimate": 0.9446630612528146,
+                  "ci95": [
+                    0.1674290619311831,
+                    1.8538880580327426
+                  ]
+                },
+                "predicted_benefit_kwh": 0.71265198740791
+              },
+              {
+                "households": 972,
+                "dynamic": 229,
+                "benefit_kwh": {
+                  "estimate": 0.4348131012405764,
+                  "ci95": [
+                    0.13482720977781995,
+                    0.7538717786426887
+                  ]
+                },
+                "predicted_benefit_kwh": 0.38916021801759076
+              },
+              {
+                "households": 972,
+                "dynamic": 207,
+                "benefit_kwh": {
+                  "estimate": 0.025622325349912746,
+                  "ci95": [
+                    -0.21090538537946857,
+                    0.2623827999650968
+                  ]
+                },
+                "predicted_benefit_kwh": 0.23380192862044644
+              },
+              {
+                "households": 972,
+                "dynamic": 180,
+                "benefit_kwh": {
+                  "estimate": 0.47669948302206067,
+                  "ci95": [
+                    0.13892188865792335,
+                    0.8529308866466275
+                  ]
+                },
+                "predicted_benefit_kwh": 0.06986818621876896
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.46796357823075396,
+              "ci95": [
+                -0.41288141635927816,
+                1.448520905877983
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.47421356853647356,
+              "ci95": [
+                -0.12660666330400255,
+                1.17756590159347
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.03870657068769988,
+                  "ci95": [
+                    -0.06088884793551265,
+                    0.13727390996664432
+                  ]
+                },
+                {
+                  "estimate": 0.11461257237866161,
+                  "ci95": [
+                    -0.0518599880249811,
+                    0.31617782572670766
+                  ]
+                },
+                {
+                  "estimate": 0.12063833811201445,
+                  "ci95": [
+                    -0.041330627328581865,
+                    0.3114298232698565
+                  ]
+                },
+                {
+                  "estimate": 0.13867910302877845,
+                  "ci95": [
+                    -0.01853788656704529,
+                    0.3211871899146293
+                  ]
+                },
+                {
+                  "estimate": 0.11855339213411839,
+                  "ci95": [
+                    -0.03165166582600064,
+                    0.2943914753983675
+                  ]
+                },
+                {
+                  "estimate": 0.10279555805075054,
+                  "ci95": [
+                    -0.04595131208054795,
+                    0.2672878823055285
+                  ]
+                },
+                {
+                  "estimate": 0.09097029378366402,
+                  "ci95": [
+                    -0.05147359557678298,
+                    0.24620952586800718
+                  ]
+                },
+                {
+                  "estimate": 0.1029656592429911,
+                  "ci95": [
+                    -0.03496118064565238,
+                    0.25075668194957346
+                  ]
+                },
+                {
+                  "estimate": 0.09761034307586246,
+                  "ci95": [
+                    -0.033162558686476974,
+                    0.23287527905850144
+                  ]
+                },
+                {
+                  "estimate": 0.10964429426517724,
+                  "ci95": [
+                    -0.013625138276463809,
+                    0.23636245297979927
+                  ]
+                },
+                {
+                  "estimate": 0.10418044308856529,
+                  "ci95": [
+                    -0.01208992092760447,
+                    0.22353797285033483
+                  ]
+                },
+                {
+                  "estimate": 0.07497362188328663,
+                  "ci95": [
+                    -0.034180437431419346,
+                    0.18736993752257405
+                  ]
+                },
+                {
+                  "estimate": 0.059184577723401896,
+                  "ci95": [
+                    -0.0446141155950352,
+                    0.16278229348545398
+                  ]
+                },
+                {
+                  "estimate": 0.029739944989453707,
+                  "ci95": [
+                    -0.06753441801881925,
+                    0.1253378773902424
+                  ]
+                },
+                {
+                  "estimate": -0.0015624975764299415,
+                  "ci95": [
+                    -0.09243747865822967,
+                    0.08555267566429339
+                  ]
+                },
+                {
+                  "estimate": 0.01729730943351749,
+                  "ci95": [
+                    -0.0651472654216864,
+                    0.09578135522884622
+                  ]
+                },
+                {
+                  "estimate": 0.002830999181636844,
+                  "ci95": [
+                    -0.07545811474304392,
+                    0.0731547699509367
+                  ]
+                },
+                {
+                  "estimate": -0.026034619528974057,
+                  "ci95": [
+                    -0.09813311915938662,
+                    0.03663105858889805
+                  ]
+                },
+                {
+                  "estimate": -0.010017201342105033,
+                  "ci95": [
+                    -0.06966602424836474,
+                    0.03753004166215395
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.06428843513060355,
+                "ci95": [
+                  -0.03185180328121554,
+                  0.16657291083845746
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": -0.03279695263065985,
+              "ci95": [
+                -0.21313600666865865,
+                0.1414973758796752
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": 0.00393754240189223,
+              "ci95": [
+                -0.009827823328804141,
+                0.01721396451059727
+              ]
+            }
+          }
+        }
+      },
+      "cm_share_pp": {
+        "average_benefit": {
+          "estimate": 2.7848690184919436,
+          "ci95": [
+            2.0398198535181877,
+            3.6041228057526338
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 228,
+                "benefit_kwh": {
+                  "estimate": 4.843269052034436,
+                  "ci95": [
+                    2.71167954611176,
+                    7.424626015984159
+                  ]
+                },
+                "predicted_benefit_kwh": 3.759320125348299
+              },
+              {
+                "households": 972,
+                "dynamic": 208,
+                "benefit_kwh": {
+                  "estimate": 2.2030349746333737,
+                  "ci95": [
+                    1.0316554654100782,
+                    3.427391349016148
+                  ]
+                },
+                "predicted_benefit_kwh": 2.448151872444905
+              },
+              {
+                "households": 972,
+                "dynamic": 206,
+                "benefit_kwh": {
+                  "estimate": 2.0266506719768707,
+                  "ci95": [
+                    1.0679994760298517,
+                    2.9721714865175386
+                  ]
+                },
+                "predicted_benefit_kwh": 1.8990734690060538
+              },
+              {
+                "households": 972,
+                "dynamic": 175,
+                "benefit_kwh": {
+                  "estimate": 2.0665213753230915,
+                  "ci95": [
+                    0.7882910808698125,
+                    3.4964189261330376
+                  ]
+                },
+                "predicted_benefit_kwh": 1.2296541212774401
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 2.776747676711344,
+              "ci95": [
+                0.32859231026230534,
+                5.667485286653223
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 2.058400033542492,
+              "ci95": [
+                0.39866828080418554,
+                4.078148499760059
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.24693748404585936,
+                  "ci95": [
+                    -0.10267434034184991,
+                    0.7178417564573033
+                  ]
+                },
+                {
+                  "estimate": 0.3901836572279178,
+                  "ci95": [
+                    -0.0012729890314997557,
+                    0.902413166930309
+                  ]
+                },
+                {
+                  "estimate": 0.3184339172872743,
+                  "ci95": [
+                    -0.07740862038614556,
+                    0.8199243666668374
+                  ]
+                },
+                {
+                  "estimate": 0.5014822676526421,
+                  "ci95": [
+                    0.09322619714695611,
+                    1.0193174163721237
+                  ]
+                },
+                {
+                  "estimate": 0.514600008385623,
+                  "ci95": [
+                    0.09966707020104638,
+                    1.0195371249400147
+                  ]
+                },
+                {
+                  "estimate": 0.5729087009472931,
+                  "ci95": [
+                    0.1618879063897922,
+                    1.0612723733747058
+                  ]
+                },
+                {
+                  "estimate": 0.5431229007964742,
+                  "ci95": [
+                    0.14647475678087424,
+                    1.0148500520575088
+                  ]
+                },
+                {
+                  "estimate": 0.368970043338678,
+                  "ci95": [
+                    -0.0037713037715297413,
+                    0.8066536828809322
+                  ]
+                },
+                {
+                  "estimate": 0.36135143031316264,
+                  "ci95": [
+                    -0.009327924305137536,
+                    0.7934445451288712
+                  ]
+                },
+                {
+                  "estimate": 0.3691414974209808,
+                  "ci95": [
+                    0.005479729376596972,
+                    0.7695686289130017
+                  ]
+                },
+                {
+                  "estimate": 0.27264406975584426,
+                  "ci95": [
+                    -0.07428719562765329,
+                    0.6479332762480208
+                  ]
+                },
+                {
+                  "estimate": 0.24469523933065865,
+                  "ci95": [
+                    -0.09360820478857172,
+                    0.6091155460981389
+                  ]
+                },
+                {
+                  "estimate": 0.23639067285034582,
+                  "ci95": [
+                    -0.09000827121108368,
+                    0.5841524061688343
+                  ]
+                },
+                {
+                  "estimate": 0.2090517581882119,
+                  "ci95": [
+                    -0.10824613101182222,
+                    0.5368048846233512
+                  ]
+                },
+                {
+                  "estimate": 0.17958691079221256,
+                  "ci95": [
+                    -0.12605345555150563,
+                    0.4846449221226629
+                  ]
+                },
+                {
+                  "estimate": 0.24765302279303805,
+                  "ci95": [
+                    -0.03675859604884902,
+                    0.5267408598555564
+                  ]
+                },
+                {
+                  "estimate": 0.13776043534588855,
+                  "ci95": [
+                    -0.1545164421022834,
+                    0.40332130996824017
+                  ]
+                },
+                {
+                  "estimate": 0.2370824996626554,
+                  "ci95": [
+                    -0.02276438255695765,
+                    0.46034892674290817
+                  ]
+                },
+                {
+                  "estimate": 0.09544106997618694,
+                  "ci95": [
+                    -0.14091048635460646,
+                    0.27306937553323
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.30237187930554743,
+                "ci95": [
+                  0.04072737868815897,
+                  0.6242205245632526
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 230,
+                "benefit_kwh": {
+                  "estimate": 5.429255926449527,
+                  "ci95": [
+                    3.252425171464327,
+                    8.04085265240592
+                  ]
+                },
+                "predicted_benefit_kwh": 3.7455553017296883
+              },
+              {
+                "households": 972,
+                "dynamic": 209,
+                "benefit_kwh": {
+                  "estimate": 1.209219514286155,
+                  "ci95": [
+                    0.18491093055506416,
+                    2.2348334127402025
+                  ]
+                },
+                "predicted_benefit_kwh": 2.4462160404852593
+              },
+              {
+                "households": 972,
+                "dynamic": 198,
+                "benefit_kwh": {
+                  "estimate": 2.2247676908198577,
+                  "ci95": [
+                    1.3566057245607681,
+                    3.1250525403293223
+                  ]
+                },
+                "predicted_benefit_kwh": 1.903133246067918
+              },
+              {
+                "households": 972,
+                "dynamic": 180,
+                "benefit_kwh": {
+                  "estimate": 2.276232942412233,
+                  "ci95": [
+                    0.9571496553213978,
+                    3.7125447836463388
+                  ]
+                },
+                "predicted_benefit_kwh": 1.2413019200271573
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 3.1530229840372943,
+              "ci95": [
+                0.6370992298681587,
+                6.225285052623073
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 2.6443869079575837,
+              "ci95": [
+                0.9287920112746556,
+                4.690156481231732
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.24708712065108412,
+                  "ci95": [
+                    -0.10336389726004332,
+                    0.7245508441575624
+                  ]
+                },
+                {
+                  "estimate": 0.41741178021498326,
+                  "ci95": [
+                    0.029154883265268442,
+                    0.9284885047445611
+                  ]
+                },
+                {
+                  "estimate": 0.3293306455840975,
+                  "ci95": [
+                    -0.0681487104597195,
+                    0.8342409337568625
+                  ]
+                },
+                {
+                  "estimate": 0.5368862332105836,
+                  "ci95": [
+                    0.10890348869530615,
+                    1.0630485684098505
+                  ]
+                },
+                {
+                  "estimate": 0.6610967269893959,
+                  "ci95": [
+                    0.2321980028186639,
+                    1.172539120307933
+                  ]
+                },
+                {
+                  "estimate": 0.5662256511472932,
+                  "ci95": [
+                    0.15652954249343715,
+                    1.0646081353092527
+                  ]
+                },
+                {
+                  "estimate": 0.4967275580232672,
+                  "ci95": [
+                    0.10366151754831492,
+                    0.9731699553245617
+                  ]
+                },
+                {
+                  "estimate": 0.4599211530703231,
+                  "ci95": [
+                    0.08120890179504783,
+                    0.9186962167024411
+                  ]
+                },
+                {
+                  "estimate": 0.32337475261337173,
+                  "ci95": [
+                    -0.051668390626999634,
+                    0.7589038945925703
+                  ]
+                },
+                {
+                  "estimate": 0.26718435093794857,
+                  "ci95": [
+                    -0.09267223523819153,
+                    0.6684037678890057
+                  ]
+                },
+                {
+                  "estimate": 0.3092483850193164,
+                  "ci95": [
+                    -0.03896608429902213,
+                    0.6890858523662043
+                  ]
+                },
+                {
+                  "estimate": 0.247280657388487,
+                  "ci95": [
+                    -0.08852930118796094,
+                    0.6087658392303308
+                  ]
+                },
+                {
+                  "estimate": 0.22544306238932288,
+                  "ci95": [
+                    -0.10360685592887701,
+                    0.5678889284371046
+                  ]
+                },
+                {
+                  "estimate": 0.20807057830687742,
+                  "ci95": [
+                    -0.10894642345040907,
+                    0.5395113107388925
+                  ]
+                },
+                {
+                  "estimate": 0.12715901901992754,
+                  "ci95": [
+                    -0.18093941398728025,
+                    0.44016105442328185
+                  ]
+                },
+                {
+                  "estimate": 0.21144748441059402,
+                  "ci95": [
+                    -0.07913168574537904,
+                    0.495206877090099
+                  ]
+                },
+                {
+                  "estimate": 0.10883389852516515,
+                  "ci95": [
+                    -0.18062032164924519,
+                    0.37288070180019545
+                  ]
+                },
+                {
+                  "estimate": 0.1654940243970207,
+                  "ci95": [
+                    -0.10127017573876466,
+                    0.401889176530169
+                  ]
+                },
+                {
+                  "estimate": 0.0953026298533957,
+                  "ci95": [
+                    -0.14345660483497918,
+                    0.2737525710655141
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.30017628558762277,
+                "ci95": [
+                  0.03474000011756386,
+                  0.6229317146726819
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": 0.5859868744150916,
+              "ci95": [
+                0.022350080580814898,
+                1.343618432940859
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": -0.00219559371792466,
+              "ci95": [
+                -0.027905999492784144,
+                0.02610927910141476
+              ]
+            }
+          }
+        }
+      }
+    },
+    "early": {
+      "cm_signal_kwh": {
+        "average_benefit": {
+          "estimate": 0.5336817588410873,
+          "ci95": [
+            0.20612694230308148,
+            0.9107167033721739
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 206,
+                "benefit_kwh": {
+                  "estimate": 1.1605969362363544,
+                  "ci95": [
+                    0.17571713301412928,
+                    2.435640629096287
+                  ]
+                },
+                "predicted_benefit_kwh": 0.8346239853143829
+              },
+              {
+                "households": 972,
+                "dynamic": 219,
+                "benefit_kwh": {
+                  "estimate": 0.20376221144979645,
+                  "ci95": [
+                    -0.27072467488386737,
+                    0.6035549756295558
+                  ]
+                },
+                "predicted_benefit_kwh": 0.41178371075450665
+              },
+              {
+                "households": 972,
+                "dynamic": 208,
+                "benefit_kwh": {
+                  "estimate": 0.3144076717064184,
+                  "ci95": [
+                    -0.018500865495647886,
+                    0.6876048960762088
+                  ]
+                },
+                "predicted_benefit_kwh": 0.23618649532706093
+              },
+              {
+                "households": 972,
+                "dynamic": 184,
+                "benefit_kwh": {
+                  "estimate": 0.4559602159717793,
+                  "ci95": [
+                    -0.10639630699931586,
+                    1.0172636938071697
+                  ]
+                },
+                "predicted_benefit_kwh": 0.02338972613557212
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.7046367202645751,
+              "ci95": [
+                -0.47917424085459326,
+                2.058758777006478
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.6269151773952671,
+              "ci95": [
+                -0.13997667129795388,
+                1.5985763197507195
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": -0.03293309022899456,
+                  "ci95": [
+                    -0.140593710645554,
+                    0.058688061443506585
+                  ]
+                },
+                {
+                  "estimate": 0.18464878499168544,
+                  "ci95": [
+                    -0.026672456496944177,
+                    0.4720231810448543
+                  ]
+                },
+                {
+                  "estimate": 0.18795440015130102,
+                  "ci95": [
+                    -0.01493192373591501,
+                    0.4605939640240526
+                  ]
+                },
+                {
+                  "estimate": 0.20050129064641656,
+                  "ci95": [
+                    0.004263897699787438,
+                    0.4558196194353968
+                  ]
+                },
+                {
+                  "estimate": 0.15672879434881679,
+                  "ci95": [
+                    -0.03499416782448847,
+                    0.39964407993767986
+                  ]
+                },
+                {
+                  "estimate": 0.14825845904304236,
+                  "ci95": [
+                    -0.03488559383805744,
+                    0.37709439753363855
+                  ]
+                },
+                {
+                  "estimate": 0.1574707313476547,
+                  "ci95": [
+                    -0.02182293730672359,
+                    0.38017047152020733
+                  ]
+                },
+                {
+                  "estimate": 0.0901177889004153,
+                  "ci95": [
+                    -0.08968842214854554,
+                    0.3012523068505071
+                  ]
+                },
+                {
+                  "estimate": 0.08046203198628729,
+                  "ci95": [
+                    -0.08970167873072378,
+                    0.27980848817391524
+                  ]
+                },
+                {
+                  "estimate": 0.07424890750099405,
+                  "ci95": [
+                    -0.08807687441993867,
+                    0.2618232141491771
+                  ]
+                },
+                {
+                  "estimate": 0.08165049747969161,
+                  "ci95": [
+                    -0.0780693524830869,
+                    0.2530785455242117
+                  ]
+                },
+                {
+                  "estimate": 0.0720408724938063,
+                  "ci95": [
+                    -0.07791019055801664,
+                    0.23523859509166206
+                  ]
+                },
+                {
+                  "estimate": 0.05421685034274632,
+                  "ci95": [
+                    -0.08791356587184865,
+                    0.2057552275034729
+                  ]
+                },
+                {
+                  "estimate": 0.03235836117547871,
+                  "ci95": [
+                    -0.10467004711771094,
+                    0.17519865827946038
+                  ]
+                },
+                {
+                  "estimate": 0.019430385717326887,
+                  "ci95": [
+                    -0.11209042881665254,
+                    0.15540591697565717
+                  ]
+                },
+                {
+                  "estimate": 0.022139807849909328,
+                  "ci95": [
+                    -0.1004009679422771,
+                    0.14788304986579162
+                  ]
+                },
+                {
+                  "estimate": 0.015588662420398526,
+                  "ci95": [
+                    -0.10278022159362248,
+                    0.13549636904899515
+                  ]
+                },
+                {
+                  "estimate": 0.04002879518143127,
+                  "ci95": [
+                    -0.06488703394126034,
+                    0.14676122883303883
+                  ]
+                },
+                {
+                  "estimate": -0.01658511573467701,
+                  "ci95": [
+                    -0.10103692264637404,
+                    0.056969509507929665
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.07841636078068655,
+                "ci95": [
+                  -0.04724946224508057,
+                  0.2233181227318213
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 199,
+                "benefit_kwh": {
+                  "estimate": 1.2361173191795374,
+                  "ci95": [
+                    0.24533121918238088,
+                    2.519984001430521
+                  ]
+                },
+                "predicted_benefit_kwh": 0.8177131066412411
+              },
+              {
+                "households": 972,
+                "dynamic": 226,
+                "benefit_kwh": {
+                  "estimate": 0.09726347228913776,
+                  "ci95": [
+                    -0.44242189003777344,
+                    0.598137429483131
+                  ]
+                },
+                "predicted_benefit_kwh": 0.41673339291278033
+              },
+              {
+                "households": 972,
+                "dynamic": 207,
+                "benefit_kwh": {
+                  "estimate": 0.468491368879336,
+                  "ci95": [
+                    0.21519948983262194,
+                    0.7523577205828963
+                  ]
+                },
+                "predicted_benefit_kwh": 0.24362374656912775
+              },
+              {
+                "households": 972,
+                "dynamic": 185,
+                "benefit_kwh": {
+                  "estimate": 0.3328548750163374,
+                  "ci95": [
+                    -0.23593098615107386,
+                    0.8977703017302293
+                  ]
+                },
+                "predicted_benefit_kwh": 0.027266124635796387
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.9032624441632,
+              "ci95": [
+                -0.2589622793770437,
+                2.2570013864632275
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.7024355603384501,
+              "ci95": [
+                -0.05192347270744963,
+                1.6654320483428433
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.10980919835562605,
+                  "ci95": [
+                    -0.09204576596888697,
+                    0.4075978007851656
+                  ]
+                },
+                {
+                  "estimate": 0.18987064888514546,
+                  "ci95": [
+                    -0.017303033329196946,
+                    0.4803407082229668
+                  ]
+                },
+                {
+                  "estimate": 0.1904101590654056,
+                  "ci95": [
+                    -0.012063388661084763,
+                    0.4611690565398334
+                  ]
+                },
+                {
+                  "estimate": 0.20005388933686583,
+                  "ci95": [
+                    0.003941310917353974,
+                    0.4552096020080823
+                  ]
+                },
+                {
+                  "estimate": 0.17560889008461253,
+                  "ci95": [
+                    -0.012980868176862408,
+                    0.4163580120857108
+                  ]
+                },
+                {
+                  "estimate": 0.1725802759560964,
+                  "ci95": [
+                    -0.014352885203061182,
+                    0.40590154914252824
+                  ]
+                },
+                {
+                  "estimate": 0.13394332050756863,
+                  "ci95": [
+                    -0.05366647130833501,
+                    0.3554750868624618
+                  ]
+                },
+                {
+                  "estimate": 0.1008526798002451,
+                  "ci95": [
+                    -0.08106697773166399,
+                    0.3084211079457254
+                  ]
+                },
+                {
+                  "estimate": 0.08706505720319906,
+                  "ci95": [
+                    -0.0905139212443525,
+                    0.28602313803774
+                  ]
+                },
+                {
+                  "estimate": 0.06650431844662519,
+                  "ci95": [
+                    -0.10239620398680317,
+                    0.25483366314023975
+                  ]
+                },
+                {
+                  "estimate": 0.06194127020653551,
+                  "ci95": [
+                    -0.09937657643511859,
+                    0.23514868129883143
+                  ]
+                },
+                {
+                  "estimate": 0.057320269416702145,
+                  "ci95": [
+                    -0.09431032259668726,
+                    0.21535286121680314
+                  ]
+                },
+                {
+                  "estimate": 0.05794061008137433,
+                  "ci95": [
+                    -0.08738565571064946,
+                    0.2106311137174123
+                  ]
+                },
+                {
+                  "estimate": 0.05693953558234948,
+                  "ci95": [
+                    -0.08285601611815757,
+                    0.2000429208584345
+                  ]
+                },
+                {
+                  "estimate": 0.050206720956187306,
+                  "ci95": [
+                    -0.07994694861920254,
+                    0.1850935798795985
+                  ]
+                },
+                {
+                  "estimate": 0.03060814558697429,
+                  "ci95": [
+                    -0.0969806431956168,
+                    0.16046968494153335
+                  ]
+                },
+                {
+                  "estimate": 0.035473467662048015,
+                  "ci95": [
+                    -0.08594021025889897,
+                    0.1596159451781652
+                  ]
+                },
+                {
+                  "estimate": 0.03631948214742186,
+                  "ci95": [
+                    -0.07721648374819394,
+                    0.1533334771190528
+                  ]
+                },
+                {
+                  "estimate": -0.002708193356678936,
+                  "ci95": [
+                    -0.08776310768716784,
+                    0.07374467925721988
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.0905369872962152,
+                "ci95": [
+                  -0.04364024386897783,
+                  0.24557034739687086
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": 0.07552038294318297,
+              "ci95": [
+                -0.057234988778640514,
+                0.22603590871759752
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": 0.012120626515528657,
+              "ci95": [
+                -0.010008754580232261,
+                0.03459372553388076
+              ]
+            }
+          }
+        }
+      },
+      "cm_share_pp": {
+        "average_benefit": {
+          "estimate": 2.65262197748899,
+          "ci95": [
+            1.8297289878072016,
+            3.570831639621586
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 221,
+                "benefit_kwh": {
+                  "estimate": 3.5364312980536448,
+                  "ci95": [
+                    1.0025168395098711,
+                    6.578121001139983
+                  ]
+                },
+                "predicted_benefit_kwh": 3.567057238860914
+              },
+              {
+                "households": 972,
+                "dynamic": 213,
+                "benefit_kwh": {
+                  "estimate": 2.539436034758752,
+                  "ci95": [
+                    1.3705824508232622,
+                    3.7230982282765543
+                  ]
+                },
+                "predicted_benefit_kwh": 2.3474169180253392
+              },
+              {
+                "households": 972,
+                "dynamic": 200,
+                "benefit_kwh": {
+                  "estimate": 1.8525548194051926,
+                  "ci95": [
+                    0.9415504335527151,
+                    2.77945447090118
+                  ]
+                },
+                "predicted_benefit_kwh": 1.80607729283891
+              },
+              {
+                "households": 972,
+                "dynamic": 183,
+                "benefit_kwh": {
+                  "estimate": 2.6820657577383704,
+                  "ci95": [
+                    1.3405119411156055,
+                    4.114555927369962
+                  ]
+                },
+                "predicted_benefit_kwh": 1.1042220880253861
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.8543655403152743,
+              "ci95": [
+                -2.0112106134863446,
+                4.1966306284895
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.8838093205646547,
+              "ci95": [
+                -1.0992402608821799,
+                3.1863163379194135
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.3094431791597593,
+                  "ci95": [
+                    -0.07517077229427158,
+                    0.9132565025723156
+                  ]
+                },
+                {
+                  "estimate": 0.19297836409929545,
+                  "ci95": [
+                    -0.24579869020712541,
+                    0.8057983163251288
+                  ]
+                },
+                {
+                  "estimate": 0.2768121731529451,
+                  "ci95": [
+                    -0.2085458462460709,
+                    0.8907509351731903
+                  ]
+                },
+                {
+                  "estimate": 0.16320120767888027,
+                  "ci95": [
+                    -0.32321980754941143,
+                    0.7703644554429413
+                  ]
+                },
+                {
+                  "estimate": 0.22095233014116367,
+                  "ci95": [
+                    -0.27481006522054496,
+                    0.7965790844798534
+                  ]
+                },
+                {
+                  "estimate": 0.19548747856012347,
+                  "ci95": [
+                    -0.2760823913395787,
+                    0.7542863088331794
+                  ]
+                },
+                {
+                  "estimate": 0.2364666059979878,
+                  "ci95": [
+                    -0.2237998979402964,
+                    0.7936672511768865
+                  ]
+                },
+                {
+                  "estimate": 0.2152981248525471,
+                  "ci95": [
+                    -0.2352816586510393,
+                    0.7370752787730003
+                  ]
+                },
+                {
+                  "estimate": 0.21843130294799684,
+                  "ci95": [
+                    -0.2079687981201932,
+                    0.7058773681611645
+                  ]
+                },
+                {
+                  "estimate": 0.19265584445860418,
+                  "ci95": [
+                    -0.2067074914184488,
+                    0.6577955316476207
+                  ]
+                },
+                {
+                  "estimate": 0.09575286701731414,
+                  "ci95": [
+                    -0.2951253589189955,
+                    0.5320946792645805
+                  ]
+                },
+                {
+                  "estimate": 0.04923248567423715,
+                  "ci95": [
+                    -0.3292560767278728,
+                    0.44992642630913143
+                  ]
+                },
+                {
+                  "estimate": 0.08625393753694031,
+                  "ci95": [
+                    -0.26753930007452403,
+                    0.4640730071952942
+                  ]
+                },
+                {
+                  "estimate": 0.054789153652659746,
+                  "ci95": [
+                    -0.27805259538205584,
+                    0.40091070130151396
+                  ]
+                },
+                {
+                  "estimate": -0.007360945062344637,
+                  "ci95": [
+                    -0.32673450554148703,
+                    0.3201383462302292
+                  ]
+                },
+                {
+                  "estimate": -0.029745013626261224,
+                  "ci95": [
+                    -0.3376892606557405,
+                    0.2767913860150613
+                  ]
+                },
+                {
+                  "estimate": -0.04847264395600899,
+                  "ci95": [
+                    -0.3551699555291339,
+                    0.2341186734071507
+                  ]
+                },
+                {
+                  "estimate": -0.028207449185308917,
+                  "ci95": [
+                    -0.32455111297084743,
+                    0.23462626041881715
+                  ]
+                },
+                {
+                  "estimate": -0.1436848055361377,
+                  "ci95": [
+                    -0.44130101765308594,
+                    0.10912873758787905
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.11251420987821965,
+                "ci95": [
+                  -0.19399682467225884,
+                  0.4916125953766591
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 219,
+                "benefit_kwh": {
+                  "estimate": 4.067925184683924,
+                  "ci95": [
+                    1.5361167841035086,
+                    7.128729287181609
+                  ]
+                },
+                "predicted_benefit_kwh": 3.5443064618296374
+              },
+              {
+                "households": 972,
+                "dynamic": 216,
+                "benefit_kwh": {
+                  "estimate": 1.7311883818119975,
+                  "ci95": [
+                    0.515204932382012,
+                    2.867720264752938
+                  ]
+                },
+                "predicted_benefit_kwh": 2.3399118499896043
+              },
+              {
+                "households": 972,
+                "dynamic": 194,
+                "benefit_kwh": {
+                  "estimate": 2.045331824655426,
+                  "ci95": [
+                    1.1820678397739166,
+                    2.945602129692461
+                  ]
+                },
+                "predicted_benefit_kwh": 1.818424464099053
+              },
+              {
+                "households": 972,
+                "dynamic": 188,
+                "benefit_kwh": {
+                  "estimate": 2.7660425188046136,
+                  "ci95": [
+                    1.4257853699411367,
+                    4.179166875829849
+                  ]
+                },
+                "predicted_benefit_kwh": 1.1292210889581737
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 1.3018826658793103,
+              "ci95": [
+                -1.6003345176356079,
+                4.631391280606859
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 1.4153032071949339,
+              "ci95": [
+                -0.5690065592305078,
+                3.7022164090518968
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.25912624335886136,
+                  "ci95": [
+                    -0.12845036627566092,
+                    0.8746287404165384
+                  ]
+                },
+                {
+                  "estimate": 0.23170463656479853,
+                  "ci95": [
+                    -0.2003599367409401,
+                    0.8498541292685879
+                  ]
+                },
+                {
+                  "estimate": 0.18755285146420228,
+                  "ci95": [
+                    -0.264273495265948,
+                    0.7717334519957919
+                  ]
+                },
+                {
+                  "estimate": 0.2761025592271842,
+                  "ci95": [
+                    -0.20945662494588074,
+                    0.8897222018241258
+                  ]
+                },
+                {
+                  "estimate": 0.35382580179873346,
+                  "ci95": [
+                    -0.14225163980762695,
+                    0.9255541022629742
+                  ]
+                },
+                {
+                  "estimate": 0.22712881545300992,
+                  "ci95": [
+                    -0.24491853114541298,
+                    0.783956628610996
+                  ]
+                },
+                {
+                  "estimate": 0.1726822500296669,
+                  "ci95": [
+                    -0.28271418034283397,
+                    0.713655890930146
+                  ]
+                },
+                {
+                  "estimate": 0.16230820702229495,
+                  "ci95": [
+                    -0.27396570599416503,
+                    0.6798090445551445
+                  ]
+                },
+                {
+                  "estimate": 0.1833438724780701,
+                  "ci95": [
+                    -0.24446789498879576,
+                    0.665326207238505
+                  ]
+                },
+                {
+                  "estimate": 0.1234674028794851,
+                  "ci95": [
+                    -0.28303625120098225,
+                    0.5802585167169917
+                  ]
+                },
+                {
+                  "estimate": 0.09563565973357868,
+                  "ci95": [
+                    -0.2902677870580299,
+                    0.5299212113626145
+                  ]
+                },
+                {
+                  "estimate": 0.03650563153885348,
+                  "ci95": [
+                    -0.33383179344669967,
+                    0.44293776437553367
+                  ]
+                },
+                {
+                  "estimate": 0.017232415632760373,
+                  "ci95": [
+                    -0.33320825173028956,
+                    0.3899678965134208
+                  ]
+                },
+                {
+                  "estimate": -0.07525546489228148,
+                  "ci95": [
+                    -0.42296664606838363,
+                    0.268263728812447
+                  ]
+                },
+                {
+                  "estimate": -0.02835513532890599,
+                  "ci95": [
+                    -0.347882156199255,
+                    0.29561516101256224
+                  ]
+                },
+                {
+                  "estimate": -0.0879171235304553,
+                  "ci95": [
+                    -0.40324039993475613,
+                    0.21876693070746225
+                  ]
+                },
+                {
+                  "estimate": -0.06875041573618215,
+                  "ci95": [
+                    -0.3719945918205033,
+                    0.21746095135514565
+                  ]
+                },
+                {
+                  "estimate": -0.09395973995850464,
+                  "ci95": [
+                    -0.39825504998872174,
+                    0.1817361755938596
+                  ]
+                },
+                {
+                  "estimate": -0.16644589113351638,
+                  "ci95": [
+                    -0.4632244519232971,
+                    0.08492772374744209
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.09029662883008269,
+                "ci95": [
+                  -0.2184163303936262,
+                  0.4675721658227579
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": 0.5314938866302792,
+              "ci95": [
+                0.0034843484712959506,
+                1.1561790430539816
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": -0.022217581048136967,
+              "ci95": [
+                -0.05357393005234716,
+                0.009621091475482098
+              ]
+            }
+          }
+        }
+      }
+    },
+    "late": {
+      "cm_signal_kwh": {
+        "average_benefit": {
+          "estimate": 0.3281768939356625,
+          "ci95": [
+            0.10686472683783377,
+            0.5609341082267442
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 206,
+                "benefit_kwh": {
+                  "estimate": 0.43493126880034433,
+                  "ci95": [
+                    -0.1146461185363722,
+                    0.9842055612274924
+                  ]
+                },
+                "predicted_benefit_kwh": 0.8346239853143829
+              },
+              {
+                "households": 972,
+                "dynamic": 219,
+                "benefit_kwh": {
+                  "estimate": 0.23609180229424348,
+                  "ci95": [
+                    -0.14227859652605196,
+                    0.5741564169604124
+                  ]
+                },
+                "predicted_benefit_kwh": 0.41178371075450665
+              },
+              {
+                "households": 972,
+                "dynamic": 208,
+                "benefit_kwh": {
+                  "estimate": 0.3649620079958826,
+                  "ci95": [
+                    -0.024146293419682333,
+                    0.7698137663124549
+                  ]
+                },
+                "predicted_benefit_kwh": 0.23618649532706093
+              },
+              {
+                "households": 972,
+                "dynamic": 184,
+                "benefit_kwh": {
+                  "estimate": 0.27672249665217963,
+                  "ci95": [
+                    -0.19307062569820893,
+                    0.8223548804340571
+                  ]
+                },
+                "predicted_benefit_kwh": 0.02338972613557212
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.1582087721481647,
+              "ci95": [
+                -0.6134789793753618,
+                0.8616628772902764
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.10675437486468181,
+              "ci95": [
+                -0.3491914626007668,
+                0.5440728514814025
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": 0.016738130454085398,
+                  "ci95": [
+                    -0.05078307074496913,
+                    0.08984633076061954
+                  ]
+                },
+                {
+                  "estimate": -0.007377033437753008,
+                  "ci95": [
+                    -0.12000415886227062,
+                    0.10334041005085051
+                  ]
+                },
+                {
+                  "estimate": 0.012292512050376686,
+                  "ci95": [
+                    -0.10178196622089769,
+                    0.12352831691994864
+                  ]
+                },
+                {
+                  "estimate": 0.028123478718862394,
+                  "ci95": [
+                    -0.0821498206643965,
+                    0.13783860418943086
+                  ]
+                },
+                {
+                  "estimate": 0.026688593716170453,
+                  "ci95": [
+                    -0.0872978656501917,
+                    0.13601821287035062
+                  ]
+                },
+                {
+                  "estimate": 0.012703373316185334,
+                  "ci95": [
+                    -0.09876118272197959,
+                    0.1219552800024318
+                  ]
+                },
+                {
+                  "estimate": 0.016655393472586526,
+                  "ci95": [
+                    -0.105608990809641,
+                    0.13156597686988544
+                  ]
+                },
+                {
+                  "estimate": 0.02019979990900931,
+                  "ci95": [
+                    -0.09733221782144315,
+                    0.13608311304151227
+                  ]
+                },
+                {
+                  "estimate": -0.0026477101579288594,
+                  "ci95": [
+                    -0.1185836481148641,
+                    0.11166950846311284
+                  ]
+                },
+                {
+                  "estimate": 0.0036673208058156936,
+                  "ci95": [
+                    -0.11633260603037873,
+                    0.11620039992703945
+                  ]
+                },
+                {
+                  "estimate": 0.018476488689917074,
+                  "ci95": [
+                    -0.10049595017622938,
+                    0.1263034950205415
+                  ]
+                },
+                {
+                  "estimate": 0.005347150198410551,
+                  "ci95": [
+                    -0.10936880052352489,
+                    0.11205362784561912
+                  ]
+                },
+                {
+                  "estimate": 0.011865041239048467,
+                  "ci95": [
+                    -0.1030433301506126,
+                    0.11875107928434632
+                  ]
+                },
+                {
+                  "estimate": -0.0034302983419939545,
+                  "ci95": [
+                    -0.11896034880624796,
+                    0.09983719696227983
+                  ]
+                },
+                {
+                  "estimate": 0.012863599320870708,
+                  "ci95": [
+                    -0.09912802959240438,
+                    0.11493537981014454
+                  ]
+                },
+                {
+                  "estimate": 0.02707128990286311,
+                  "ci95": [
+                    -0.08425071168604259,
+                    0.1282040098153566
+                  ]
+                },
+                {
+                  "estimate": 0.011034356050476883,
+                  "ci95": [
+                    -0.10398573262828517,
+                    0.11085538339040661
+                  ]
+                },
+                {
+                  "estimate": 0.017277144033369884,
+                  "ci95": [
+                    -0.09919438120903928,
+                    0.11523809127467834
+                  ]
+                },
+                {
+                  "estimate": 0.046659704326194776,
+                  "ci95": [
+                    -0.028211334073907784,
+                    0.11350993135343036
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.013710416713328372,
+                "ci95": [
+                  -0.06921539600690907,
+                  0.09252923647113645
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 202,
+                "benefit_kwh": {
+                  "estimate": 0.3005599150519608,
+                  "ci95": [
+                    -0.3151729063641325,
+                    0.8774406344434966
+                  ]
+                },
+                "predicted_benefit_kwh": 0.7014036377929203
+              },
+              {
+                "households": 972,
+                "dynamic": 228,
+                "benefit_kwh": {
+                  "estimate": 0.41378916831719725,
+                  "ci95": [
+                    0.04523233607932925,
+                    0.782525397781754
+                  ]
+                },
+                "predicted_benefit_kwh": 0.33339314324359376
+              },
+              {
+                "households": 972,
+                "dynamic": 200,
+                "benefit_kwh": {
+                  "estimate": 0.3437731493161156,
+                  "ci95": [
+                    0.11621036314884338,
+                    0.5725260315354027
+                  ]
+                },
+                "predicted_benefit_kwh": 0.18437438001801354
+              },
+              {
+                "households": 972,
+                "dynamic": 187,
+                "benefit_kwh": {
+                  "estimate": 0.25458534305737657,
+                  "ci95": [
+                    -0.2695770642192794,
+                    0.8342364076087588
+                  ]
+                },
+                "predicted_benefit_kwh": -9.37295496328334e-05
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 0.04597457199458421,
+              "ci95": [
+                -0.7783518031871779,
+                0.8674776796891939
+              ]
+            },
+            "top_minus_random": {
+              "estimate": -0.027616978883701737,
+              "ci95": [
+                -0.5179142776558375,
+                0.43233158745778283
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": -0.0012447241815663887,
+                  "ci95": [
+                    -0.0818452995057951,
+                    0.08188792326585786
+                  ]
+                },
+                {
+                  "estimate": -0.013370939036977447,
+                  "ci95": [
+                    -0.1159794309119102,
+                    0.08727194436747213
+                  ]
+                },
+                {
+                  "estimate": 0.024812414879805695,
+                  "ci95": [
+                    -0.0850896813627554,
+                    0.1340664249624639
+                  ]
+                },
+                {
+                  "estimate": 0.011727546190482904,
+                  "ci95": [
+                    -0.10848661584032476,
+                    0.12564405493371503
+                  ]
+                },
+                {
+                  "estimate": -0.006904244720925434,
+                  "ci95": [
+                    -0.12947856941395938,
+                    0.10808289686444571
+                  ]
+                },
+                {
+                  "estimate": 0.003030705739318665,
+                  "ci95": [
+                    -0.11652349517704443,
+                    0.11677973479089768
+                  ]
+                },
+                {
+                  "estimate": -0.014861951572703463,
+                  "ci95": [
+                    -0.1328582297828624,
+                    0.09903410515873864
+                  ]
+                },
+                {
+                  "estimate": 0.03820946216058826,
+                  "ci95": [
+                    -0.07908137621791271,
+                    0.15451292172380557
+                  ]
+                },
+                {
+                  "estimate": 0.029670566429812268,
+                  "ci95": [
+                    -0.0879777731086267,
+                    0.14492144517102462
+                  ]
+                },
+                {
+                  "estimate": 0.01449882387445825,
+                  "ci95": [
+                    -0.10253391202698285,
+                    0.12778186458138752
+                  ]
+                },
+                {
+                  "estimate": 0.010297267120963743,
+                  "ci95": [
+                    -0.1055118048859392,
+                    0.1244072592850322
+                  ]
+                },
+                {
+                  "estimate": 0.013033229173351535,
+                  "ci95": [
+                    -0.10154647612432278,
+                    0.12454264191156783
+                  ]
+                },
+                {
+                  "estimate": 0.003983768096030163,
+                  "ci95": [
+                    -0.11000353770781313,
+                    0.11699740497453685
+                  ]
+                },
+                {
+                  "estimate": 0.01072663941354016,
+                  "ci95": [
+                    -0.10474838704403112,
+                    0.1225692677115606
+                  ]
+                },
+                {
+                  "estimate": 0.018397887719571487,
+                  "ci95": [
+                    -0.09908374967840784,
+                    0.12856561845448988
+                  ]
+                },
+                {
+                  "estimate": 0.013953899353992967,
+                  "ci95": [
+                    -0.10577717565558474,
+                    0.12522006359796703
+                  ]
+                },
+                {
+                  "estimate": 0.012434360051708886,
+                  "ci95": [
+                    -0.11427099443912375,
+                    0.12445519882694522
+                  ]
+                },
+                {
+                  "estimate": 0.030081616431964962,
+                  "ci95": [
+                    -0.09554957932066739,
+                    0.14309488640719714
+                  ]
+                },
+                {
+                  "estimate": -0.004891191222189235,
+                  "ci95": [
+                    -0.11282217664228687,
+                    0.08063848802498765
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.009679256795061396,
+                "ci95": [
+                  -0.07758191432684805,
+                  0.09773071830679943
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": -0.13437135374838355,
+              "ci95": [
+                -0.4308827656883546,
+                0.11498798975033461
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": -0.004031159918266976,
+              "ci95": [
+                -0.028174205487325597,
+                0.02280090342516419
+              ]
+            }
+          }
+        }
+      },
+      "cm_share_pp": {
+        "average_benefit": {
+          "estimate": 3.082424860748587,
+          "ci95": [
+            1.974855041702292,
+            4.306294171171922
+          ]
+        },
+        "rankings": {
+          "x_learner": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 221,
+                "benefit_kwh": {
+                  "estimate": 3.4973046262564282,
+                  "ci95": [
+                    0.20127390753101485,
+                    7.432186163202988
+                  ]
+                },
+                "predicted_benefit_kwh": 3.567057238860914
+              },
+              {
+                "households": 972,
+                "dynamic": 213,
+                "benefit_kwh": {
+                  "estimate": 3.6182310255399717,
+                  "ci95": [
+                    2.144443554349646,
+                    5.0831301081543785
+                  ]
+                },
+                "predicted_benefit_kwh": 2.3474169180253392
+              },
+              {
+                "households": 972,
+                "dynamic": 200,
+                "benefit_kwh": {
+                  "estimate": 3.2848329419507145,
+                  "ci95": [
+                    1.845272123018149,
+                    4.799028473156801
+                  ]
+                },
+                "predicted_benefit_kwh": 1.80607729283891
+              },
+              {
+                "households": 972,
+                "dynamic": 183,
+                "benefit_kwh": {
+                  "estimate": 1.929330849247235,
+                  "ci95": [
+                    -0.013394506998310794,
+                    4.015861570964598
+                  ]
+                },
+                "predicted_benefit_kwh": 1.1042220880253861
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 1.5679737770091933,
+              "ci95": [
+                -2.4282432866704764,
+                6.116146338310729
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.4148797655078411,
+              "ci95": [
+                -2.162863301035417,
+                3.4599625996927066
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": -0.056349112423808516,
+                  "ci95": [
+                    -0.3529730114136561,
+                    0.2191042582576802
+                  ]
+                },
+                {
+                  "estimate": -0.08523273139051528,
+                  "ci95": [
+                    -0.46689908098483063,
+                    0.2680626585928169
+                  ]
+                },
+                {
+                  "estimate": 0.19231269288088487,
+                  "ci95": [
+                    -0.28287832488120984,
+                    0.7263160505991059
+                  ]
+                },
+                {
+                  "estimate": 0.07850968273436237,
+                  "ci95": [
+                    -0.5788257863909838,
+                    0.8371996164286244
+                  ]
+                },
+                {
+                  "estimate": 0.10371994137696028,
+                  "ci95": [
+                    -0.5407158252588542,
+                    0.8649906499231766
+                  ]
+                },
+                {
+                  "estimate": 0.13648541134073958,
+                  "ci95": [
+                    -0.4826458319162284,
+                    0.8512802423577713
+                  ]
+                },
+                {
+                  "estimate": 0.2684655861256457,
+                  "ci95": [
+                    -0.3329068921712363,
+                    0.9759681970607539
+                  ]
+                },
+                {
+                  "estimate": 0.19380242608683437,
+                  "ci95": [
+                    -0.3992819085970485,
+                    0.8642077443096081
+                  ]
+                },
+                {
+                  "estimate": 0.29216709778141947,
+                  "ci95": [
+                    -0.29217956439499376,
+                    0.9360573172516409
+                  ]
+                },
+                {
+                  "estimate": 0.23767148257480653,
+                  "ci95": [
+                    -0.3149807604615409,
+                    0.8510449916927403
+                  ]
+                },
+                {
+                  "estimate": 0.22929466042842747,
+                  "ci95": [
+                    -0.3006499798721811,
+                    0.819338558431282
+                  ]
+                },
+                {
+                  "estimate": 0.10787339125573359,
+                  "ci95": [
+                    -0.40833017501467994,
+                    0.6748234840370624
+                  ]
+                },
+                {
+                  "estimate": 0.20152444547564763,
+                  "ci95": [
+                    -0.30183384570729876,
+                    0.7286819542290107
+                  ]
+                },
+                {
+                  "estimate": 0.3621719424737282,
+                  "ci95": [
+                    -0.12401578744700359,
+                    0.8543994956575263
+                  ]
+                },
+                {
+                  "estimate": 0.28827350287533815,
+                  "ci95": [
+                    -0.18176114319409978,
+                    0.7537378432809418
+                  ]
+                },
+                {
+                  "estimate": 0.33435327008876037,
+                  "ci95": [
+                    -0.11477720339231619,
+                    0.7766281696088851
+                  ]
+                },
+                {
+                  "estimate": 0.3421146844336103,
+                  "ci95": [
+                    -0.09753875141259179,
+                    0.7702598149717811
+                  ]
+                },
+                {
+                  "estimate": 0.4050064339997064,
+                  "ci95": [
+                    0.04982557397514346,
+                    0.7666840247319701
+                  ]
+                },
+                {
+                  "estimate": 0.12978777150513685,
+                  "ci95": [
+                    -0.19221376405314985,
+                    0.45588219176245554
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.1880976289811709,
+                "ci95": [
+                  -0.1926501518863272,
+                  0.6072716021994617
+                ]
+              }
+            }
+          },
+          "x_event": {
+            "quartiles_strongest_to_weakest": [
+              {
+                "households": 972,
+                "dynamic": 225,
+                "benefit_kwh": {
+                  "estimate": 3.5802758666425785,
+                  "ci95": [
+                    0.2749760679580958,
+                    7.543216766589545
+                  ]
+                },
+                "predicted_benefit_kwh": 3.647695810180091
+              },
+              {
+                "households": 972,
+                "dynamic": 202,
+                "benefit_kwh": {
+                  "estimate": 3.7820249062486706,
+                  "ci95": [
+                    2.3358226817969547,
+                    5.257222038139666
+                  ]
+                },
+                "predicted_benefit_kwh": 2.4131206726830396
+              },
+              {
+                "households": 972,
+                "dynamic": 206,
+                "benefit_kwh": {
+                  "estimate": 3.1376890245612743,
+                  "ci95": [
+                    1.7563781543300745,
+                    4.5953457605214
+                  ]
+                },
+                "predicted_benefit_kwh": 1.8721892738073433
+              },
+              {
+                "households": 972,
+                "dynamic": 184,
+                "benefit_kwh": {
+                  "estimate": 1.8297096455418245,
+                  "ci95": [
+                    -0.16617978391258367,
+                    3.9516723834814154
+                  ]
+                },
+                "predicted_benefit_kwh": 1.1834870373087174
+              }
+            ],
+            "top_minus_bottom": {
+              "estimate": 1.750566221100754,
+              "ci95": [
+                -2.193965671334168,
+                6.2215614672963175
+              ]
+            },
+            "top_minus_random": {
+              "estimate": 0.49785100589399134,
+              "ci95": [
+                -2.0697696428112624,
+                3.5540607126997217
+              ]
+            },
+            "qini": {
+              "fractions": [
+                0.0,
+                0.05,
+                0.1,
+                0.15000000000000002,
+                0.2,
+                0.25,
+                0.30000000000000004,
+                0.35000000000000003,
+                0.4,
+                0.45,
+                0.5,
+                0.55,
+                0.6000000000000001,
+                0.65,
+                0.7000000000000001,
+                0.75,
+                0.8,
+                0.8500000000000001,
+                0.9,
+                0.9500000000000001,
+                1.0
+              ],
+              "gain": [
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "estimate": -0.08604755574222774,
+                  "ci95": [
+                    -0.39204074149682555,
+                    0.1967983468179747
+                  ]
+                },
+                {
+                  "estimate": -0.10088201687026198,
+                  "ci95": [
+                    -0.4694428728530083,
+                    0.24139597585497963
+                  ]
+                },
+                {
+                  "estimate": -0.08585567444003576,
+                  "ci95": [
+                    -0.5281465924460047,
+                    0.34164401919560644
+                  ]
+                },
+                {
+                  "estimate": -0.3039561595435324,
+                  "ci95": [
+                    -0.8049109228083233,
+                    0.15607528017683486
+                  ]
+                },
+                {
+                  "estimate": 0.12446275147349783,
+                  "ci95": [
+                    -0.5174424107028156,
+                    0.8885151781749304
+                  ]
+                },
+                {
+                  "estimate": 0.14083539202860898,
+                  "ci95": [
+                    -0.4873847300451744,
+                    0.8638504393709694
+                  ]
+                },
+                {
+                  "estimate": 0.18281721122830003,
+                  "ci95": [
+                    -0.4305506623166427,
+                    0.8915204644460587
+                  ]
+                },
+                {
+                  "estimate": 0.18625816878846596,
+                  "ci95": [
+                    -0.41343848546741185,
+                    0.8535783500330788
+                  ]
+                },
+                {
+                  "estimate": 0.28468306498426327,
+                  "ci95": [
+                    -0.30080669358891193,
+                    0.9373369337093852
+                  ]
+                },
+                {
+                  "estimate": 0.2993627628485185,
+                  "ci95": [
+                    -0.2607065141029918,
+                    0.9133903198931095
+                  ]
+                },
+                {
+                  "estimate": 0.2309458317271218,
+                  "ci95": [
+                    -0.3044695832670016,
+                    0.8291498364030493
+                  ]
+                },
+                {
+                  "estimate": 0.19039025596544265,
+                  "ci95": [
+                    -0.32352065545952485,
+                    0.7427369545134219
+                  ]
+                },
+                {
+                  "estimate": 0.29046273931009553,
+                  "ci95": [
+                    -0.21310306951724525,
+                    0.812536699507185
+                  ]
+                },
+                {
+                  "estimate": 0.33191984638680566,
+                  "ci95": [
+                    -0.14619339315782995,
+                    0.8240582725115843
+                  ]
+                },
+                {
+                  "estimate": 0.3131788038016906,
+                  "ci95": [
+                    -0.1527585020791876,
+                    0.7870851913009513
+                  ]
+                },
+                {
+                  "estimate": 0.2938222640310297,
+                  "ci95": [
+                    -0.17478272622801067,
+                    0.7340909991628837
+                  ]
+                },
+                {
+                  "estimate": 0.23674214281155048,
+                  "ci95": [
+                    -0.2214713699578496,
+                    0.6682716770414752
+                  ]
+                },
+                {
+                  "estimate": 0.30632761477326714,
+                  "ci95": [
+                    -0.04072029621883947,
+                    0.6651669932072924
+                  ]
+                },
+                {
+                  "estimate": 0.12628793011900813,
+                  "ci95": [
+                    -0.19478731718755435,
+                    0.4571846230865145
+                  ]
+                },
+                {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              ],
+              "area": {
+                "estimate": 0.1480877686840804,
+                "ci95": [
+                  -0.21825947011731925,
+                  0.5411095198212437
+                ]
+              }
+            }
+          }
+        },
+        "paired_vs_historical_window_load": {},
+        "paired_model_comparisons": {
+          "x_event_minus_x_learner": {
+            "top_quarter_gain": {
+              "estimate": 0.08297124038615022,
+              "ci95": [
+                -0.4564826005257892,
+                0.6298420669075839
+              ]
+            },
+            "qini_area_gain": {
+              "estimate": -0.0400098602970905,
+              "ci95": [
+                -0.10572856365478478,
+                0.017401430642660407
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "late_leave_one_block_out": {
+    "cm_signal_kwh": [
+      {
+        "omitted_days": [
+          "2013-10-13",
+          "2013-10-20"
+        ],
+        "events_kept": 2,
+        "top_minus_random": 0.1943641970380275,
+        "qini_area": -0.012496288048043676
+      },
+      {
+        "omitted_days": [
+          "2013-11-26"
+        ],
+        "events_kept": 3,
+        "top_minus_random": -0.06985487062542348,
+        "qini_area": 0.02970994012175066
+      },
+      {
+        "omitted_days": [
+          "2013-12-15"
+        ],
+        "events_kept": 3,
+        "top_minus_random": 0.2249570722392235,
+        "qini_area": 0.015182029812487443
+      }
+    ],
+    "cm_share_pp": [
+      {
+        "omitted_days": [
+          "2013-10-13",
+          "2013-10-20"
+        ],
+        "events_kept": 2,
+        "top_minus_random": 2.2967281007491653,
+        "qini_area": 0.3261453321371857
+      },
+      {
+        "omitted_days": [
+          "2013-11-26"
+        ],
+        "events_kept": 3,
+        "top_minus_random": -0.36658859844877556,
+        "qini_area": 0.1527030048962089
+      },
+      {
+        "omitted_days": [
+          "2013-12-15"
+        ],
+        "events_kept": 3,
+        "top_minus_random": -0.058217427363093766,
+        "qini_area": 0.13146045096212278
+      }
+    ]
+  }
+}

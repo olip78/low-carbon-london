@@ -1,0 +1,340 @@
+{
+  "retrieval_periods": [
+    "July\u2013September 2012",
+    "December 2012"
+  ],
+  "forecast_test_targets": [
+    "2012-12-03",
+    "2012-12-10",
+    "2012-12-17"
+  ],
+  "retrieval_households": 3305,
+  "forecast_household_weeks": 9364,
+  "handcrafted_retrieval_features": 102,
+  "retrieval": {
+    "manual": {
+      "top1": 0.351285930408472,
+      "top5": 0.5397881996974281
+    },
+    "cnn8": {
+      "top1": 0.02995461422087746,
+      "top5": 0.08683812405446294
+    },
+    "cnn16": {
+      "top1": 0.05809379727685325,
+      "top5": 0.13645990922844176
+    },
+    "cnn32": {
+      "top1": 0.08078668683812405,
+      "top5": 0.17488653555219363
+    },
+    "contrastive8": {
+      "top1": 0.24871406959152798,
+      "top5": 0.4844175491679274
+    },
+    "contrastive16": {
+      "top1": 0.3703479576399395,
+      "top5": 0.5851739788199698
+    }
+  },
+  "forecast_rmse_kwh_per_hour": {
+    "two_week_mean": 0.46651563344541475,
+    "recent_only": 0.42811852719790294,
+    "manual": 0.42905080360285536,
+    "cnn8": 0.4272905510348896,
+    "cnn16": 0.4273302368039271,
+    "cnn32": 0.4271628743541798,
+    "contrastive8": 0.4281394770593928,
+    "contrastive16": 0.4280164539594773
+  },
+  "folds": [
+    {
+      "retrieval_households": 661,
+      "retrieval": {
+        "manual": {
+          "top1": 0.35703479576399394,
+          "top5": 0.5325264750378215,
+          "median_rank": 4.0
+        },
+        "cnn8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.024205748865355523,
+          "top5": 0.06354009077155824,
+          "median_rank": 134.0
+        },
+        "cnn16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.05143721633888049,
+          "top5": 0.11649016641452345,
+          "median_rank": 95.0
+        },
+        "cnn32": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.08169440242057488,
+          "top5": 0.1649016641452345,
+          "median_rank": 77.0
+        },
+        "contrastive8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.22390317700453857,
+          "top5": 0.4583963691376702,
+          "median_rank": 6.0
+        },
+        "contrastive16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.3630862329803328,
+          "top5": 0.5809379727685325,
+          "median_rank": 3.0
+        }
+      },
+      "forecast_slots": 312648,
+      "forecast_household_weeks": 1861,
+      "forecast_squared_error": {
+        "two_week_mean": 71018.578125,
+        "recent_only": 60450.812014125186,
+        "manual": 60402.829008064524,
+        "cnn8": 60150.44140625,
+        "cnn16": 60026.42578125,
+        "cnn32": 59858.9296875,
+        "contrastive8": 60412.67578125,
+        "contrastive16": 60332.32421875
+      }
+    },
+    {
+      "retrieval_households": 661,
+      "retrieval": {
+        "manual": {
+          "top1": 0.3313161875945537,
+          "top5": 0.5416036308623298,
+          "median_rank": 5.0
+        },
+        "cnn8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.04236006051437216,
+          "top5": 0.11346444780635401,
+          "median_rank": 96.0
+        },
+        "cnn16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.06354009077155824,
+          "top5": 0.14069591527987896,
+          "median_rank": 67.0
+        },
+        "cnn32": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.09682299546142209,
+          "top5": 0.20574886535552195,
+          "median_rank": 54.0
+        },
+        "contrastive8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.23903177004538578,
+          "top5": 0.45537065052950076,
+          "median_rank": 7.0
+        },
+        "contrastive16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.3615733736762481,
+          "top5": 0.5688350983358548,
+          "median_rank": 3.0
+        }
+      },
+      "forecast_slots": 315000,
+      "forecast_household_weeks": 1875,
+      "forecast_squared_error": {
+        "two_week_mean": 71462.0859375,
+        "recent_only": 59319.9174874181,
+        "manual": 60014.31694909617,
+        "cnn8": 59177.40625,
+        "cnn16": 59206.7421875,
+        "cnn32": 59210.29296875,
+        "contrastive8": 59388.0390625,
+        "contrastive16": 59412.15625
+      }
+    },
+    {
+      "retrieval_households": 661,
+      "retrieval": {
+        "manual": {
+          "top1": 0.3494704992435703,
+          "top5": 0.540090771558245,
+          "median_rank": 4.0
+        },
+        "cnn8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.02723146747352496,
+          "top5": 0.09833585476550681,
+          "median_rank": 90.0
+        },
+        "cnn16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.06656580937972768,
+          "top5": 0.1649016641452345,
+          "median_rank": 59.0
+        },
+        "cnn32": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.08169440242057488,
+          "top5": 0.17397881996974282,
+          "median_rank": 49.0
+        },
+        "contrastive8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.25718608169440244,
+          "top5": 0.49016641452344933,
+          "median_rank": 6.0
+        },
+        "contrastive16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.3434190620272315,
+          "top5": 0.5446293494704992,
+          "median_rank": 4.0
+        }
+      },
+      "forecast_slots": 314664,
+      "forecast_household_weeks": 1873,
+      "forecast_squared_error": {
+        "two_week_mean": 72599.7578125,
+        "recent_only": 60818.27124054629,
+        "manual": 60903.438760456556,
+        "cnn8": 60561.08203125,
+        "cnn16": 60747.90625,
+        "cnn32": 60862.00390625,
+        "contrastive8": 60818.76953125,
+        "contrastive16": 60787.34375
+      }
+    },
+    {
+      "retrieval_households": 661,
+      "retrieval": {
+        "manual": {
+          "top1": 0.37821482602118,
+          "top5": 0.5491679273827534,
+          "median_rank": 4.0
+        },
+        "cnn8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.030257186081694403,
+          "top5": 0.07715582450832073,
+          "median_rank": 114.0
+        },
+        "cnn16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.060514372163388806,
+          "top5": 0.14523449319213314,
+          "median_rank": 76.0
+        },
+        "cnn32": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.08774583963691376,
+          "top5": 0.18456883509833585,
+          "median_rank": 66.0
+        },
+        "contrastive8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.26777609682299547,
+          "top5": 0.5143721633888049,
+          "median_rank": 5.0
+        },
+        "contrastive16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.3827534039334342,
+          "top5": 0.6111951588502269,
+          "median_rank": 3.0
+        }
+      },
+      "forecast_slots": 316512,
+      "forecast_household_weeks": 1884,
+      "forecast_squared_error": {
+        "two_week_mean": 69511.0625,
+        "recent_only": 58854.33802107775,
+        "manual": 59037.05438556704,
+        "cnn8": 58628.18359375,
+        "cnn16": 58573.59375,
+        "cnn32": 58439.26171875,
+        "contrastive8": 58857.20703125,
+        "contrastive16": 58834.13671875
+      }
+    },
+    {
+      "retrieval_households": 661,
+      "retrieval": {
+        "manual": {
+          "top1": 0.340393343419062,
+          "top5": 0.5355521936459909,
+          "median_rank": 4.0
+        },
+        "cnn8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.025718608169440244,
+          "top5": 0.08169440242057488,
+          "median_rank": 108.0
+        },
+        "cnn16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.048411497730711045,
+          "top5": 0.11497730711043873,
+          "median_rank": 74.0
+        },
+        "cnn32": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.05597579425113464,
+          "top5": 0.14523449319213314,
+          "median_rank": 56.0
+        },
+        "contrastive8": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.2556732223903177,
+          "top5": 0.5037821482602118,
+          "median_rank": 5.0
+        },
+        "contrastive16": {
+          "households": 661,
+          "december_weeks": 661,
+          "top1": 0.4009077155824508,
+          "top5": 0.6202723146747352,
+          "median_rank": 3.0
+        }
+      },
+      "forecast_slots": 314328,
+      "forecast_household_weeks": 1871,
+      "forecast_squared_error": {
+        "two_week_mean": 57784.33984375,
+        "recent_only": 48892.57017702863,
+        "manual": 49235.40508446929,
+        "cnn8": 48704.59765625,
+        "cnn16": 48720.3984375,
+        "cnn32": 48679.6015625,
+        "contrastive8": 48887.4375,
+        "contrastive16": 48832.47265625
+      }
+    }
+  ],
+  "handcrafted_forecast_start": "2012-07-02",
+  "handcrafted_forecast_end_exclusive": "2012-10-01",
+  "handcrafted_forecast_features": 206
+}

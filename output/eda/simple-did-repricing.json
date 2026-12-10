@@ -1,0 +1,73 @@
+{
+  "days": 184,
+  "coverage": {
+    "D": {
+      "all": 1025,
+      "pre_complete": 673,
+      "post_complete": 897,
+      "both_complete": 599,
+      "both_complete_with_raw_pre": 298
+    },
+    "N": {
+      "all": 4173,
+      "pre_complete": 2631,
+      "post_complete": 3444,
+      "both_complete": 2184,
+      "both_complete_with_raw_pre": 1028
+    }
+  },
+  "simple": {
+    "unadjusted_did": {
+      "estimate_gbp_day": 0.15040602733510744,
+      "se_gbp_day": 0.013848040936379266,
+      "ci95_gbp_day": [
+        0.12326386709980408,
+        0.1775481875704108
+      ]
+    },
+    "proportional_growth": {
+      "estimate_gbp_day": 0.15206322241986103,
+      "se_gbp_day": 0.01324192888340286,
+      "ci95_gbp_day": [
+        0.12610904180839144,
+        0.17801740303133062
+      ]
+    },
+    "groups": {
+      "N": {
+        "households": 2184,
+        "pre_gbp_day": 1.3449897203839187,
+        "post_gbp_day": 1.306554400461459,
+        "change_gbp_day": -0.03843531992245971,
+        "growth_percent": -2.857666444579854
+      },
+      "D": {
+        "households": 599,
+        "pre_gbp_day": 1.2869985196299996,
+        "post_gbp_day": 1.0981571723724326,
+        "change_gbp_day": -0.18884134725756715,
+        "growth_percent": -14.673004232503484
+      }
+    },
+    "growth_difference_d_minus_n_percentage_points": -11.81533778792363,
+    "control_growth_counterfactual_d_post_gbp_day": 1.2502203947922936
+  },
+  "dynamic_flat_same_profile_gbp_day": 1.2114140665901505,
+  "dynamic_counterfactual_flat_did_gbp_day": 1.2485631997075402,
+  "price_component": {
+    "estimate_gbp_day": 0.11325689421771812,
+    "se_gbp_day": 0.0030654977721586334,
+    "ci95_gbp_day": [
+      0.1072485185842872,
+      0.11926526985114903
+    ]
+  },
+  "volume_component": {
+    "estimate_gbp_day": 0.03714913311738934,
+    "se_gbp_day": 0.013479433139749262,
+    "ci95_gbp_day": [
+      0.010729444163480789,
+      0.0635688220712979
+    ]
+  }
+}

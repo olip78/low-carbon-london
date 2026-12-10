@@ -1,0 +1,444 @@
+{
+  "households": {
+    "dynamic": 817,
+    "flat": 3071
+  },
+  "events": [
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-01-19",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-02-23",
+        "2013-03-02"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-01-29",
+      "window_hours": [
+        3.0,
+        2.0,
+        19.0
+      ],
+      "reference_days": [
+        "2013-01-22",
+        "2013-02-12"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-02-09",
+      "window_hours": [
+        4.0,
+        5.0,
+        15.0
+      ],
+      "reference_days": [
+        "2013-01-26",
+        "2013-02-23"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-02-20",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-01-30",
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-03-16",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-03-09",
+        "2013-03-23"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-03-21",
+      "window_hours": [
+        3.0,
+        2.0,
+        19.0
+      ],
+      "reference_days": [
+        "2013-01-31",
+        "2013-04-11"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "3_day",
+      "day": "2013-03-27",
+      "window_hours": [
+        18.0,
+        36.0,
+        18.0
+      ],
+      "reference_days": [
+        "2013-01-30",
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-04-23",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-04-02",
+        "2013-05-14"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "3_day",
+      "day": "2013-05-01",
+      "window_hours": [
+        18.0,
+        36.0,
+        18.0
+      ],
+      "reference_days": [
+        "2013-04-17"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-10-13",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-10-20",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-09-22",
+        "2013-10-27"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "2_day",
+      "day": "2013-11-26",
+      "window_hours": [
+        12.0,
+        24.0,
+        12.0
+      ],
+      "reference_days": [
+        "2013-10-22",
+        "2013-10-08"
+      ]
+    },
+    {
+      "kind": "cm",
+      "tag": "1_day",
+      "day": "2013-12-15",
+      "window_hours": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "reference_days": [
+        "2013-12-08",
+        "2013-12-22"
+      ]
+    }
+  ],
+  "features": [
+    "profile_weekday_daily_mean_kwh",
+    "profile_weekday_daily_sd_kwh",
+    "profile_weekend_holiday_daily_mean_kwh",
+    "profile_weekend_holiday_daily_sd_kwh",
+    "profile_weekday_night_mean_share",
+    "profile_weekday_morning_mean_share",
+    "profile_weekday_daytime_mean_share",
+    "profile_weekday_evening_peak_mean_share",
+    "profile_weekday_late_evening_mean_share",
+    "profile_weekend_holiday_night_mean_share",
+    "profile_weekend_holiday_morning_mean_share",
+    "profile_weekend_holiday_daytime_mean_share",
+    "profile_weekend_holiday_evening_peak_mean_share",
+    "profile_weekend_holiday_late_evening_mean_share",
+    "profile_weekday_night_sd_share",
+    "profile_weekday_morning_sd_share",
+    "profile_weekday_daytime_sd_share",
+    "profile_weekday_evening_peak_sd_share",
+    "profile_weekday_late_evening_sd_share",
+    "profile_weekday_evening_peak_time_sd_minutes",
+    "profile_weekend_holiday_night_sd_share",
+    "profile_weekend_holiday_morning_sd_share",
+    "profile_weekend_holiday_daytime_sd_share",
+    "profile_weekend_holiday_evening_peak_sd_share",
+    "profile_weekend_holiday_late_evening_sd_share",
+    "profile_weekend_holiday_evening_peak_time_sd_minutes",
+    "weekday_night_weekly_sd_share",
+    "weekday_morning_weekly_sd_share",
+    "weekday_daytime_weekly_sd_share",
+    "weekday_evening_peak_weekly_sd_share",
+    "weekday_late_evening_weekly_sd_share",
+    "weekend_holiday_night_weekly_sd_share",
+    "weekend_holiday_morning_weekly_sd_share",
+    "weekend_holiday_daytime_weekly_sd_share",
+    "weekend_holiday_evening_peak_weekly_sd_share",
+    "weekend_holiday_late_evening_weekly_sd_share",
+    "weekend_minus_weekday_night_weekly_sd_share",
+    "weekend_minus_weekday_morning_weekly_sd_share",
+    "weekend_minus_weekday_daytime_weekly_sd_share",
+    "weekend_minus_weekday_evening_peak_weekly_sd_share",
+    "weekend_minus_weekday_late_evening_weekly_sd_share",
+    "weekday_mean_adjacent_week_shift",
+    "weekend_holiday_mean_adjacent_week_shift",
+    "mean_within_week_weekend_weekday_gap",
+    "profile_weekday_hour_00_mean_share",
+    "profile_weekday_hour_00_sd_share",
+    "profile_weekday_hour_01_mean_share",
+    "profile_weekday_hour_01_sd_share",
+    "profile_weekday_hour_02_mean_share",
+    "profile_weekday_hour_02_sd_share",
+    "profile_weekday_hour_03_mean_share",
+    "profile_weekday_hour_03_sd_share",
+    "profile_weekday_hour_04_mean_share",
+    "profile_weekday_hour_04_sd_share",
+    "profile_weekday_hour_05_mean_share",
+    "profile_weekday_hour_05_sd_share",
+    "profile_weekday_hour_06_mean_share",
+    "profile_weekday_hour_06_sd_share",
+    "profile_weekday_hour_07_mean_share",
+    "profile_weekday_hour_07_sd_share",
+    "profile_weekday_hour_08_mean_share",
+    "profile_weekday_hour_08_sd_share",
+    "profile_weekday_hour_09_mean_share",
+    "profile_weekday_hour_09_sd_share",
+    "profile_weekday_hour_10_mean_share",
+    "profile_weekday_hour_10_sd_share",
+    "profile_weekday_hour_11_mean_share",
+    "profile_weekday_hour_11_sd_share",
+    "profile_weekday_hour_12_mean_share",
+    "profile_weekday_hour_12_sd_share",
+    "profile_weekday_hour_13_mean_share",
+    "profile_weekday_hour_13_sd_share",
+    "profile_weekday_hour_14_mean_share",
+    "profile_weekday_hour_14_sd_share",
+    "profile_weekday_hour_15_mean_share",
+    "profile_weekday_hour_15_sd_share",
+    "profile_weekday_hour_16_mean_share",
+    "profile_weekday_hour_16_sd_share",
+    "profile_weekday_hour_17_mean_share",
+    "profile_weekday_hour_17_sd_share",
+    "profile_weekday_hour_18_mean_share",
+    "profile_weekday_hour_18_sd_share",
+    "profile_weekday_hour_19_mean_share",
+    "profile_weekday_hour_19_sd_share",
+    "profile_weekday_hour_20_mean_share",
+    "profile_weekday_hour_20_sd_share",
+    "profile_weekday_hour_21_mean_share",
+    "profile_weekday_hour_21_sd_share",
+    "profile_weekday_hour_22_mean_share",
+    "profile_weekday_hour_22_sd_share",
+    "profile_weekday_hour_23_mean_share",
+    "profile_weekday_hour_23_sd_share",
+    "profile_weekend_holiday_hour_00_mean_share",
+    "profile_weekend_holiday_hour_00_sd_share",
+    "profile_weekend_holiday_hour_01_mean_share",
+    "profile_weekend_holiday_hour_01_sd_share",
+    "profile_weekend_holiday_hour_02_mean_share",
+    "profile_weekend_holiday_hour_02_sd_share",
+    "profile_weekend_holiday_hour_03_mean_share",
+    "profile_weekend_holiday_hour_03_sd_share",
+    "profile_weekend_holiday_hour_04_mean_share",
+    "profile_weekend_holiday_hour_04_sd_share",
+    "profile_weekend_holiday_hour_05_mean_share",
+    "profile_weekend_holiday_hour_05_sd_share",
+    "profile_weekend_holiday_hour_06_mean_share",
+    "profile_weekend_holiday_hour_06_sd_share",
+    "profile_weekend_holiday_hour_07_mean_share",
+    "profile_weekend_holiday_hour_07_sd_share",
+    "profile_weekend_holiday_hour_08_mean_share",
+    "profile_weekend_holiday_hour_08_sd_share",
+    "profile_weekend_holiday_hour_09_mean_share",
+    "profile_weekend_holiday_hour_09_sd_share",
+    "profile_weekend_holiday_hour_10_mean_share",
+    "profile_weekend_holiday_hour_10_sd_share",
+    "profile_weekend_holiday_hour_11_mean_share",
+    "profile_weekend_holiday_hour_11_sd_share",
+    "profile_weekend_holiday_hour_12_mean_share",
+    "profile_weekend_holiday_hour_12_sd_share",
+    "profile_weekend_holiday_hour_13_mean_share",
+    "profile_weekend_holiday_hour_13_sd_share",
+    "profile_weekend_holiday_hour_14_mean_share",
+    "profile_weekend_holiday_hour_14_sd_share",
+    "profile_weekend_holiday_hour_15_mean_share",
+    "profile_weekend_holiday_hour_15_sd_share",
+    "profile_weekend_holiday_hour_16_mean_share",
+    "profile_weekend_holiday_hour_16_sd_share",
+    "profile_weekend_holiday_hour_17_mean_share",
+    "profile_weekend_holiday_hour_17_sd_share",
+    "profile_weekend_holiday_hour_18_mean_share",
+    "profile_weekend_holiday_hour_18_sd_share",
+    "profile_weekend_holiday_hour_19_mean_share",
+    "profile_weekend_holiday_hour_19_sd_share",
+    "profile_weekend_holiday_hour_20_mean_share",
+    "profile_weekend_holiday_hour_20_sd_share",
+    "profile_weekend_holiday_hour_21_mean_share",
+    "profile_weekend_holiday_hour_21_sd_share",
+    "profile_weekend_holiday_hour_22_mean_share",
+    "profile_weekend_holiday_hour_22_sd_share",
+    "profile_weekend_holiday_hour_23_mean_share",
+    "profile_weekend_holiday_hour_23_sd_share",
+    "weekend_weekday_all_hours_ratio_of_means",
+    "weekend_weekday_all_hours_ratio_variance",
+    "weekend_weekday_all_hours_ratio_p10",
+    "weekend_weekday_all_hours_ratio_p90",
+    "weekend_weekday_daytime_ratio_of_means",
+    "weekend_weekday_daytime_ratio_variance",
+    "weekend_weekday_daytime_ratio_p10",
+    "weekend_weekday_daytime_ratio_p90",
+    "weekly_volume_relative_mad",
+    "weekly_shape_mean_distance",
+    "weekly_shape_p90_distance",
+    "weekly_weekday_evening_share_sd",
+    "weekly_weekend_evening_share_sd",
+    "weekly_weekend_share_sd",
+    "unfiltered_weekly_volume_relative_mad",
+    "unfiltered_weekly_shape_mean_distance",
+    "unfiltered_weekly_shape_p90_distance",
+    "unfiltered_weekly_weekday_evening_share_sd",
+    "unfiltered_weekly_weekend_evening_share_sd",
+    "unfiltered_weekly_weekend_share_sd",
+    "fixed_weekday_cos_1",
+    "fixed_weekday_sin_1",
+    "fixed_weekday_cos_2",
+    "fixed_weekday_sin_2",
+    "fixed_weekday_cos_3",
+    "fixed_weekday_sin_3",
+    "fixed_weekday_dispersion",
+    "fixed_weekend_holiday_cos_1",
+    "fixed_weekend_holiday_sin_1",
+    "fixed_weekend_holiday_cos_2",
+    "fixed_weekend_holiday_sin_2",
+    "fixed_weekend_holiday_cos_3",
+    "fixed_weekend_holiday_sin_3",
+    "fixed_weekend_holiday_dispersion",
+    "detrended_weekday_cos_1",
+    "detrended_weekday_sin_1",
+    "detrended_weekday_cos_2",
+    "detrended_weekday_sin_2",
+    "detrended_weekday_cos_3",
+    "detrended_weekday_sin_3",
+    "detrended_weekday_dispersion",
+    "detrended_weekend_holiday_cos_1",
+    "detrended_weekend_holiday_sin_1",
+    "detrended_weekend_holiday_cos_2",
+    "detrended_weekend_holiday_sin_2",
+    "detrended_weekend_holiday_cos_3",
+    "detrended_weekend_holiday_sin_3",
+    "detrended_weekend_holiday_dispersion",
+    "weekday_day_type_1_share",
+    "weekday_day_type_2_share",
+    "weekday_day_type_3_share",
+    "weekday_day_type_4_share",
+    "weekday_day_type_5_share",
+    "weekday_day_type_6_share",
+    "weekday_day_type_7_share",
+    "weekday_day_type_8_share",
+    "weekday_day_type_entropy",
+    "weekend_holiday_day_type_1_share",
+    "weekend_holiday_day_type_2_share",
+    "weekend_holiday_day_type_3_share",
+    "weekend_holiday_day_type_4_share",
+    "weekend_holiday_day_type_5_share",
+    "weekend_holiday_day_type_6_share",
+    "weekend_holiday_day_type_7_share",
+    "weekend_holiday_day_type_8_share",
+    "weekend_holiday_day_type_entropy"
+  ],
+  "bootstrap_draws": 4000,
+  "seed": 42,
+  "units": "kWh per household per CM event",
+  "interval_method": "Paired, tariff-stratified household bootstrap conditional on the observed calendar and fitted nuisance models",
+  "estimand": "Mean dynamic-minus-flat tariff effect on event minus matched no-signal consumption",
+  "results": {
+    "cm_before_kwh": {
+      "aipw": {
+        "estimate": 0.6041593208393652,
+        "ci95": [
+          0.4688018914976835,
+          0.7451117581195646
+        ]
+      },
+      "unadjusted": 0.5374374628703098
+    },
+    "cm_signal_kwh": {
+      "aipw": {
+        "estimate": -0.3566985194744852,
+        "ci95": [
+          -0.44911268716249975,
+          -0.26190087292988806
+        ]
+      },
+      "unadjusted": -0.3740614392926704
+    },
+    "cm_after_kwh": {
+      "aipw": {
+        "estimate": 0.10094510202603828,
+        "ci95": [
+          0.033203775504239,
+          0.16776979754962593
+        ]
+      },
+      "unadjusted": 0.11101658468715067
+    },
+    "cm_net_kwh": {
+      "aipw": {
+        "estimate": 0.34840590339091826,
+        "ci95": [
+          0.16270987335623313,
+          0.5407633065670578
+        ]
+      },
+      "unadjusted": 0.27439260826479006
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "folds": 5,
+  "propensity_floor": 0.03,
+  "fits": {
+    "main_handcrafted": {
+      "households": {
+        "dynamic": 705,
+        "flat": 2600
+      },
+      "propensity_roc_auc_oof": 0.5199459901800327,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.14023267552256585,
+            0.20764265954494476,
+            0.2956630930304527
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 2589.2585700378477
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.14414969384670256,
+            0.2096526026725769,
+            0.30789338350296014
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 666.7159907057927
+        }
+      }
+    },
+    "wide_handcrafted": {
+      "households": {
+        "dynamic": 817,
+        "flat": 3071
+      },
+      "propensity_roc_auc_oof": 0.514906096316192,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.13766903430223465,
+            0.20496632158756256,
+            0.2942902147769928
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 3058.7337241240575
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.13716477453708648,
+            0.20905789732933044,
+            0.29769712686538696
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 769.8930064768352
+        }
+      }
+    },
+    "complete_handcrafted": {
+      "households": {
+        "dynamic": 486,
+        "flat": 828
+      },
+      "propensity_roc_auc_oof": 0.5074352398560664,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.22890221178531647,
+            0.36451199650764465,
+            0.5109916955232621
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 808.9069758171353
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.23770196363329887,
+            0.36969417333602905,
+            0.5187193602323532
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 456.07819843310006
+        }
+      }
+    },
+    "complete_handcrafted_survey": {
+      "households": {
+        "dynamic": 486,
+        "flat": 828
+      },
+      "propensity_roc_auc_oof": 0.5087547961273136,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.22765822261571883,
+            0.36294466257095337,
+            0.5136579006910325
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 808.3016707647995
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.23154109343886375,
+            0.37099380791187286,
+            0.5148172080516815
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 454.9856317732825
+        }
+      }
+    }
+  }
+}

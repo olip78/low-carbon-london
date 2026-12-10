@@ -1,0 +1,679 @@
+{
+  "households": {
+    "dynamic": 817,
+    "control": 3071
+  },
+  "folds": 5,
+  "bootstrap_draws": 4000,
+  "propensity_floor": 0.03,
+  "households_with_answer": {
+    "dynamic": 696,
+    "control": 1328
+  },
+  "tariff_probability_by_flag": {
+    "no_answer": 0.06491416309012875,
+    "has_answer": 0.3438735177865613
+  },
+  "raw_binary_flag_auc": 0.7097323761950445,
+  "feature_sets": {
+    "flag_only": [
+      "has_selected_survey_response"
+    ],
+    "expanded": [
+      "profile_weekday_daily_mean_kwh",
+      "profile_weekday_daily_sd_kwh",
+      "profile_weekend_holiday_daily_mean_kwh",
+      "profile_weekend_holiday_daily_sd_kwh",
+      "profile_weekday_night_mean_share",
+      "profile_weekday_morning_mean_share",
+      "profile_weekday_daytime_mean_share",
+      "profile_weekday_evening_peak_mean_share",
+      "profile_weekday_late_evening_mean_share",
+      "profile_weekend_holiday_night_mean_share",
+      "profile_weekend_holiday_morning_mean_share",
+      "profile_weekend_holiday_daytime_mean_share",
+      "profile_weekend_holiday_evening_peak_mean_share",
+      "profile_weekend_holiday_late_evening_mean_share",
+      "profile_weekday_night_sd_share",
+      "profile_weekday_morning_sd_share",
+      "profile_weekday_daytime_sd_share",
+      "profile_weekday_evening_peak_sd_share",
+      "profile_weekday_late_evening_sd_share",
+      "profile_weekday_evening_peak_time_sd_minutes",
+      "profile_weekend_holiday_night_sd_share",
+      "profile_weekend_holiday_morning_sd_share",
+      "profile_weekend_holiday_daytime_sd_share",
+      "profile_weekend_holiday_evening_peak_sd_share",
+      "profile_weekend_holiday_late_evening_sd_share",
+      "profile_weekend_holiday_evening_peak_time_sd_minutes",
+      "weekday_night_weekly_sd_share",
+      "weekday_morning_weekly_sd_share",
+      "weekday_daytime_weekly_sd_share",
+      "weekday_evening_peak_weekly_sd_share",
+      "weekday_late_evening_weekly_sd_share",
+      "weekend_holiday_night_weekly_sd_share",
+      "weekend_holiday_morning_weekly_sd_share",
+      "weekend_holiday_daytime_weekly_sd_share",
+      "weekend_holiday_evening_peak_weekly_sd_share",
+      "weekend_holiday_late_evening_weekly_sd_share",
+      "weekend_minus_weekday_night_weekly_sd_share",
+      "weekend_minus_weekday_morning_weekly_sd_share",
+      "weekend_minus_weekday_daytime_weekly_sd_share",
+      "weekend_minus_weekday_evening_peak_weekly_sd_share",
+      "weekend_minus_weekday_late_evening_weekly_sd_share",
+      "weekday_mean_adjacent_week_shift",
+      "weekend_holiday_mean_adjacent_week_shift",
+      "mean_within_week_weekend_weekday_gap",
+      "dwelling_type",
+      "central_heat_single_option",
+      "water_heating_single_option",
+      "work_from_home_frequency",
+      "listed_known_ages",
+      "listed_under18",
+      "listed_age65plus",
+      "has_selected_survey_response"
+    ]
+  },
+  "diagnostics": {
+    "flag_only": {
+      "propensity_roc_auc_oof": 0.6937971874929005,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.05656565656565657,
+            0.06947227788911156,
+            0.3507692307692308
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 2976.550790497515
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.06133333333333333,
+            0.34035957842529446,
+            0.3507692307692308
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 424.6254117745812
+        }
+      },
+      "brier": 0.14678245698835407,
+      "factual_outcome_rmse": {
+        "dynamic": {
+          "sb_high_signal_kwh": 0.3143354134590549,
+          "sb_low_signal_kwh": 0.5908607230173618,
+          "cm_signal_kwh": 1.1847515317725177,
+          "cm_share_pp": 4.709602605737531
+        },
+        "control": {
+          "sb_high_signal_kwh": 0.21925399881139016,
+          "sb_low_signal_kwh": 0.2963637731387325,
+          "cm_signal_kwh": 0.9886722647383431,
+          "cm_share_pp": 2.446231167028275
+        }
+      }
+    },
+    "flag_history_survey_logistic": {
+      "propensity_roc_auc_oof": 0.7206460563880451,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.03871264256620112,
+            0.08979975122156268,
+            0.45956515610484405
+          ],
+          "clipped": 46,
+          "ate_weight_ess": 2897.071590692176
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.055533825380876194,
+            0.3155314343997419,
+            0.540905700073894
+          ],
+          "clipped": 2,
+          "ate_weight_ess": 390.01863729534955
+        }
+      },
+      "brier": 0.14960030439466712,
+      "factual_outcome_rmse": {
+        "dynamic": {
+          "sb_high_signal_kwh": 0.31316998254311085,
+          "sb_low_signal_kwh": 0.5760973660421692,
+          "cm_signal_kwh": 1.1868860421617748,
+          "cm_share_pp": 4.7785747561219845
+        },
+        "control": {
+          "sb_high_signal_kwh": 0.22420850006863838,
+          "sb_low_signal_kwh": 0.2903197240634724,
+          "cm_signal_kwh": 0.9531727168327127,
+          "cm_share_pp": 2.4767866520929367
+        }
+      }
+    },
+    "flag_history_survey_xgboost": {
+      "propensity_roc_auc_oof": 0.7117142359507167,
+      "overlap": {
+        "control": {
+          "propensity_p05_p50_p95": [
+            0.052742039784789085,
+            0.0936407819390297,
+            0.404336079955101
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 2969.8535553001566
+        },
+        "dynamic": {
+          "propensity_p05_p50_p95": [
+            0.06488647311925888,
+            0.3245851695537567,
+            0.43095406889915466
+          ],
+          "clipped": 0,
+          "ate_weight_ess": 454.27954316534044
+        }
+      },
+      "brier": 0.14833860416019407,
+      "factual_outcome_rmse": {
+        "dynamic": {
+          "sb_high_signal_kwh": 0.31316998254311085,
+          "sb_low_signal_kwh": 0.5760973660421692,
+          "cm_signal_kwh": 1.1868860421617748,
+          "cm_share_pp": 4.7785747561219845
+        },
+        "control": {
+          "sb_high_signal_kwh": 0.22420850006863838,
+          "sb_low_signal_kwh": 0.2903197240634724,
+          "cm_signal_kwh": 0.9531727168327127,
+          "cm_share_pp": 2.4767866520929367
+        }
+      }
+    }
+  },
+  "outcomes": {
+    "sb_high_signal_kwh": {
+      "unadjusted": {
+        "estimate": -0.16576396943441368,
+        "ci95": [
+          -0.18850455330278146,
+          -0.1422901232543559
+        ]
+      },
+      "flag_standardization_full_sample": -0.1492222378517925,
+      "t_learner": {
+        "flag_only": {
+          "estimate": -0.14922372715766263,
+          "ci95": [
+            -0.14997377556545027,
+            -0.14845532783380005
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.16107460630943443,
+          "ci95": [
+            -0.16546627836767766,
+            -0.15674484397963404
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.011850879151771798,
+            "ci95": [
+              -0.016313832305344295,
+              -0.00755689506020754
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.16107460630943443,
+          "ci95": [
+            -0.16546627836767766,
+            -0.15674484397963404
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.011850879151771798,
+            "ci95": [
+              -0.016313832305344295,
+              -0.00755689506020754
+            ]
+          }
+        }
+      },
+      "aipw": {
+        "flag_only": {
+          "estimate": -0.14866772061344238,
+          "ci95": [
+            -0.184291422549584,
+            -0.1157334638988148
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.15185869254210363,
+          "ci95": [
+            -0.1934897021186725,
+            -0.11143099619592478
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.003190971928661246,
+            "ci95": [
+              -0.02052863672682884,
+              0.01574492739285417
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.1558586233379818,
+          "ci95": [
+            -0.1898623533020379,
+            -0.12304818845458523
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0071909027245394275,
+            "ci95": [
+              -0.01972158396736993,
+              0.0059042071743372285
+            ]
+          }
+        }
+      },
+      "tmle": {
+        "flag_only": {
+          "estimate": -0.14869408858530797,
+          "ci95": [
+            -0.1824582763050427,
+            -0.11746251688533833
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.15324668141324602,
+          "ci95": [
+            -0.1887101034587993,
+            -0.11895742097318972
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.004552592827938046,
+            "ci95": [
+              -0.019170232070989703,
+              0.010696438771148996
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.15592675748669454,
+          "ci95": [
+            -0.18925182075090138,
+            -0.12407514553368272
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.007232668901386574,
+            "ci95": [
+              -0.019450201402889892,
+              0.005209434177892571
+            ]
+          }
+        }
+      }
+    },
+    "sb_low_signal_kwh": {
+      "unadjusted": {
+        "estimate": 0.2822361936834262,
+        "ci95": [
+          0.2414443244628257,
+          0.3249762316453457
+        ]
+      },
+      "flag_standardization_full_sample": 0.26915417202537884,
+      "t_learner": {
+        "flag_only": {
+          "estimate": 0.26891297720212004,
+          "ci95": [
+            0.2678534772475001,
+            0.2698973039325191
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": 0.2650492372590952,
+          "ci95": [
+            0.2582925784511487,
+            0.2722561720917317
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0038637399430248576,
+            "ci95": [
+              -0.010715610803602567,
+              0.0033229354483844315
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": 0.2650492372590952,
+          "ci95": [
+            0.2582925784511487,
+            0.2722561720917317
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0038637399430248576,
+            "ci95": [
+              -0.010715610803602567,
+              0.0033229354483844315
+            ]
+          }
+        }
+      },
+      "aipw": {
+        "flag_only": {
+          "estimate": 0.2705392644900177,
+          "ci95": [
+            0.21615611971202225,
+            0.3313119803087677
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": 0.27101039736394955,
+          "ci95": [
+            0.20949977849086202,
+            0.3387474231588826
+          ],
+          "change_vs_flag_only": {
+            "estimate": 0.00047113287393185654,
+            "ci95": [
+              -0.02873140742367263,
+              0.029983817243843965
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": 0.2684125100307553,
+          "ci95": [
+            0.21856805274613403,
+            0.3253512784569593
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0021267544592624144,
+            "ci95": [
+              -0.028923982825071557,
+              0.023563631143286846
+            ]
+          }
+        }
+      },
+      "tmle": {
+        "flag_only": {
+          "estimate": 0.27046213968294774,
+          "ci95": [
+            0.21920131936385603,
+            0.3279622919156839
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": 0.2701125999134172,
+          "ci95": [
+            0.21776996852489194,
+            0.3271487883554668
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0003495397695305602,
+            "ci95": [
+              -0.026208261512727513,
+              0.02561440204838499
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": 0.26836857704085865,
+          "ci95": [
+            0.21845228127902794,
+            0.32349449748784803
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.0020935626420890974,
+            "ci95": [
+              -0.0279592098112038,
+              0.022588633391319283
+            ]
+          }
+        }
+      }
+    },
+    "cm_signal_kwh": {
+      "unadjusted": {
+        "estimate": -0.3740614392926704,
+        "ci95": [
+          -0.4584715561998232,
+          -0.2864448488292144
+        ]
+      },
+      "flag_standardization_full_sample": -0.2956797061571226,
+      "t_learner": {
+        "flag_only": {
+          "estimate": -0.29449562797242773,
+          "ci95": [
+            -0.29814891411859,
+            -0.2904734855470259
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.373273585538225,
+          "ci95": [
+            -0.3890003658693086,
+            -0.3583879987833535
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.07877795756579725,
+            "ci95": [
+              -0.09491197552905357,
+              -0.06356875034423379
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.373273585538225,
+          "ci95": [
+            -0.3890003658693086,
+            -0.3583879987833535
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.07877795756579725,
+            "ci95": [
+              -0.09491197552905357,
+              -0.06356875034423379
+            ]
+          }
+        }
+      },
+      "aipw": {
+        "flag_only": {
+          "estimate": -0.3046290187791786,
+          "ci95": [
+            -0.4421815274911975,
+            -0.16531130616890014
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.3279502911636403,
+          "ci95": [
+            -0.46669758750379026,
+            -0.18007956999828817
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.02332127238446169,
+            "ci95": [
+              -0.09506769356292272,
+              0.04760344406449256
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.3361396009826931,
+          "ci95": [
+            -0.46142745455512757,
+            -0.2063809003731524
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.03151058220351449,
+            "ci95": [
+              -0.08850188011682579,
+              0.02381074046743228
+            ]
+          }
+        }
+      },
+      "tmle": {
+        "flag_only": {
+          "estimate": -0.3041484543569198,
+          "ci95": [
+            -0.43620039175085595,
+            -0.16815330346369653
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -0.334776334655761,
+          "ci95": [
+            -0.4538339601968871,
+            -0.21061827594062915
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.030627880298841226,
+            "ci95": [
+              -0.09549222583741555,
+              0.029672930910350052
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -0.33662466629825294,
+          "ci95": [
+            -0.46219555991261435,
+            -0.21108210615270498
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.032476211941333155,
+            "ci95": [
+              -0.08645284053527291,
+              0.019117090855678504
+            ]
+          }
+        }
+      }
+    },
+    "cm_share_pp": {
+      "unadjusted": {
+        "estimate": -2.454859508566145,
+        "ci95": [
+          -2.798911784350689,
+          -2.126498201734352
+        ]
+      },
+      "flag_standardization_full_sample": -2.0786848454702347,
+      "t_learner": {
+        "flag_only": {
+          "estimate": -2.0752220502685725,
+          "ci95": [
+            -2.090119209670382,
+            -2.0587911528059246
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -2.2317299785566997,
+          "ci95": [
+            -2.281053666035539,
+            -2.1827944800805947
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.1565079282881272,
+            "ci95": [
+              -0.205469432541982,
+              -0.10981556947679738
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -2.2317299785566997,
+          "ci95": [
+            -2.281053666035539,
+            -2.1827944800805947
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.1565079282881272,
+            "ci95": [
+              -0.205469432541982,
+              -0.10981556947679738
+            ]
+          }
+        }
+      },
+      "aipw": {
+        "flag_only": {
+          "estimate": -2.1060796941311146,
+          "ci95": [
+            -2.607549503811575,
+            -1.6500127915057885
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -2.0696607087814636,
+          "ci95": [
+            -2.6216667945437355,
+            -1.5733046457984485
+          ],
+          "change_vs_flag_only": {
+            "estimate": 0.036418985349651045,
+            "ci95": [
+              -0.16604971238022428,
+              0.25821863018813707
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -2.1310555586181876,
+          "ci95": [
+            -2.639890434581832,
+            -1.6810278920457122
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.024975864487073007,
+            "ci95": [
+              -0.19198230958248452,
+              0.16008614157803552
+            ]
+          }
+        }
+      },
+      "tmle": {
+        "flag_only": {
+          "estimate": -2.104616305806528,
+          "ci95": [
+            -2.579368313582289,
+            -1.6736042207913226
+          ]
+        },
+        "flag_history_survey_logistic": {
+          "estimate": -2.0940696115209425,
+          "ci95": [
+            -2.5679214064438423,
+            -1.6695753948190553
+          ],
+          "change_vs_flag_only": {
+            "estimate": 0.010546694285585634,
+            "ci95": [
+              -0.16612669357663237,
+              0.2073457924013975
+            ]
+          }
+        },
+        "flag_history_survey_xgboost": {
+          "estimate": -2.1323706253922166,
+          "ci95": [
+            -2.634075241801778,
+            -1.6883980249261934
+          ],
+          "change_vs_flag_only": {
+            "estimate": -0.027754319585688414,
+            "ci95": [
+              -0.19052511759554833,
+              0.1483112158197152
+            ]
+          }
+        }
+      }
+    }
+  }
+}
